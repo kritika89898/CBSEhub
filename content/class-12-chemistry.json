@@ -1,0 +1,105 @@
+{
+  "syllabusSource": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Solutions",
+      "exercises": [
+        {
+          "id": "end-of-chapter-exercises",
+          "title": "Exercises"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Electrochemistry",
+      "exercises": [
+        {
+          "id": "end-of-chapter-exercises",
+          "title": "Exercises"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Chemical Kinetics",
+      "exercises": [
+        {
+          "id": "end-of-chapter-exercises",
+          "title": "Exercises"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "The d- and f-Block Elements",
+      "exercises": [
+        {
+          "id": "end-of-chapter-exercises",
+          "title": "Exercises"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Coordination Compounds",
+      "exercises": [
+        {
+          "id": "end-of-chapter-exercises",
+          "title": "Exercises"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Haloalkanes and Haloarenes",
+      "exercises": [
+        {
+          "id": "end-of-chapter-exercises",
+          "title": "Exercises"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Alcohols, Phenols and Ethers",
+      "exercises": [
+        {
+          "id": "end-of-chapter-exercises",
+          "title": "Exercises"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Aldehydes, Ketones and Carboxylic Acids",
+      "exercises": [
+        {
+          "id": "end-of-chapter-exercises",
+          "title": "Exercises"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Amines",
+      "exercises": [
+        {
+          "id": "end-of-chapter-exercises",
+          "title": "Exercises"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Biomolecules",
+      "exercises": [
+        {
+          "id": "end-of-chapter-exercises",
+          "title": "Exercises"
+        }
+      ]
+    }
+  ]
+}

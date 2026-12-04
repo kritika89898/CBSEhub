@@ -1,0 +1,327 @@
+{
+  "syllabusSource": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Relations and Functions",
+      "exercises": [
+        {
+          "id": "1.1",
+          "title": "Exercise 1.1"
+        },
+        {
+          "id": "1.2",
+          "title": "Exercise 1.2"
+        },
+        {
+          "id": "miscellaneous",
+          "title": "Miscellaneous exercise"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Inverse Trigonometric Functions",
+      "exercises": [
+        {
+          "id": "2.1",
+          "title": "Exercise 2.1"
+        },
+        {
+          "id": "2.2",
+          "title": "Exercise 2.2"
+        },
+        {
+          "id": "miscellaneous",
+          "title": "Miscellaneous exercise"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Matrices",
+      "exercises": [
+        {
+          "id": "3.1",
+          "title": "Exercise 3.1"
+        },
+        {
+          "id": "3.2",
+          "title": "Exercise 3.2"
+        },
+        {
+          "id": "3.3",
+          "title": "Exercise 3.3"
+        },
+        {
+          "id": "3.4",
+          "title": "Exercise 3.4"
+        },
+        {
+          "id": "miscellaneous",
+          "title": "Miscellaneous exercise"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Determinants",
+      "exercises": [
+        {
+          "id": "4.1",
+          "title": "Exercise 4.1"
+        },
+        {
+          "id": "4.2",
+          "title": "Exercise 4.2"
+        },
+        {
+          "id": "4.3",
+          "title": "Exercise 4.3"
+        },
+        {
+          "id": "4.4",
+          "title": "Exercise 4.4"
+        },
+        {
+          "id": "4.5",
+          "title": "Exercise 4.5"
+        },
+        {
+          "id": "miscellaneous",
+          "title": "Miscellaneous exercise"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Continuity and Differentiability",
+      "exercises": [
+        {
+          "id": "5.1",
+          "title": "Exercise 5.1"
+        },
+        {
+          "id": "5.2",
+          "title": "Exercise 5.2"
+        },
+        {
+          "id": "5.3",
+          "title": "Exercise 5.3"
+        },
+        {
+          "id": "5.4",
+          "title": "Exercise 5.4"
+        },
+        {
+          "id": "5.5",
+          "title": "Exercise 5.5"
+        },
+        {
+          "id": "5.6",
+          "title": "Exercise 5.6"
+        },
+        {
+          "id": "5.7",
+          "title": "Exercise 5.7"
+        },
+        {
+          "id": "miscellaneous",
+          "title": "Miscellaneous exercise"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Application of Derivatives",
+      "exercises": [
+        {
+          "id": "6.1",
+          "title": "Exercise 6.1"
+        },
+        {
+          "id": "6.2",
+          "title": "Exercise 6.2"
+        },
+        {
+          "id": "6.3",
+          "title": "Exercise 6.3"
+        },
+        {
+          "id": "miscellaneous",
+          "title": "Miscellaneous exercise"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Integrals",
+      "exercises": [
+        {
+          "id": "7.1",
+          "title": "Exercise 7.1"
+        },
+        {
+          "id": "7.2",
+          "title": "Exercise 7.2"
+        },
+        {
+          "id": "7.3",
+          "title": "Exercise 7.3"
+        },
+        {
+          "id": "7.4",
+          "title": "Exercise 7.4"
+        },
+        {
+          "id": "7.5",
+          "title": "Exercise 7.5"
+        },
+        {
+          "id": "7.6",
+          "title": "Exercise 7.6"
+        },
+        {
+          "id": "7.7",
+          "title": "Exercise 7.7"
+        },
+        {
+          "id": "7.8",
+          "title": "Exercise 7.8"
+        },
+        {
+          "id": "7.9",
+          "title": "Exercise 7.9"
+        },
+        {
+          "id": "7.10",
+          "title": "Exercise 7.10"
+        },
+        {
+          "id": "miscellaneous",
+          "title": "Miscellaneous exercise"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Application of Integrals",
+      "exercises": [
+        {
+          "id": "8.1",
+          "title": "Exercise 8.1"
+        },
+        {
+          "id": "miscellaneous",
+          "title": "Miscellaneous exercise"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Differential Equations",
+      "exercises": [
+        {
+          "id": "9.1",
+          "title": "Exercise 9.1"
+        },
+        {
+          "id": "9.2",
+          "title": "Exercise 9.2"
+        },
+        {
+          "id": "9.3",
+          "title": "Exercise 9.3"
+        },
+        {
+          "id": "9.4",
+          "title": "Exercise 9.4"
+        },
+        {
+          "id": "9.5",
+          "title": "Exercise 9.5"
+        },
+        {
+          "id": "miscellaneous",
+          "title": "Miscellaneous exercise"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Vector Algebra",
+      "exercises": [
+        {
+          "id": "10.1",
+          "title": "Exercise 10.1"
+        },
+        {
+          "id": "10.2",
+          "title": "Exercise 10.2"
+        },
+        {
+          "id": "10.3",
+          "title": "Exercise 10.3"
+        },
+        {
+          "id": "10.4",
+          "title": "Exercise 10.4"
+        },
+        {
+          "id": "miscellaneous",
+          "title": "Miscellaneous exercise"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Three Dimensional Geometry",
+      "exercises": [
+        {
+          "id": "11.1",
+          "title": "Exercise 11.1"
+        },
+        {
+          "id": "11.2",
+          "title": "Exercise 11.2"
+        },
+        {
+          "id": "miscellaneous",
+          "title": "Miscellaneous exercise"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Linear Programming",
+      "exercises": [
+        {
+          "id": "12.1",
+          "title": "Exercise 12.1"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Probability",
+      "exercises": [
+        {
+          "id": "13.1",
+          "title": "Exercise 13.1"
+        },
+        {
+          "id": "13.2",
+          "title": "Exercise 13.2"
+        },
+        {
+          "id": "13.3",
+          "title": "Exercise 13.3"
+        },
+        {
+          "id": "miscellaneous",
+          "title": "Miscellaneous exercise"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "syllabusSource": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Electric Charges and Fields",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter Exercises"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Electrostatic Potential and Capacitance",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter Exercises"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Current Electricity",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter Exercises"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Moving Charges and Magnetism",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter Exercises"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Magnetism and Matter",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter Exercises"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Electromagnetic Induction",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter Exercises"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Alternating Current",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter Exercises"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Electromagnetic Waves",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter Exercises"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Ray Optics and Optical Instruments",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter Exercises"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Wave Optics",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter Exercises"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Dual Nature of Radiation and Matter",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter Exercises"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Atoms",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter Exercises"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Nuclei",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter Exercises"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter Exercises"
+        }
+      ]
+    }
+  ]
+}
