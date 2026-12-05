@@ -1,0 +1,89 @@
+<section id="q1">
+  <h2>Question 1. Adjoint of a two-by-two matrix</h2>
+  <p>In the cofactor array, the diagonal entries are 4 and 1, with off-diagonals −3 and −2 in row order. Transpose the cofactor array to get adj A = <math><mo>[</mo><mtable><mtr><mtd><mtext>4</mtext></mtd><mtd><mtext>−2</mtext></mtd></mtr><mtr><mtd><mtext>−3</mtext></mtd><mtd><mtext>1</mtext></mtd></mtr></mtable><mo>]</mo></math>.</p>
+</section>
+
+<section id="q2">
+  <h2>Question 2. Adjoint of a three-by-three matrix</h2>
+  <p>For example, the first cofactor is 3(1) − 5(0) = 3. Deleting the appropriate row and column at each position and applying alternating signs gives the cofactor matrix <math><mo>[</mo><mtable><mtr><mtd><mtext>3</mtext></mtd><mtd><mtext>−12</mtext></mtd><mtd><mtext>6</mtext></mtd></mtr><mtr><mtd><mtext>1</mtext></mtd><mtd><mtext>5</mtext></mtd><mtd><mtext>2</mtext></mtd></mtr><mtr><mtd><mtext>−11</mtext></mtd><mtd><mtext>−1</mtext></mtd><mtd><mtext>5</mtext></mtd></mtr></mtable><mo>]</mo></math>. Its transpose is adj A = <math><mo>[</mo><mtable><mtr><mtd><mtext>3</mtext></mtd><mtd><mtext>1</mtext></mtd><mtd><mtext>−11</mtext></mtd></mtr><mtr><mtd><mtext>−12</mtext></mtd><mtd><mtext>5</mtext></mtd><mtd><mtext>−1</mtext></mtd></mtr><mtr><mtd><mtext>6</mtext></mtd><mtd><mtext>2</mtext></mtd><mtd><mtext>5</mtext></mtd></mtr></mtable><mo>]</mo></math>.</p>
+</section>
+
+<section id="q3">
+  <h2>Question 3. Verifying the adjoint identity for a singular matrix</h2>
+  <p>The second row is −2 times the first row, confirming that the determinant is zero. Its determinant is 0, and its adjoint is <math><mo>[</mo><mtable><mtr><mtd><mtext>−6</mtext></mtd><mtd><mtext>−3</mtext></mtd></mtr><mtr><mtd><mtext>4</mtext></mtd><mtd><mtext>2</mtext></mtd></mtr></mtable><mo>]</mo></math>. Direct row-column multiplication in either order gives <math><mo>[</mo><mtable><mtr><mtd><mtext>0</mtext></mtd><mtd><mtext>0</mtext></mtd></mtr><mtr><mtd><mtext>0</mtext></mtd><mtd><mtext>0</mtext></mtd></mtr></mtable><mo>]</mo></math>, which equals 0I.</p>
+</section>
+
+<section id="q4">
+  <h2>Question 4. Verifying the adjoint identity for a nonsingular matrix</h2>
+  <p>Expanding down the second column leaves one term, and its minor is 3·3 − (−2)1 = 11. Its determinant is 11, and its adjoint is <math><mo>[</mo><mtable><mtr><mtd><mtext>0</mtext></mtd><mtd><mtext>3</mtext></mtd><mtd><mtext>2</mtext></mtd></mtr><mtr><mtd><mtext>−11</mtext></mtd><mtd><mtext>1</mtext></mtd><mtd><mtext>8</mtext></mtd></mtr><mtr><mtd><mtext>0</mtext></mtd><mtd><mtext>−1</mtext></mtd><mtd><mtext>3</mtext></mtd></mtr></mtable><mo>]</mo></math>. Direct row-column multiplication in either order gives <math><mo>[</mo><mtable><mtr><mtd><mtext>11</mtext></mtd><mtd><mtext>0</mtext></mtd><mtd><mtext>0</mtext></mtd></mtr><mtr><mtd><mtext>0</mtext></mtd><mtd><mtext>11</mtext></mtd><mtd><mtext>0</mtext></mtd></mtr><mtr><mtd><mtext>0</mtext></mtd><mtd><mtext>0</mtext></mtd><mtd><mtext>11</mtext></mtd></mtr></mtable><mo>]</mo></math>, which equals 11I.</p>
+</section>
+
+<section id="q5">
+  <h2>Question 5. An inverse with determinant fourteen</h2>
+  <p>For this two-by-two matrix the determinant is 2(3) − (−2)4. The determinant is 14, so the inverse exists. The cofactor transpose is <math><mo>[</mo><mtable><mtr><mtd><mtext>3</mtext></mtd><mtd><mtext>2</mtext></mtd></mtr><mtr><mtd><mtext>−4</mtext></mtd><mtd><mtext>2</mtext></mtd></mtr></mtable><mo>]</mo></math>. Dividing by the determinant gives A⁻¹ = <math><mo>[</mo><mtable><mtr><mtd><mtext>3/14</mtext></mtd><mtd><mtext>1/7</mtext></mtd></mtr><mtr><mtd><mtext>−2/7</mtext></mtd><mtd><mtext>1/7</mtext></mtd></mtr></mtable><mo>]</mo></math>.</p>
+</section>
+
+<section id="q6">
+  <h2>Question 6. An inverse with determinant thirteen</h2>
+  <p>Use (−1)2 − 5(−3) to compute the determinant. The determinant is 13, so the inverse exists. The cofactor transpose is <math><mo>[</mo><mtable><mtr><mtd><mtext>2</mtext></mtd><mtd><mtext>−5</mtext></mtd></mtr><mtr><mtd><mtext>3</mtext></mtd><mtd><mtext>−1</mtext></mtd></mtr></mtable><mo>]</mo></math>. Dividing by the determinant gives A⁻¹ = <math><mo>[</mo><mtable><mtr><mtd><mtext>2/13</mtext></mtd><mtd><mtext>−5/13</mtext></mtd></mtr><mtr><mtd><mtext>3/13</mtext></mtd><mtd><mtext>−1/13</mtext></mtd></mtr></mtable><mo>]</mo></math>.</p>
+</section>
+
+<section id="q7">
+  <h2>Question 7. Inverting an upper triangular matrix</h2>
+  <p>The determinant is the product of the diagonal entries because the matrix is upper triangular. The determinant is 10, so the inverse exists. The cofactor transpose is <math><mo>[</mo><mtable><mtr><mtd><mtext>10</mtext></mtd><mtd><mtext>−10</mtext></mtd><mtd><mtext>2</mtext></mtd></mtr><mtr><mtd><mtext>0</mtext></mtd><mtd><mtext>5</mtext></mtd><mtd><mtext>−4</mtext></mtd></mtr><mtr><mtd><mtext>0</mtext></mtd><mtd><mtext>0</mtext></mtd><mtd><mtext>2</mtext></mtd></mtr></mtable><mo>]</mo></math>. Dividing by the determinant gives A⁻¹ = <math><mo>[</mo><mtable><mtr><mtd><mtext>1</mtext></mtd><mtd><mtext>−1</mtext></mtd><mtd><mtext>1/5</mtext></mtd></mtr><mtr><mtd><mtext>0</mtext></mtd><mtd><mtext>1/2</mtext></mtd><mtd><mtext>−2/5</mtext></mtd></mtr><mtr><mtd><mtext>0</mtext></mtd><mtd><mtext>0</mtext></mtd><mtd><mtext>1/5</mtext></mtd></mtr></mtable><mo>]</mo></math>.</p>
+</section>
+
+<section id="q8">
+  <h2>Question 8. Inverting a lower triangular matrix</h2>
+  <p>The matrix is lower triangular, so compute its determinant from the diagonal. The determinant is -3, so the inverse exists. The cofactor transpose is <math><mo>[</mo><mtable><mtr><mtd><mtext>−3</mtext></mtd><mtd><mtext>0</mtext></mtd><mtd><mtext>0</mtext></mtd></mtr><mtr><mtd><mtext>3</mtext></mtd><mtd><mtext>−1</mtext></mtd><mtd><mtext>0</mtext></mtd></mtr><mtr><mtd><mtext>−9</mtext></mtd><mtd><mtext>−2</mtext></mtd><mtd><mtext>3</mtext></mtd></mtr></mtable><mo>]</mo></math>. Dividing by the determinant gives A⁻¹ = <math><mo>[</mo><mtable><mtr><mtd><mtext>1</mtext></mtd><mtd><mtext>0</mtext></mtd><mtd><mtext>0</mtext></mtd></mtr><mtr><mtd><mtext>−1</mtext></mtd><mtd><mtext>1/3</mtext></mtd><mtd><mtext>0</mtext></mtd></mtr><mtr><mtd><mtext>3</mtext></mtd><mtd><mtext>2/3</mtext></mtd><mtd><mtext>−1</mtext></mtd></mtr></mtable><mo>]</mo></math>.</p>
+</section>
+
+<section id="q9">
+  <h2>Question 9. An inverse from the cofactor transpose</h2>
+  <p>Expand the determinant along the second row, where the third entry is zero. The determinant is -3, so the inverse exists. The cofactor transpose is <math><mo>[</mo><mtable><mtr><mtd><mtext>−1</mtext></mtd><mtd><mtext>5</mtext></mtd><mtd><mtext>3</mtext></mtd></mtr><mtr><mtd><mtext>−4</mtext></mtd><mtd><mtext>23</mtext></mtd><mtd><mtext>12</mtext></mtd></mtr><mtr><mtd><mtext>1</mtext></mtd><mtd><mtext>−11</mtext></mtd><mtd><mtext>−6</mtext></mtd></mtr></mtable><mo>]</mo></math>. Dividing by the determinant gives A⁻¹ = <math><mo>[</mo><mtable><mtr><mtd><mtext>1/3</mtext></mtd><mtd><mtext>−5/3</mtext></mtd><mtd><mtext>−1</mtext></mtd></mtr><mtr><mtd><mtext>4/3</mtext></mtd><mtd><mtext>−23/3</mtext></mtd><mtd><mtext>−4</mtext></mtd></mtr><mtr><mtd><mtext>−1/3</mtext></mtd><mtd><mtext>11/3</mtext></mtd><mtd><mtext>2</mtext></mtd></mtr></mtable><mo>]</mo></math>.</p>
+</section>
+
+<section id="q10">
+  <h2>Question 10. Testing invertibility before dividing</h2>
+  <p>First expand along the first row. The signed contributions are 2, 9, and −12. The determinant is -1, so the inverse exists. The cofactor transpose is <math><mo>[</mo><mtable><mtr><mtd><mtext>2</mtext></mtd><mtd><mtext>0</mtext></mtd><mtd><mtext>−1</mtext></mtd></mtr><mtr><mtd><mtext>−9</mtext></mtd><mtd><mtext>−2</mtext></mtd><mtd><mtext>3</mtext></mtd></mtr><mtr><mtd><mtext>−6</mtext></mtd><mtd><mtext>−1</mtext></mtd><mtd><mtext>2</mtext></mtd></mtr></mtable><mo>]</mo></math>. Dividing by the determinant gives A⁻¹ = <math><mo>[</mo><mtable><mtr><mtd><mtext>−2</mtext></mtd><mtd><mtext>0</mtext></mtd><mtd><mtext>1</mtext></mtd></mtr><mtr><mtd><mtext>9</mtext></mtd><mtd><mtext>2</mtext></mtd><mtd><mtext>−3</mtext></mtd></mtr><mtr><mtd><mtext>6</mtext></mtd><mtd><mtext>1</mtext></mtd><mtd><mtext>−2</mtext></mtd></mtr></mtable><mo>]</mo></math>.</p>
+</section>
+
+<section id="q11">
+  <h2>Question 11. Inverting a trigonometric block</h2>
+  <p>The first coordinate keeps its value. In the last two coordinates, the block has diagonal entries cos α and −cos α and both off-diagonal entries sin α. Squaring the block gives 1 on both diagonal positions and zero off the diagonal. Therefore A² = I, and <strong>A⁻¹ = A</strong>.</p>
+</section>
+
+<section id="q12">
+  <h2>Question 12. Checking the reversed order of inverses</h2>
+  <p>The determinants are |A| = 1 and |B| = −2. Multiplying gives AB = <math><mo>[</mo><mtable><mtr><mtd><mtext>67</mtext></mtd><mtd><mtext>87</mtext></mtd></mtr><mtr><mtd><mtext>47</mtext></mtd><mtd><mtext>61</mtext></mtd></mtr></mtable><mo>]</mo></math>. Its inverse from the two-by-two rule is <math><mo>[</mo><mtable><mtr><mtd><mtext>−61/2</mtext></mtd><mtd><mtext>87/2</mtext></mtd></mtr><mtr><mtd><mtext>47/2</mtext></mtd><mtd><mtext>−67/2</mtext></mtd></mtr></mtable><mo>]</mo></math>.</p><p>Separately, A⁻¹ = <math><mo>[</mo><mtable><mtr><mtd><mtext>5</mtext></mtd><mtd><mtext>−7</mtext></mtd></mtr><mtr><mtd><mtext>−2</mtext></mtd><mtd><mtext>3</mtext></mtd></mtr></mtable><mo>]</mo></math> and B⁻¹ = <math><mo>[</mo><mtable><mtr><mtd><mtext>−9/2</mtext></mtd><mtd><mtext>4</mtext></mtd></mtr><mtr><mtd><mtext>7/2</mtext></mtd><mtd><mtext>−3</mtext></mtd></mtr></mtable><mo>]</mo></math>. The product B⁻¹A⁻¹ equals <math><mo>[</mo><mtable><mtr><mtd><mtext>−61/2</mtext></mtd><mtd><mtext>87/2</mtext></mtd></mtr><mtr><mtd><mtext>47/2</mtext></mtd><mtd><mtext>−67/2</mtext></mtd></mtr></mtable><mo>]</mo></math>, verifying the result.</p>
+</section>
+
+<section id="q13">
+  <h2>Question 13. Using a quadratic identity to obtain the inverse</h2>
+  <p>Compute A² = <math><mo>[</mo><mtable><mtr><mtd><mtext>8</mtext></mtd><mtd><mtext>5</mtext></mtd></mtr><mtr><mtd><mtext>−5</mtext></mtd><mtd><mtext>3</mtext></mtd></mtr></mtable><mo>]</mo></math>. Subtracting 5A gives −7I, as required. Regrouping gives A(5I − A) = 7I, so A⁻¹ = (5I − A)/7 = <math><mo>[</mo><mtable><mtr><mtd><mtext>2/7</mtext></mtd><mtd><mtext>−1/7</mtext></mtd></mtr><mtr><mtd><mtext>1/7</mtext></mtd><mtd><mtext>3/7</mtext></mtd></mtr></mtable><mo>]</mo></math>.</p>
+</section>
+
+<section id="q14">
+  <h2>Question 14. Finding the two polynomial coefficients</h2>
+  <p>Here A² = <math><mo>[</mo><mtable><mtr><mtd><mtext>11</mtext></mtd><mtd><mtext>8</mtext></mtd></mtr><mtr><mtd><mtext>4</mtext></mtd><mtd><mtext>3</mtext></mtd></mtr></mtable><mo>]</mo></math>. The upper-right entry of A² + aA + bI gives 8 + 2a = 0, so a = −4. The upper-left entry gives 11 + 3(−4) + b = 0, so b = 1. With these values all four entries vanish.</p>
+</section>
+
+<section id="q15">
+  <h2>Question 15. Obtaining an inverse from the first cubic identity</h2>
+  <p>Successive row-column products give A² = <math><mo>[</mo><mtable><mtr><mtd><mtext>4</mtext></mtd><mtd><mtext>2</mtext></mtd><mtd><mtext>1</mtext></mtd></mtr><mtr><mtd><mtext>−3</mtext></mtd><mtd><mtext>8</mtext></mtd><mtd><mtext>−14</mtext></mtd></mtr><mtr><mtd><mtext>7</mtext></mtd><mtd><mtext>−3</mtext></mtd><mtd><mtext>14</mtext></mtd></mtr></mtable><mo>]</mo></math> and A³ = <math><mo>[</mo><mtable><mtr><mtd><mtext>8</mtext></mtd><mtd><mtext>7</mtext></mtd><mtd><mtext>1</mtext></mtd></mtr><mtr><mtd><mtext>−23</mtext></mtd><mtd><mtext>27</mtext></mtd><mtd><mtext>−69</mtext></mtd></mtr><mtr><mtd><mtext>32</mtext></mtd><mtd><mtext>−13</mtext></mtd><mtd><mtext>58</mtext></mtd></mtr></mtable><mo>]</mo></math>. Combining the cubic, quadratic, and linear terms gives <math><mo>[</mo><mtable><mtr><mtd><mtext>−11</mtext></mtd><mtd><mtext>0</mtext></mtd><mtd><mtext>0</mtext></mtd></mtr><mtr><mtd><mtext>0</mtext></mtd><mtd><mtext>−11</mtext></mtd><mtd><mtext>0</mtext></mtd></mtr><mtr><mtd><mtext>0</mtext></mtd><mtd><mtext>0</mtext></mtd><mtd><mtext>−11</mtext></mtd></mtr></mtable><mo>]</mo></math>, which is -11I. This verifies the identity.</p><p>Factor A on the left from the terms with A. The identity becomes A(A² − 6A + 5I) = -11I. Dividing the second factor by -11 gives A⁻¹ = <math><mo>[</mo><mtable><mtr><mtd><mtext>−3/11</mtext></mtd><mtd><mtext>4/11</mtext></mtd><mtd><mtext>5/11</mtext></mtd></mtr><mtr><mtd><mtext>9/11</mtext></mtd><mtd><mtext>−1/11</mtext></mtd><mtd><mtext>−4/11</mtext></mtd></mtr><mtr><mtd><mtext>5/11</mtext></mtd><mtd><mtext>−3/11</mtext></mtd><mtd><mtext>−1/11</mtext></mtd></mtr></mtable><mo>]</mo></math>.</p>
+</section>
+
+<section id="q16">
+  <h2>Question 16. Obtaining an inverse from the second cubic identity</h2>
+  <p>Successive row-column products give A² = <math><mo>[</mo><mtable><mtr><mtd><mtext>6</mtext></mtd><mtd><mtext>−5</mtext></mtd><mtd><mtext>5</mtext></mtd></mtr><mtr><mtd><mtext>−5</mtext></mtd><mtd><mtext>6</mtext></mtd><mtd><mtext>−5</mtext></mtd></mtr><mtr><mtd><mtext>5</mtext></mtd><mtd><mtext>−5</mtext></mtd><mtd><mtext>6</mtext></mtd></mtr></mtable><mo>]</mo></math> and A³ = <math><mo>[</mo><mtable><mtr><mtd><mtext>22</mtext></mtd><mtd><mtext>−21</mtext></mtd><mtd><mtext>21</mtext></mtd></mtr><mtr><mtd><mtext>−21</mtext></mtd><mtd><mtext>22</mtext></mtd><mtd><mtext>−21</mtext></mtd></mtr><mtr><mtd><mtext>21</mtext></mtd><mtd><mtext>−21</mtext></mtd><mtd><mtext>22</mtext></mtd></mtr></mtable><mo>]</mo></math>. Combining the cubic, quadratic, and linear terms gives <math><mo>[</mo><mtable><mtr><mtd><mtext>4</mtext></mtd><mtd><mtext>0</mtext></mtd><mtd><mtext>0</mtext></mtd></mtr><mtr><mtd><mtext>0</mtext></mtd><mtd><mtext>4</mtext></mtd><mtd><mtext>0</mtext></mtd></mtr><mtr><mtd><mtext>0</mtext></mtd><mtd><mtext>0</mtext></mtd><mtd><mtext>4</mtext></mtd></mtr></mtable><mo>]</mo></math>, which is 4I. This verifies the identity.</p><p>Factor A on the left from the terms with A. The identity becomes A(A² − 6A + 9I) = 4I. Dividing the second factor by 4 gives A⁻¹ = <math><mo>[</mo><mtable><mtr><mtd><mtext>3/4</mtext></mtd><mtd><mtext>1/4</mtext></mtd><mtd><mtext>−1/4</mtext></mtd></mtr><mtr><mtd><mtext>1/4</mtext></mtd><mtd><mtext>3/4</mtext></mtd><mtd><mtext>1/4</mtext></mtd></mtr><mtr><mtd><mtext>−1/4</mtext></mtd><mtd><mtext>1/4</mtext></mtd><mtd><mtext>3/4</mtext></mtd></mtr></mtable><mo>]</mo></math>.</p>
+</section>
+
+<section id="q17">
+  <h2>Question 17. Determinant of the adjoint in order three</h2>
+  <p>Take determinants in A(adj A) = |A|I. The left side becomes |A|·|adj A|. Since the matrices have order 3, the right side is |A|³. The matrix is nonsingular, so divide by |A| to get <strong>|adj A| = |A|²</strong>. Choose <strong>B</strong>.</p>
+</section>
+
+<section id="q18">
+  <h2>Question 18. Determinant of an inverse</h2>
+  <p>The equation AA⁻¹ = I gives det(A)det(A⁻¹) = 1. Because det(A) is nonzero, <strong>det(A⁻¹) = 1/det(A)</strong>. Choose <strong>B</strong>.</p>
+</section>

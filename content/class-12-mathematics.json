@@ -293,15 +293,70 @@
         },
         {
           "id": "4.4",
-          "title": "Exercise 4.4"
+          "title": "Exercise 4.4",
+          "questionCount": 18,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ],
+          "solutionReprint": "2026–27"
         },
         {
           "id": "4.5",
-          "title": "Exercise 4.5"
+          "title": "Exercise 4.5",
+          "questionCount": 16,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16"
+          ],
+          "solutionReprint": "2026–27"
         },
         {
           "id": "miscellaneous",
-          "title": "Miscellaneous exercise"
+          "title": "Miscellaneous exercise",
+          "questionCount": 9,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "solutionReprint": "2026–27"
         }
       ]
     },

@@ -1,0 +1,40 @@
+<section id="q1">
+  <h2>Question 1 · Removing the angle from the determinant</h2>
+  <p>Put s = sin θ and c = cos θ. Expanding across the first row gives x(−x² − 1) − s(−sx − c) + c(−s + xc). The mixed terms sc and −cs cancel, leaving −x³ − x + x(s² + c²). Since s² + c² = 1, the determinant is <strong>−x³</strong> for every θ.</p>
+</section>
+<section id="q2">
+  <h2>Question 2 · Evaluating a trigonometric determinant</h2>
+  <p>Expand down the third column, which has a zero in the middle. The minor for the top entry is −sin α(cos²β + sin²β) = −sin α, and the bottom minor is cos α(cos²β + sin²β) = cos α. Both cofactors have positive signs. Therefore the determinant is (−sin α)(−sin α) + cos α·cos α = <strong>1</strong>.</p>
+</section>
+<section id="q3">
+  <h2>Question 3 · Inverting the product AB</h2>
+  <p>The determinant of B is 1. Calculating its cofactors and transposing gives B⁻¹ = [[3, 2, 6], [1, 1, 2], [2, 2, 5]], written by rows.</p>
+  <p>The order reverses on inversion. Multiply B⁻¹ by the provided A⁻¹. For example, the top-left entry is 3·3 + 2(−15) + 6·5 = 9. The complete matrix <strong>(AB)⁻¹ = [[9, −3, 5], [−2, 1, 0], [1, 0, 2]]</strong>.</p>
+</section>
+<section id="q4">
+  <h2>Question 4 · Comparing the inverse and the adjugate</h2>
+  <p>Expansion along the first row gives det A = 14 − 18 − 1 = −5, so A is invertible. Its adjugate is det(A)A⁻¹. Inverting this gives (adj A)⁻¹ = A/det(A) = −A/5.</p>
+  <p>Separately, adj(A⁻¹) = det(A⁻¹)(A⁻¹)⁻¹ = (−1/5)A, confirming (i). For (ii), A is the inverse of A⁻¹ because multiplying the pair in both orders gives I. Both conclusions apply since det A is nonzero.</p>
+</section>
+<section id="q5">
+  <h2>Question 5 · Simplifying a cyclic determinant</h2>
+  <p>Let t = x + y. The three positive triple products each give xyt. The three products subtracted from them are x³, y³, and t³. Hence D = 3xyt − x³ − y³ − t³.</p>
+  <p>Since t³ = x³ + y³ + 3xyt, this simplifies to <strong>−2(x³ + y³)</strong>.</p>
+</section>
+<section id="q6">
+  <h2>Question 6 · Creating zeros with row operations</h2>
+  <p>Subtract the first row from both the second and third. These operations preserve the determinant and leave the last two rows [0, y, 0] and [0, 0, x]. The resulting matrix is upper triangular with diagonal 1, y, x. The determinant is <strong>xy</strong>.</p>
+</section>
+<section id="q7">
+  <h2>Question 7 · Solving a system in reciprocal variables</h2>
+  <p>Set u = 1/x, v = 1/y, and w = 1/z. Three times the first linear equation minus the third gives 50w = 10, so w = 1/5. Substituting into the first two gives 2u + 3v = 2 and 4u − 6v = 0. Thus u = 1/2 and v = 1/3.</p>
+  <p>Taking reciprocals gives <strong>x = 2, y = 3, z = 5</strong>. Each value is nonzero, as required by the original equations.</p>
+</section>
+<section id="q8">
+  <h2>Question 8 · Inverse of a diagonal matrix</h2>
+  <p>Products of diagonal matrices multiply the corresponding diagonal entries. Replace x, y, and z by 1/x, 1/y, and 1/z so that each diagonal product is 1. All off-diagonal entries remain zero. This gives <strong>option (A)</strong>.</p>
+</section>
+<section id="q9">
+  <h2>Question 9 · Finding the range of a determinant</h2>
+  <p>Write s = sin θ. Expanding along the first row gives (1 + s²) − s(−s + s) + (s² + 1) = 2(1 + s²). Over the stated interval s² reaches every value from 0 through 1, including both endpoints. The range is <strong>[2, 4], option (D)</strong>.</p>
+</section>
