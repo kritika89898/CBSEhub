@@ -92,6 +92,32 @@ tbody tr:hover { background: var(--soft); }
 .question-nav a { min-width: 2rem; text-align: center; padding: .28rem .16rem; }
 .worked table { margin-block: .8rem 1.15rem; }
 .worked td, .worked th { overflow-wrap: anywhere; }
+.math-worked section[id^="q"] { margin-top: 1.9rem; padding-top: 1.35rem; }
+.math-worked math { font-size: 1.08em; }
+.math-steps {
+  margin-block: .65rem 1.1rem;
+  padding: .15rem 0 .15rem .95rem;
+  font: 1.19rem/1.85 "Cambria Math", "STIX Two Math", serif;
+  overflow-x: auto;
+}
+.math-steps > div { min-height: 1.85em; }
+.math-steps > div + div { padding-inline-start: 1.1em; }
+.math-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-block: 1rem 1.25rem;
+}
+.math-comparison > div + div { border-inline-start: 1px solid var(--line); }
+.math-comparison h3 {
+  margin: 0;
+  padding: .5rem .95rem;
+  color: var(--link);
+  border-block-end: 2px solid var(--accent);
+  font-size: .95rem;
+  letter-spacing: .04em;
+}
+.math-comparison .math-steps { margin: .55rem 0 .45rem; padding-inline-end: .65rem; }
+.math-result { color: var(--heading); font-weight: 700; }
 .worked section[id^="q"] { border-top: 1px solid var(--line); padding-top: 1.15rem; margin-top: 1.45rem; scroll-margin-top: 1rem; }
 .worked li { margin-bottom: .48rem; }
 .roman { list-style-type: lower-roman; }
@@ -113,11 +139,20 @@ figcaption, .edition { color: var(--muted); font-size: .9rem; margin-top: .42rem
   .home-intro { margin-top: .35rem; }
 }
 
+@media (max-width: 32rem) {
+  .math-comparison { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+  .math-comparison > div + div { border-inline-start: 0; }
+}
+
 @media print {
   :root, [data-theme="dark"] { color-scheme: light; --page: #fff; --ink: #141414; --heading: #141414; --muted: #444; --line: #aaa; }
   .skip, .site-header, .subject-nav, .site-footer, .breadcrumbs, .reading-aside, .print-control, .question-nav, .back-link { display: none; }
   .wrap, .worked { width: 100%; max-width: none; }
   main { padding: 0; }
   .reading-layout { display: block; }
+  .math-comparison { grid-template-columns: repeat(2, minmax(0, 1fr)); break-inside: avoid; }
+  .math-comparison > div + div { border-inline-start: 1px solid var(--line); }
+  .math-comparison h3 { color: #141414; border-block-end-color: #555; }
+  .math-steps { overflow: visible; }
   h2 { break-after: avoid; }
 }

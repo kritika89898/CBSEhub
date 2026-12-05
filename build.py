@@ -190,6 +190,7 @@ def exercise_page(subject, chapter, record):
     )
     reprint = record.get("solutionReprint") or chapter.get("indexedReprint")
     edition_note = f'<p class="edition">Exercise checked against the NCERT {escape(reprint)} reprint.</p>' if reprint else ""
+    reading_class = "worked math-worked" if subject == "mathematics" else "worked"
     return f"""
     {path}
     <div class="reading-layout">
@@ -197,7 +198,7 @@ def exercise_page(subject, chapter, record):
         <h2>In this chapter</h2><a href="../">Chapter overview</a>
         {related}
       </nav></aside>
-      <article class="worked">
+      <article class="{reading_class}">
         <div class="exercise-heading"><section class="intro">
           <p class="eyebrow">{escape(chapter_title)}</p><h1>{escape(title)}</h1>
           <p class="lead">{count} worked solutions · Class 12 {label}</p>
