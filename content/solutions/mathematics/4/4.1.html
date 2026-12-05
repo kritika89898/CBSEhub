@@ -1,0 +1,39 @@
+<section id="q1">
+  <h2>Question 1. A two-by-two determinant</h2>
+  <p>Use the leading diagonal product minus the other diagonal product: 2(−1) − 4(−5) = −2 + 20 = <strong>18</strong>.</p>
+</section>
+
+<section id="q2">
+  <h2>Question 2. Two determinants with variables</h2>
+  <p>(i) The two diagonal products give cos²θ − (−sin²θ) = <strong>1</strong>.</p><p>(ii) Both terms have a factor x + 1. Factoring it from the difference gives (x + 1)[x² − x + 1 − (x − 1)] = <strong>(x + 1)(x² − 2x + 2)</strong>.</p>
+</section>
+
+<section id="q3">
+  <h2>Question 3. Scaling a two-by-two matrix</h2>
+  <p>The determinant of A is 1(2) − 2(4) = −6. In 2A the diagonal products give 2(4) − 4(8) = −24. This equals 4(−6), as each of the two rows was scaled by 2.</p>
+</section>
+
+<section id="q4">
+  <h2>Question 4. Scaling a triangular matrix</h2>
+  <p>For the given upper triangular matrix, multiply its diagonal entries to get |A| = 1·1·4 = 4. The scaled matrix remains upper triangular with diagonal 3, 3 and 12, so |3A| = 3·3·12 = 108 = 27|A|.</p>
+</section>
+
+<section id="q5">
+  <h2>Question 5. Choosing an efficient cofactor expansion</h2>
+  <ol class="roman"><li>Expand along the second row, where only column 3 contributes. The cofactor sign is negative and the entry is −1, giving 3(−5) − (−1)3 = <strong>−12</strong>.</li><li>Expand along the first row: 3[1·1 − (−2)3] + 4[1·1 − (−2)2] + 5[1·3 − 1·2] = 21 + 20 + 5 = <strong>46</strong>.</li><li>Expand along the first row: the terms are −1[0 − (−3)(−2)] and 2[(−1)3 − 0]. Their sum is 6 − 6 = <strong>0</strong>.</li><li>Expand along the first row: 2[0 − (−1)(−5)] + [0 − (−1)3] − 2[0 − 2·3] = −10 + 3 + 12 = <strong>5</strong>.</li></ol><p>The expansion can use any row or column without changing the result.</p>
+</section>
+
+<section id="q6">
+  <h2>Question 6. Recognizing dependent rows</h2>
+  <p>The third row equals 3 times the first row plus the second row: (5, 4, −9) = 3(1, 1, −2) + (2, 1, −3). Subtract this combination from the third row without changing the determinant. A zero row remains, so |A| = <strong>0</strong>.</p>
+</section>
+
+<section id="q7">
+  <h2>Question 7. Solving two determinant equalities</h2>
+  <p>(i) The left determinant is 2 − 20 = −18, while the right is 2x² − 24. Equality gives x² = 3, so <strong>x = ±√3</strong>.</p><p>(ii) The left determinant is 10 − 12 = −2, while the right is 5x − 6x = −x. Thus <strong>x = 2</strong>.</p>
+</section>
+
+<section id="q8">
+  <h2>Question 8. Comparing determinants with equal off-diagonal products</h2>
+  <p>The left side is x² − 2·18, and the right side is 6² − 2·18 = 0. Thus x² = 36. Both 6 and −6 work, so choose <strong>B, ±6</strong>.</p>
+</section>

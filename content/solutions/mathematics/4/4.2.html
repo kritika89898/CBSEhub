@@ -1,0 +1,24 @@
+<section id="q1">
+  <h2>Question 1. Finding the areas of three triangles</h2>
+  <p>For vertices P, Q and R, use half the absolute determinant with the coordinate rows and a final column of 1s. Subtracting the first row from the other two reduces this to the two-by-two determinant of Q − P and R − P.</p><ol class="roman"><li>The difference vectors are (5, 0) and (3, 3). The determinant is 5·3 − 0·3 = 15, so the area is <strong>15/2</strong>.</li><li>The difference vectors are (−1, −6) and (8, 1). The determinant is −1 + 48 = 47, so the area is <strong>47/2</strong>.</li><li>The difference vectors are (5, 5) and (1, −5). The determinant is −25 − 5 = −30, giving area <strong>15</strong>.</li></ol><p>All areas are in square units.</p>
+</section>
+
+<section id="q2">
+  <h2>Question 2. Checking collinearity from coordinate sums</h2>
+  <p>For all three points, the sum of the two coordinates is a + b + c. Thus every point lies on x + y = a + b + c. Equivalently, in the triangle determinant, the sum of the first two columns is (a + b + c) times the third column, so its value and the resulting triangle area are zero.</p>
+</section>
+
+<section id="q3">
+  <h2>Question 3. Recovering k from the area</h2>
+  <p>(i) The x-axis base has length |4 − k| and perpendicular height 2, so the area equals |4 − k|. Setting it to 4 gives <strong>k = 0 or k = 8</strong>.</p><p>(ii) The y-axis base has length |k − 4| and the distance of the remaining point from that axis is 2. The area again equals |k − 4|, giving <strong>k = 0 or k = 8</strong>.</p>
+</section>
+
+<section id="q4">
+  <h2>Question 4. Deriving line equations with determinants</h2>
+  <p>Set the triangle determinant to zero for the two given points and an arbitrary point (x, y) on their line. After subtracting the first row from the other two, the remaining determinant uses the coordinate differences.</p><p>(i) The first two points differ by (2, 4). Thus 2(y − 2) − 4(x − 1) = 0, which simplifies to <strong>y = 2x</strong>.</p><p>(ii) The first two points differ by (6, 2). Thus 6(y − 1) − 2(x − 3) = 0, which simplifies to <strong>x = 3y</strong>.</p>
+</section>
+
+<section id="q5">
+  <h2>Question 5. A horizontal base with fixed area</h2>
+  <p>The horizontal base at y = 4 has length |k − 5|. The remaining vertex is 10 units from this line, so the area is 5|k − 5|. Equating it to 35 gives |k − 5| = 7 and <strong>k = 12 or k = −2</strong>, option <strong>D</strong>.</p>
+</section>
