@@ -35,7 +35,7 @@
         <nav class="question-nav" aria-label="Jump to question"><strong>Jump to question</strong><div><a href="#q1" aria-label="Question 1">1</a><a href="#q2" aria-label="Question 2">2</a><a href="#q3" aria-label="Question 3">3</a><a href="#q4" aria-label="Question 4">4</a><a href="#q5" aria-label="Question 5">5</a><a href="#q6" aria-label="Question 6">6</a><a href="#q7" aria-label="Question 7">7</a><a href="#q8" aria-label="Question 8">8</a></div></nav>
         <section id="q1">
   <h2>Question 1. A two-by-two determinant</h2>
-  <p>Subtract the second diagonal product from the first.</p>
+  <p>For a 2 × 2 determinant, multiply the entries on each diagonal. Subtract the top-right to bottom-left product from the top-left to bottom-right product. The second product is negative here, so subtracting it adds 20.</p>
   <div class="math-steps">
     <div>|A| = 2(−1) − 4(−5)</div>
     <div>= −2 + 20</div>
@@ -92,17 +92,14 @@
 
 <section id="q7">
   <h2>Question 7. Solving two determinant equalities</h2>
-  <p><strong>(i)</strong> Evaluate both determinants before equating their values.</p>
-  <div class="math-comparison">
-    <div><h3>L.H.S.</h3><div class="math-steps"><div>2 − 20</div><div>= −18</div></div></div>
-    <div><h3>R.H.S.</h3><div class="math-steps"><div>(2x)(x) − 4(6)</div><div>= 2x² − 24</div></div></div>
+  <p><strong>(i)</strong> The determinant on the left simplifies to −18. Subtract the diagonal products on the right to obtain the first equation below. Add 24 to both sides, then divide by 2.</p>
+  <div class="math-steps">
+    <div><math><mo>−</mo><mn>18</mn><mo>=</mo><mn>2</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>24</mn></math></div>
+    <div><math><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>3</mn></math></div>
+    <div class="math-result"><math><mi>x</mi><mo>=</mo><mo>±</mo><msqrt><mn>3</mn></msqrt></math></div>
   </div>
-  <div class="math-steps"><div>−18 = 2x² − 24</div><div>2x² = 6</div><div class="math-result">x = ±√3</div></div>
-  <p><strong>(ii)</strong> Use the same method on the second pair.</p>
-  <div class="math-comparison">
-    <div><h3>L.H.S.</h3><div class="math-steps"><div>10 − 12</div><div>= −2</div></div></div>
-    <div><h3>R.H.S.</h3><div class="math-steps"><div>5x − 6x</div><div>= −x</div></div></div>
-  </div>
+  <p>Both signs work because either value squares to 3.</p>
+  <p><strong>(ii)</strong> The left determinant is 10 − 12 = −2. The right determinant is 5x − 6x = −x. Equate them and multiply both sides by −1.</p>
   <div class="math-steps"><div>−2 = −x</div><div class="math-result">x = 2</div></div>
 </section>
 

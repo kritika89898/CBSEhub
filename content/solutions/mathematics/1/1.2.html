@@ -1,10 +1,10 @@
 <section id="q1">
   <h2>Question 1. The reciprocal map</h2>
   <p>For nonzero inputs, if 1/x₁ = 1/x₂, multiplying by x₁x₂ gives x₁ = x₂. This proves injectivity.</p>
-  <p>Given any nonzero target y, choose x = 1/y.</p>
+  <p>To check surjectivity, start with any nonzero target y and solve f(x) = y for the input. Since f takes the reciprocal, the input must be the reciprocal of y. This input is nonzero, so it is allowed.</p>
   <div class="math-steps">
-    <div>f(1/y) = 1/(1/y)</div>
-    <div class="math-result">= y</div>
+    <div><math><mi>f</mi><mo>(</mo><mfrac><mn>1</mn><mi>y</mi></mfrac><mo>)</mo><mo>=</mo><mfrac><mn>1</mn><mfrac><mn>1</mn><mi>y</mi></mfrac></mfrac></math></div>
+    <div class="math-result"><math><mo>=</mo><mi>y</mi></math></div>
   </div>
   <p>Every target occurs, so the map is surjective. Together with injectivity, this proves bijectivity.</p>
   <p>Restricting x to the natural numbers preserves injectivity, but every output is positive. The nonzero real target −1 has no preimage, so the restricted map is not onto.</p>
