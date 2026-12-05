@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Class 12 CBSE chapter resources and step-by-step worked solutions.">
+  <title>Relations and Functions · Miscellaneous exercise | CBSE Study Hub</title>
+  <script src="../../../../assets/theme.js"></script>
+  <link rel="stylesheet" href="../../../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="wordmark" href="../../../../"><span class="book" aria-hidden="true"></span>CBSE Study Hub</a>
+      <button class="theme-control" type="button" hidden></button>
+    </div>
+  </header>
+  <nav class="subject-nav" aria-label="Class 12 subjects"><div class="wrap">
+    <a href="../../../../">Class 12</a><a href="../../../../class-12/mathematics/" aria-current="true">Mathematics</a><a href="../../../../class-12/physics/">Physics</a><a href="../../../../class-12/chemistry/">Chemistry</a>
+  </div></nav>
+  <main id="main" class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../../../">Class 12</a><span aria-hidden="true">/</span><a href="../../">Mathematics</a><span aria-hidden="true">/</span><a href="../">Relations and Functions</a><span aria-hidden="true">/</span><span aria-current="page">Miscellaneous exercise</span></nav>
+    <div class="reading-layout">
+      <aside class="reading-aside"><nav aria-label="In this chapter">
+        <h2>In this chapter</h2><a href="../">Chapter overview</a>
+        <a href="../exercise-1-1/">Exercise 1.1</a><a href="../exercise-1-2/">Exercise 1.2</a><a href="../miscellaneous/" aria-current="page">Miscellaneous exercise</a>
+      </nav></aside>
+      <article class="worked">
+        <div class="exercise-heading"><section class="intro">
+          <p class="eyebrow">Relations and Functions</p><h1>Miscellaneous exercise</h1>
+          <p class="lead">7 worked solutions · Class 12 Mathematics</p>
+        </section><button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button></div>
+        <p>The solutions follow the textbook’s question numbering.</p>
+        <nav class="question-nav" aria-label="Jump to question"><strong>Jump to question</strong><div><a href="#q1" aria-label="Question 1">1</a><a href="#q2" aria-label="Question 2">2</a><a href="#q3" aria-label="Question 3">3</a><a href="#q4" aria-label="Question 4">4</a><a href="#q5" aria-label="Question 5">5</a><a href="#q6" aria-label="Question 6">6</a><a href="#q7" aria-label="Question 7">7</a></div></nav>
+        <section id="q1">
+  <h2>Question 1. A bijection onto an open interval</h2>
+  <p>First, |f(x)| = |x|/(1 + |x|) &lt; 1, so each output lies in the given interval.</p>
+  <p>For any y in that interval, the sign of x must match the sign of y because 1 + |x| is positive. From |y| = |x|/(1 + |x|), get |x| = |y|/(1 − |y|). Combining the magnitude and sign gives the only possible input, x = y/(1 − |y|).</p>
+  <p>This input is well-defined, since |y| &lt; 1. Substitution makes 1 + |x| equal to 1/(1 − |y|) and gives f(x) = y. Each output y in the interval therefore has exactly one preimage, proving bijectivity.</p>
+</section>
+
+<section id="q2">
+  <h2>Question 2. Cubing on the real line</h2>
+  <p>Suppose x³ = y³. The real cube root of both sides gives x = y. Thus two distinct real inputs cannot give the same cube, and the function is injective.</p>
+</section>
+
+<section id="q3">
+  <h2>Question 3. Comparing subsets</h2>
+  <p>Because X is nonempty, the empty set is properly contained in X. The reverse containment fails. That gives a pair in the relation whose reverse is absent, so it is not symmetric and cannot be an equivalence relation.</p>
+  <p>This argument works whether the subset notation permits equality or is used for strict containment.</p>
+</section>
+
+<section id="q4">
+  <h2>Question 4. Counting onto functions</h2>
+  <p>There are n inputs and n targets. Using one target twice would leave at most n − 1 different outputs, so an onto function must use every target exactly once.</p>
+  <p>There are n choices for the first output, n − 1 for the second, and so on down to 1. The number of functions is <strong>n!</strong>.</p>
+</section>
+
+<section id="q5">
+  <h2>Question 5. Checking equality on a finite domain</h2>
+  <p>The maps have the same domain and co-domain. Evaluate both expressions at each input to check equality.</p>
+  <table>
+    <caption>Comparison of the two functions at every input</caption>
+    <thead><tr><th scope="col">x</th><th scope="col">f(x)</th><th scope="col">g(x)</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">−1</th><td>2</td><td>2</td></tr>
+      <tr><th scope="row">0</th><td>0</td><td>0</td></tr>
+      <tr><th scope="row">1</th><td>0</td><td>0</td></tr>
+      <tr><th scope="row">2</th><td>2</td><td>2</td></tr>
+    </tbody>
+  </table>
+  <p>The two columns match at all four inputs, so f = g.</p>
+</section>
+
+<section id="q6">
+  <h2>Question 6. Counting reflexive, symmetric relations</h2>
+  <p>Reflexivity supplies all three loops. Symmetry supplies (2, 1) and (3, 1) because (1, 2) and (1, 3) are required. That leaves only (2, 3) and (3, 2) as a pair that can be included together or omitted together.</p>
+  <p>Including both gives all nine ordered pairs and produces a transitive relation. Omitting both breaks transitivity: (2, 1) and (1, 3) occur, but (2, 3) does not. Exactly <strong>one</strong> relation works, so choose <strong>A</strong>.</p>
+</section>
+
+<section id="q7">
+  <h2>Question 7. Counting equivalence relations</h2>
+  <p>An equivalence relation partitions the set into equivalence classes. Since (1, 2) belongs to the relation, 1 and 2 must be in the same class.</p>
+  <p>There are just two possibilities for 3: join that same class, giving {1, 2, 3}, or form its own class, giving {1, 2} and {3}. Each partition defines one equivalence relation, so choose <strong>B</strong>.</p>
+</section>
+
+        <p class="edition">Exercise checked against the NCERT 2026–27 reprint.</p>
+        <p class="back-link"><a href="../">Back to Relations and Functions</a></p>
+      </article>
+    </div></main>
+  <footer class="site-footer"><div class="wrap">
+    <span>CBSE Study Hub</span>
+    <a href="https://ncert.nic.in/">Official NCERT website</a>
+    <a href="https://cbseacademic.nic.in/curriculum_2027.html">CBSE curriculum</a>
+  </div></footer>
+</body>
+</html>

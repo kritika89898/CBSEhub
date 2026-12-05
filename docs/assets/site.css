@@ -69,6 +69,7 @@ h2 { font-size: 1.28rem; letter-spacing: -.015em; margin: 0 0 .85rem; }
 .related ul { list-style: none; padding: 0; margin: 0; }
 .related li { margin-bottom: .62rem; }
 table { width: 100%; border-collapse: collapse; text-align: left; }
+caption { text-align: left; font-weight: 650; color: var(--heading); margin-block: .5rem; }
 thead { background: var(--panel); color: var(--heading); border-top: 1px solid var(--line); }
 th, td { padding: .75rem .85rem; border-bottom: 1px solid var(--line); vertical-align: top; }
 tbody th { font-weight: 590; }
@@ -89,6 +90,8 @@ tbody tr:hover { background: var(--soft); }
 .question-nav { margin-block: 1.1rem; }
 .question-nav div { display: flex; flex-wrap: wrap; gap: .1rem .25rem; }
 .question-nav a { min-width: 2rem; text-align: center; padding: .28rem .16rem; }
+.worked table { margin-block: .8rem 1.15rem; }
+.worked td, .worked th { overflow-wrap: anywhere; }
 .worked section[id^="q"] { border-top: 1px solid var(--line); padding-top: 1.15rem; margin-top: 1.45rem; scroll-margin-top: 1rem; }
 .worked li { margin-bottom: .48rem; }
 .roman { list-style-type: lower-roman; }

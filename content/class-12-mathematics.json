@@ -4,46 +4,165 @@
     {
       "number": 1,
       "title": "Relations and Functions",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "1.1",
-          "title": "Exercise 1.1"
+          "title": "Exercise 1.1",
+          "questionCount": 16,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16"
+          ],
+          "solutionReprint": "2025-26 and 2026-27"
         },
         {
           "id": "1.2",
-          "title": "Exercise 1.2"
+          "title": "Exercise 1.2",
+          "questionCount": 12,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "solutionReprint": "2026–27"
         },
         {
           "id": "miscellaneous",
-          "title": "Miscellaneous exercise"
+          "title": "Miscellaneous exercise",
+          "questionCount": 7,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "solutionReprint": "2026–27"
         }
       ]
     },
     {
       "number": 2,
       "title": "Inverse Trigonometric Functions",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "2.1",
-          "title": "Exercise 2.1"
+          "title": "Exercise 2.1",
+          "questionCount": 14,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "solutionReprint": "2026–27"
         },
         {
           "id": "2.2",
-          "title": "Exercise 2.2"
+          "title": "Exercise 2.2",
+          "questionCount": 15,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "solutionReprint": "2026–27"
         },
         {
           "id": "miscellaneous",
-          "title": "Miscellaneous exercise"
+          "title": "Miscellaneous exercise",
+          "questionCount": 14,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "solutionReprint": "2026–27"
         }
       ]
     },
     {
       "number": 3,
       "title": "Matrices",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "3.1",
-          "title": "Exercise 3.1"
+          "title": "Exercise 3.1",
+          "questionCount": 10,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "solutionReprint": "2026–27"
         },
         {
           "id": "3.2",
@@ -55,17 +174,38 @@
         },
         {
           "id": "3.4",
-          "title": "Exercise 3.4"
+          "title": "Exercise 3.4",
+          "questionCount": 1,
+          "questionIds": [
+            "1"
+          ],
+          "solutionReprint": "2026–27"
         },
         {
           "id": "miscellaneous",
-          "title": "Miscellaneous exercise"
+          "title": "Miscellaneous exercise",
+          "questionCount": 11,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "solutionReprint": "2026–27"
         }
       ]
     },
     {
       "number": 4,
       "title": "Determinants",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "4.1",
@@ -96,6 +236,7 @@
     {
       "number": 5,
       "title": "Continuity and Differentiability",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "5.1",
@@ -134,6 +275,7 @@
     {
       "number": 6,
       "title": "Application of Derivatives",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "6.1",
@@ -156,6 +298,7 @@
     {
       "number": 7,
       "title": "Integrals",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "7.1",
@@ -206,6 +349,7 @@
     {
       "number": 8,
       "title": "Application of Integrals",
+      "indexedReprint": "2025-26",
       "exercises": [
         {
           "id": "8.1",
@@ -220,6 +364,7 @@
     {
       "number": 9,
       "title": "Differential Equations",
+      "indexedReprint": "2025-26",
       "exercises": [
         {
           "id": "9.1",
@@ -250,6 +395,7 @@
     {
       "number": 10,
       "title": "Vector Algebra",
+      "indexedReprint": "2025-26",
       "exercises": [
         {
           "id": "10.1",
@@ -276,6 +422,7 @@
     {
       "number": 11,
       "title": "Three Dimensional Geometry",
+      "indexedReprint": "2025-26",
       "exercises": [
         {
           "id": "11.1",
@@ -294,6 +441,7 @@
     {
       "number": 12,
       "title": "Linear Programming",
+      "indexedReprint": "2025-26",
       "exercises": [
         {
           "id": "12.1",
@@ -304,6 +452,7 @@
     {
       "number": 13,
       "title": "Probability",
+      "indexedReprint": "2025-26",
       "exercises": [
         {
           "id": "13.1",

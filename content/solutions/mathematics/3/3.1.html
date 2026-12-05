@@ -1,0 +1,66 @@
+<section id="q1">
+  <h2>Question 1 · Reading the order and entries</h2>
+  <p>Count rows first, then columns. There are three rows and four columns, so the order is <strong>3 × 4</strong> and the matrix contains <strong>12 entries</strong>.</p>
+  <p>The subscripts tell us where to look. For example, <var>a</var><sub>13</sub> is in row 1, column 3.</p>
+  <table>
+    <caption>Entries at the requested positions</caption>
+    <thead><tr><th scope="col">Entry</th><th scope="col">Value</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><var>a</var><sub>13</sub></th><td>19</td></tr>
+      <tr><th scope="row"><var>a</var><sub>21</sub></th><td>35</td></tr>
+      <tr><th scope="row"><var>a</var><sub>33</sub></th><td>−5</td></tr>
+      <tr><th scope="row"><var>a</var><sub>24</sub></th><td>12</td></tr>
+      <tr><th scope="row"><var>a</var><sub>23</sub></th><td>5/2</td></tr>
+    </tbody>
+  </table>
+</section>
+<section id="q2">
+  <h2>Question 2 · Orders for 24 and 13 entries</h2>
+  <p>Find every positive factor pair of the total, then allow either factor to be the row count. For 24, the unordered factor pairs are (1, 24), (2, 12), (3, 8), and (4, 6). The orders are <strong>1 × 24, 2 × 12, 3 × 8, 4 × 6, 6 × 4, 8 × 3, 12 × 2, and 24 × 1</strong>.</p>
+  <p>Since 13 is prime, its only orders are <strong>1 × 13 and 13 × 1</strong>.</p>
+</section>
+<section id="q3">
+  <h2>Question 3 · Orders for 18 and 5 entries</h2>
+  <p>The factor pairs of 18 start with 1 × 18, 2 × 9, and 3 × 6. Including the reversed orders gives <strong>1 × 18, 2 × 9, 3 × 6, 6 × 3, 9 × 2, and 18 × 1</strong>. For the prime total 5, the orders are <strong>1 × 5 and 5 × 1</strong>.</p>
+</section>
+<section id="q4">
+  <h2>Question 4 · Building three 2 × 2 matrices</h2>
+  <p>For each rule, fill the positions in row order: (1, 1), (1, 2), (2, 1), (2, 2). Each result is shown row by row.</p>
+  <ol class="roman">
+    <li>For example, the upper-right entry is (1 + 2)²/2 = 9/2. The result is <strong>[[2, 9/2], [9/2, 8]]</strong>.</li>
+    <li>The upper-right entry uses 1/2, while the lower-left uses 2/1. The result is <strong>[[1, 1/2], [2, 1]]</strong>.</li>
+    <li>Double the column index before adding the row index. The upper-right entry is (1 + 2·2)²/2 = 25/2. The result is <strong>[[9/2, 25/2], [8, 18]]</strong>.</li>
+  </ol>
+</section>
+<section id="q5">
+  <h2>Question 5 · Building two 3 × 4 matrices</h2>
+  <ol class="roman">
+    <li>Fix the row index and let the column index run from 1 through 4. For example, the first row comes from half the absolute values of −2, −1, 0, and 1. The matrix in row order is <strong>[[1, 1/2, 0, 1/2], [5/2, 2, 3/2, 1], [4, 7/2, 3, 5/2]]</strong>.</li>
+    <li>For a fixed row, the entries decrease by 1 as the column index increases. Moving down a row adds 2 at each position. The result is <strong>[[1, 0, −1, −2], [3, 2, 1, 0], [5, 4, 3, 2]]</strong>.</li>
+  </ol>
+</section>
+<section id="q6">
+  <h2>Question 6 · Equating matching entries</h2>
+  <ol class="roman">
+    <li>The top-left entries give y = 4, the top-right give z = 3, and the bottom-left give x = 1. Thus <strong>(x, y, z) = (1, 4, 3)</strong>.</li>
+    <li>We get x + y = 6, xy = 8, and z = 0. Thus x and y are the roots of t² − 6t + 8 = (t − 2)(t − 4). Both <strong>(x, y, z) = (2, 4, 0)</strong> and <strong>(4, 2, 0)</strong> work.</li>
+    <li>Subtract x + z = 5 from x + y + z = 9 to get y = 4. Then y + z = 7 gives z = 3, and x + z = 5 gives x = 2. Hence <strong>(x, y, z) = (2, 4, 3)</strong>.</li>
+  </ol>
+</section>
+<section id="q7">
+  <h2>Question 7 · Solving for four entries</h2>
+  <p>The first column gives a − b = −1 and 2a − b = 0. Subtract the first equation from the second to get a = 1, then substitute to get b = 2.</p>
+  <p>The second column gives 2a + c = 5 and 3c + d = 13. These give c = 3 and d = 4. Thus <strong>(a, b, c, d) = (1, 2, 3, 4)</strong>.</p>
+</section>
+<section id="q8">
+  <h2>Question 8 · When a matrix is square</h2>
+  <p>A square matrix has equal row and column counts. For order m × n, this requires <strong>m = n, option (C)</strong>.</p>
+</section>
+<section id="q9">
+  <h2>Question 9 · Detecting inconsistent matrix equations</h2>
+  <p>The top-left entries would give 3x + 7 = 0, so x = −7/3. But the bottom-right entries would give 2 − 3x = 4, so x = −2/3. A single x cannot satisfy both equations. The matrices cannot be equal, so the answer is <strong>option (B)</strong>.</p>
+</section>
+<section id="q10">
+  <h2>Question 10 · Counting binary matrices</h2>
+  <p>There are nine positions in the matrix. Each independently permits two choices, 0 or 1. The multiplication rule gives 2<sup>9</sup> = <strong>512, option (D)</strong>.</p>
+</section>

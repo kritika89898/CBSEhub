@@ -1,8 +1,10 @@
 """Generate the static Class 12 study library in docs/."""
 
 from html import escape
+from html.parser import HTMLParser
 import json
 from pathlib import Path
+import re
 
 
 ROOT = Path(__file__).resolve().parent
@@ -12,6 +14,40 @@ SUBJECTS = ("mathematics", "physics", "chemistry")
 LABELS = {"mathematics": "Mathematics", "physics": "Physics", "chemistry": "Chemistry"}
 MATH_CHAPTER = "class-12/mathematics/relations-and-functions/"
 PILOT = MATH_CHAPTER + "exercise-1-1/"
+
+
+def slugify(text):
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def exercise_slug(exercise_id):
+    if re.fullmatch(r"\d+\.\d+", exercise_id):
+        return "exercise-" + exercise_id.replace(".", "-")
+    return slugify(exercise_id)
+
+
+class AnswerSections(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.ids = []
+
+    def handle_starttag(self, tag, attributes):
+        question = dict(attributes).get("id", "")
+        if tag == "section" and re.fullmatch(r"q\d+", question):
+            self.ids.append(question)
+
+
+def attach_solution(subject, chapter, record):
+    source = CONTENT / "solutions" / subject / str(chapter["number"]) / f'{record["id"]}.html'
+    if not source.is_file():
+        return
+    solution = source.read_text(encoding="utf-8")
+    sections = AnswerSections()
+    sections.feed(solution)
+    count = record.get("questionCount")
+    if not count or sections.ids != [f"q{number}" for number in range(1, count + 1)]:
+        raise ValueError(f"Question coverage does not match catalog: {source}")
+    record["solution"] = solution
 
 
 def write_page(route, title, body, *, subject=None):
@@ -65,7 +101,9 @@ def breadcrumbs(items):
 def home(catalog):
     rows = []
     for slug, subject in catalog.items():
-        ready = '<a href="' + PILOT + '">Exercise 1.1</a>' if slug == "mathematics" else '<span class="muted">In preparation</span>'
+        exercises = [record for chapter in subject["chapters"] for record in chapter["exercises"]]
+        available = sum("solution" in record for record in exercises)
+        ready = f'{available} of {len(exercises)} available'
         rows.append(f'<tr><th scope="row"><a href="class-12/{slug}/">{LABELS[slug]}</a></th>'
                     f'<td>{len(subject["chapters"])}</td><td>{ready}</td></tr>')
     return f"""
@@ -95,12 +133,12 @@ def subject_page(slug, subject):
     rows = []
     for chapter in subject["chapters"]:
         number = chapter["number"]
-        chapter_title = escape(chapter["title"])
-        resources = '<span class="muted">In preparation</span>'
-        if slug == "mathematics" and number == 1:
-            chapter_title = f'<a href="relations-and-functions/">{chapter_title}</a>'
-            resources = '<a href="relations-and-functions/exercise-1-1/">Exercise 1.1 solutions</a>'
-        rows.append(f'<tr><td class="number">{number}</td><th scope="row">{chapter_title}</th><td>{resources}</td></tr>')
+        chapter_title = f'<a href="{chapter["slug"]}/">{escape(chapter["title"])}</a>'
+        exercises = chapter["exercises"]
+        available = sum("solution" in record for record in exercises)
+        progress = f'{available} of {len(exercises)} available' if available else "In preparation"
+        rows.append(f'<tr><td class="number">{number}</td><th scope="row">{chapter_title}</th>'
+                    f'<td>{len(exercises)}</td><td>{progress}</td></tr>')
     return f"""
     {breadcrumbs([("Class 12", "../../"), (label, None)])}
     <section class="intro"><h1>Class 12 {label}</h1>
@@ -109,49 +147,66 @@ def subject_page(slug, subject):
         <a href="https://ncert.nic.in/">Official NCERT website</a></div>
     </section>
     <section aria-labelledby="chapter-title"><h2 id="chapter-title">Chapter resources</h2>
-      <table><thead><tr><th scope="col">No.</th><th scope="col">Chapter</th><th scope="col">Worked solutions</th></tr></thead>
+      <table><thead><tr><th scope="col">No.</th><th scope="col">Chapter</th><th scope="col">Exercises</th><th scope="col">Worked solutions</th></tr></thead>
       <tbody>{"".join(rows)}</tbody></table>
     </section>"""
 
 
-def chapter_page(chapter):
+def chapter_page(subject, chapter):
     rows = []
     for record in chapter["exercises"]:
         status = '<span class="muted">In preparation</span>'
-        if record["id"] == "1.1":
-            status = '<a href="exercise-1-1/">Read all 16 solutions</a>'
-        rows.append(f'<tr><th scope="row">{escape(record["title"])}</th><td>{status}</td></tr>')
+        count = record.get("questionCount")
+        if "solution" in record:
+            status = f'<a href="{exercise_slug(record["id"])}/">Read solutions</a>'
+        question_count = str(count) if count is not None else "To be verified"
+        rows.append(f'<tr><th scope="row">{escape(record["title"])}</th><td>{question_count}</td><td>{status}</td></tr>')
+    title = chapter["title"]
+    label = LABELS[subject]
+    edition = chapter.get("indexedReprint")
+    edition_note = f'<p class="edition">Exercise index checked against the NCERT {escape(edition)} reprint.</p>' if edition else ""
     return f"""
-    {breadcrumbs([("Class 12", "../../../"), ("Mathematics", "../"), ("Relations and Functions", None)])}
-    <section class="intro"><h1>Relations and Functions</h1><p class="lead">Chapter 1 · Class 12 Mathematics</p></section>
+    {breadcrumbs([("Class 12", "../../../"), (label, "../"), (title, None)])}
+    <section class="intro"><h1>{escape(title)}</h1><p class="lead">Chapter {chapter["number"]} · Class 12 {label}</p></section>
     <section aria-labelledby="exercises-title"><h2 id="exercises-title">Exercises</h2>
-      <table><thead><tr><th scope="col">Exercise</th><th scope="col">Worked solutions</th></tr></thead>
+      <table><thead><tr><th scope="col">Exercise</th><th scope="col">Questions</th><th scope="col">Worked solutions</th></tr></thead>
       <tbody>{"".join(rows)}</tbody></table>
-    </section>"""
+    </section>{edition_note}"""
 
 
-def exercise_page():
-    path = breadcrumbs([("Class 12", "../../../../"), ("Mathematics", "../../"),
-                        ("Relations and Functions", "../"), ("Exercise 1.1", None)])
-    links = "".join(f'<a href="#q{n}" aria-label="Question {n}">{n}</a>' for n in range(1, 17))
-    exercise = (CONTENT / "exercise-1-1.html").read_text(encoding="utf-8")
+def exercise_page(subject, chapter, record):
+    label, chapter_title, title = LABELS[subject], chapter["title"], record["title"]
+    path = breadcrumbs([("Class 12", "../../../../"), (label, "../../"),
+                        (chapter_title, "../"), (title, None)])
+    count = record["questionCount"]
+    question_ids = record.get("questionIds") or [str(number) for number in range(1, count + 1)]
+    links = "".join(f'<a href="#q{n}" aria-label="Question {escape(identifier)}">{escape(identifier)}</a>'
+                    for n, identifier in enumerate(question_ids, 1))
+    related = "".join(
+        f'<a href="../{exercise_slug(other["id"])}/"'
+        + (' aria-current="page"' if other is record else "")
+        + f'>{escape(other["title"])}</a>'
+        for other in chapter["exercises"] if "solution" in other
+    )
+    reprint = record.get("solutionReprint") or chapter.get("indexedReprint")
+    edition_note = f'<p class="edition">Exercise checked against the NCERT {escape(reprint)} reprint.</p>' if reprint else ""
     return f"""
     {path}
     <div class="reading-layout">
       <aside class="reading-aside"><nav aria-label="In this chapter">
         <h2>In this chapter</h2><a href="../">Chapter overview</a>
-        <a href="./" aria-current="page">Exercise 1.1</a>
+        {related}
       </nav></aside>
       <article class="worked">
         <div class="exercise-heading"><section class="intro">
-          <p class="eyebrow">Relations and Functions</p><h1>Exercise 1.1</h1>
-          <p class="lead">16 worked solutions · NCERT Mathematics Part I</p>
+          <p class="eyebrow">{escape(chapter_title)}</p><h1>{escape(title)}</h1>
+          <p class="lead">{count} worked solutions · Class 12 {label}</p>
         </section><button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button></div>
-        <p>Keep your textbook open to Exercise 1.1. The solutions follow the textbook’s question numbering.</p>
+        <p>The solutions follow the textbook’s question numbering.</p>
         <nav class="question-nav" aria-label="Jump to question"><strong>Jump to question</strong><div>{links}</div></nav>
-        {exercise}
-        <p class="edition">Exercise numbering checked against the NCERT 2025–26 and 2026–27 reprints.</p>
-        <p class="back-link"><a href="../">Back to Relations and Functions</a></p>
+        {record["solution"]}
+        {edition_note}
+        <p class="back-link"><a href="../">Back to {escape(chapter_title)}</a></p>
       </article>
     </div>"""
 
@@ -160,8 +215,21 @@ catalog = {
     slug: json.loads((CONTENT / f"class-12-{slug}.json").read_text(encoding="utf-8"))
     for slug in SUBJECTS
 }
+for slug, subject in catalog.items():
+    for chapter in subject["chapters"]:
+        chapter["slug"] = slugify(chapter["title"])
+        for record in chapter["exercises"]:
+            attach_solution(slug, chapter, record)
+
 write_page("", "Class 12 study materials", home(catalog))
 for slug, subject in catalog.items():
-    write_page(f"class-12/{slug}/", f"Class 12 {LABELS[slug]}", subject_page(slug, subject), subject=slug)
-write_page(MATH_CHAPTER, "Relations and Functions", chapter_page(catalog["mathematics"]["chapters"][0]), subject="mathematics")
-write_page(PILOT, "Exercise 1.1", exercise_page(), subject="mathematics")
+    route = f"class-12/{slug}/"
+    write_page(route, f"Class 12 {LABELS[slug]}", subject_page(slug, subject), subject=slug)
+    for chapter in subject["chapters"]:
+        chapter_route = f'{route}{chapter["slug"]}/'
+        write_page(chapter_route, chapter["title"], chapter_page(slug, chapter), subject=slug)
+        for record in chapter["exercises"]:
+            if "solution" in record:
+                exercise_route = chapter_route + exercise_slug(record["id"]) + "/"
+                title = f'{chapter["title"]} · {record["title"]}'
+                write_page(exercise_route, title, exercise_page(slug, chapter, record), subject=slug)

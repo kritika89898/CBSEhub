@@ -4,140 +4,362 @@
     {
       "number": 1,
       "title": "Electric Charges and Fields",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "chapter-exercises",
-          "title": "Chapter Exercises"
+          "title": "Chapter Exercises",
+          "questionCount": 23,
+          "questionIds": [
+            "1.1",
+            "1.2",
+            "1.3",
+            "1.4",
+            "1.5",
+            "1.6",
+            "1.7",
+            "1.8",
+            "1.9",
+            "1.10",
+            "1.11",
+            "1.12",
+            "1.13",
+            "1.14",
+            "1.15",
+            "1.16",
+            "1.17",
+            "1.18",
+            "1.19",
+            "1.20",
+            "1.21",
+            "1.22",
+            "1.23"
+          ]
         }
       ]
     },
     {
       "number": 2,
       "title": "Electrostatic Potential and Capacitance",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "chapter-exercises",
-          "title": "Chapter Exercises"
+          "title": "Chapter Exercises",
+          "questionCount": 11,
+          "questionIds": [
+            "2.1",
+            "2.2",
+            "2.3",
+            "2.4",
+            "2.5",
+            "2.6",
+            "2.7",
+            "2.8",
+            "2.9",
+            "2.10",
+            "2.11"
+          ]
         }
       ]
     },
     {
       "number": 3,
       "title": "Current Electricity",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "chapter-exercises",
-          "title": "Chapter Exercises"
+          "title": "Chapter Exercises",
+          "questionCount": 9,
+          "questionIds": [
+            "3.1",
+            "3.2",
+            "3.3",
+            "3.4",
+            "3.5",
+            "3.6",
+            "3.7",
+            "3.8",
+            "3.9"
+          ]
         }
       ]
     },
     {
       "number": 4,
       "title": "Moving Charges and Magnetism",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "chapter-exercises",
-          "title": "Chapter Exercises"
+          "title": "Chapter Exercises",
+          "questionCount": 13,
+          "questionIds": [
+            "4.1",
+            "4.2",
+            "4.3",
+            "4.4",
+            "4.5",
+            "4.6",
+            "4.7",
+            "4.8",
+            "4.9",
+            "4.10",
+            "4.11",
+            "4.12",
+            "4.13"
+          ]
         }
       ]
     },
     {
       "number": 5,
       "title": "Magnetism and Matter",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "chapter-exercises",
-          "title": "Chapter Exercises"
+          "title": "Chapter Exercises",
+          "questionCount": 7,
+          "questionIds": [
+            "5.1",
+            "5.2",
+            "5.3",
+            "5.4",
+            "5.5",
+            "5.6",
+            "5.7"
+          ]
         }
       ]
     },
     {
       "number": 6,
       "title": "Electromagnetic Induction",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "chapter-exercises",
-          "title": "Chapter Exercises"
+          "title": "Chapter Exercises",
+          "questionCount": 8,
+          "questionIds": [
+            "6.1",
+            "6.2",
+            "6.3",
+            "6.4",
+            "6.5",
+            "6.6",
+            "6.7",
+            "6.8"
+          ]
         }
       ]
     },
     {
       "number": 7,
       "title": "Alternating Current",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "chapter-exercises",
-          "title": "Chapter Exercises"
+          "title": "Chapter Exercises",
+          "questionCount": 8,
+          "questionIds": [
+            "7.1",
+            "7.2",
+            "7.3",
+            "7.4",
+            "7.5",
+            "7.6",
+            "7.7",
+            "7.8"
+          ]
         }
       ]
     },
     {
       "number": 8,
       "title": "Electromagnetic Waves",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "chapter-exercises",
-          "title": "Chapter Exercises"
+          "title": "Chapter Exercises",
+          "questionCount": 10,
+          "questionIds": [
+            "8.1",
+            "8.2",
+            "8.3",
+            "8.4",
+            "8.5",
+            "8.6",
+            "8.7",
+            "8.8",
+            "8.9",
+            "8.10"
+          ],
+          "solutionReprint": "2026–27"
         }
       ]
     },
     {
       "number": 9,
       "title": "Ray Optics and Optical Instruments",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "chapter-exercises",
-          "title": "Chapter Exercises"
+          "title": "Chapter Exercises",
+          "questionCount": 31,
+          "questionIds": [
+            "9.1",
+            "9.2",
+            "9.3",
+            "9.4",
+            "9.5",
+            "9.6",
+            "9.7",
+            "9.8",
+            "9.9",
+            "9.10",
+            "9.11",
+            "9.12",
+            "9.13",
+            "9.14",
+            "9.15",
+            "9.16",
+            "9.17",
+            "9.18",
+            "9.19",
+            "9.20",
+            "9.21",
+            "9.22",
+            "9.23",
+            "9.24",
+            "9.25",
+            "9.26",
+            "9.27",
+            "9.28",
+            "9.29",
+            "9.30",
+            "9.31"
+          ]
         }
       ]
     },
     {
       "number": 10,
       "title": "Wave Optics",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "chapter-exercises",
-          "title": "Chapter Exercises"
+          "title": "Chapter Exercises",
+          "questionCount": 6,
+          "questionIds": [
+            "10.1",
+            "10.2",
+            "10.3",
+            "10.4",
+            "10.5",
+            "10.6"
+          ],
+          "solutionReprint": "2026–27"
         }
       ]
     },
     {
       "number": 11,
       "title": "Dual Nature of Radiation and Matter",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "chapter-exercises",
-          "title": "Chapter Exercises"
+          "title": "Chapter Exercises",
+          "questionCount": 11,
+          "questionIds": [
+            "11.1",
+            "11.2",
+            "11.3",
+            "11.4",
+            "11.5",
+            "11.6",
+            "11.7",
+            "11.8",
+            "11.9",
+            "11.10",
+            "11.11"
+          ]
         }
       ]
     },
     {
       "number": 12,
       "title": "Atoms",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "chapter-exercises",
-          "title": "Chapter Exercises"
+          "title": "Chapter Exercises",
+          "questionCount": 9,
+          "questionIds": [
+            "12.1",
+            "12.2",
+            "12.3",
+            "12.4",
+            "12.5",
+            "12.6",
+            "12.7",
+            "12.8",
+            "12.9"
+          ],
+          "solutionReprint": "2026–27"
         }
       ]
     },
     {
       "number": 13,
       "title": "Nuclei",
+      "indexedReprint": "2026-27",
       "exercises": [
         {
           "id": "chapter-exercises",
-          "title": "Chapter Exercises"
+          "title": "Chapter Exercises",
+          "questionCount": 10,
+          "questionIds": [
+            "13.1",
+            "13.2",
+            "13.3",
+            "13.4",
+            "13.5",
+            "13.6",
+            "13.7",
+            "13.8",
+            "13.9",
+            "13.10"
+          ]
         }
       ]
     },
     {
       "number": 14,
       "title": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+      "indexedReprint": "2025-26",
       "exercises": [
         {
           "id": "chapter-exercises",
-          "title": "Chapter Exercises"
+          "title": "Chapter Exercises",
+          "questionCount": 6,
+          "questionIds": [
+            "14.1",
+            "14.2",
+            "14.3",
+            "14.4",
+            "14.5",
+            "14.6"
+          ],
+          "solutionReprint": "2025–26"
         }
       ]
     }

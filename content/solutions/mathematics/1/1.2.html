@@ -1,0 +1,86 @@
+<section id="q1">
+  <h2>Question 1. The reciprocal map</h2>
+  <p>For nonzero inputs, if 1/x₁ = 1/x₂, multiplying by x₁x₂ gives x₁ = x₂. This proves injectivity.</p>
+  <p>Given any nonzero target y, choose x = 1/y. Then f(x) = y, so every target occurs and the map is bijective.</p>
+  <p>Restricting x to the natural numbers preserves injectivity, but every output is positive. The nonzero real target −1 has no preimage, so the restricted map is not onto.</p>
+</section>
+
+<section id="q2">
+  <h2>Question 2. Squaring and cubing</h2>
+  <table>
+    <caption>How the domain and co-domain affect the two tests</caption>
+    <thead><tr><th scope="col">Case</th><th scope="col">Injective?</th><th scope="col">Surjective?</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">(i) Squares on ℕ</th><td>Yes. The square increases strictly for natural inputs.</td><td>No. The target 2 falls between the squares 1 and 4.</td></tr>
+      <tr><th scope="row">(ii) Squares on ℤ</th><td>No. Both −1 and 1 map to 1.</td><td>No. A square cannot be −1.</td></tr>
+      <tr><th scope="row">(iii) Squares on ℝ</th><td>No. Both −1 and 1 map to 1.</td><td>No. A square cannot be −1.</td></tr>
+      <tr><th scope="row">(iv) Cubes on ℕ</th><td>Yes. The cube increases strictly.</td><td>No. The target 2 is between the cubes 1 and 8.</td></tr>
+      <tr><th scope="row">(v) Cubes on ℤ</th><td>Yes. Strict increase on ℝ also gives strict increase on ℤ.</td><td>No. The integer cube root needed for target 2 does not exist.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="q3">
+  <h2>Question 3. The greatest-integer function</h2>
+  <p>Both 0 and 0.7 have greatest integer 0. These different inputs with the same output rule out injectivity.</p>
+  <p>Every output is an integer, whereas the co-domain contains nonintegers such as ½. The function is not surjective.</p>
+</section>
+
+<section id="q4">
+  <h2>Question 4. Absolute value</h2>
+  <p>The inputs −2 and 2 both map to 2, so injectivity fails. Every output is nonnegative, so −2 in the real co-domain has no preimage. Surjectivity fails as well.</p>
+</section>
+
+<section id="q5">
+  <h2>Question 5. The sign function</h2>
+  <p>For example, sgn(1) = sgn(2) = 1, so distinct inputs can have the same output. The only possible outputs are −1, 0, and 1, so a real target such as 2 is missed. The sign function is neither injective nor surjective.</p>
+</section>
+
+<section id="q6">
+  <h2>Question 6. A finite mapping</h2>
+  <p>Read off the images of 1, 2, and 3. They are 4, 5, and 6, respectively, with no repeats. Thus an output identifies at most one input, which proves injectivity. The unused element 7 does not affect the injectivity test.</p>
+</section>
+
+<section id="q7">
+  <h2>Question 7. A line and a shifted square</h2>
+  <ol class="roman">
+    <li>For f(x) = 3 − 4x, equality of two outputs gives −4x₁ = −4x₂, hence x₁ = x₂. For every real target y, the real input (3 − y)/4 maps to y. The function is bijective.</li>
+    <li>For f(x) = 1 + x², f(1) = f(−1) = 2, and all outputs are at least 1, so the real target 0 is missed. The function is neither injective nor surjective.</li>
+  </ol>
+</section>
+
+<section id="q8">
+  <h2>Question 8. Reversing ordered pairs</h2>
+  <p>If two output pairs are equal, then (b₁, a₁) = (b₂, a₂), so a₁ = a₂ and b₁ = b₂. This proves injectivity.</p>
+  <p>Given any target (b, a) in B × A, choose (a, b) in A × B. The map sends it to the target. It is onto and hence bijective. Its inverse swaps the coordinates back.</p>
+</section>
+
+<section id="q9">
+  <h2>Question 9. Pairing odd and even inputs</h2>
+  <p>For every natural number k, the odd input 2k − 1 and the even input 2k both map to k. The second input shows that every k is reached, while the first shows that it is reached more than once. The map is onto, but not one-to-one, so it is not bijective.</p>
+  <table>
+    <caption>The first three input pairs and their outputs</caption>
+    <thead><tr><th scope="col">Odd input</th><th scope="col">Even input</th><th scope="col">Common output</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>2</td><td>1</td></tr>
+      <tr><td>3</td><td>4</td><td>2</td></tr>
+      <tr><td>5</td><td>6</td><td>3</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="q10">
+  <h2>Question 10. The rational function</h2>
+  <p>Write f(x) as 1 + 1/(x − 3). For x ≠ 3 this is never 1, so the formula lands in the stated co-domain.</p>
+  <p>For a target y ≠ 1, solve y − 1 = 1/(x − 3). The unique solution is x = 3 + 1/(y − 1), which cannot equal 3. Substitution gives f(x) = y. Existence for every target proves surjectivity, and uniqueness proves injectivity.</p>
+</section>
+
+<section id="q11">
+  <h2>Question 11. Fourth powers</h2>
+  <p>The inputs −1 and 1 both give output 1, and the real target −1 is missed because x⁴ ≥ 0 for all real x. Neither property holds, so choose <strong>D</strong>.</p>
+</section>
+
+<section id="q12">
+  <h2>Question 12. Multiplication by three</h2>
+  <p>If 3x₁ = 3x₂, dividing by 3 gives x₁ = x₂. For any real target y, the real input y/3 maps to y. The function is both one-to-one and onto, so choose <strong>A</strong>.</p>
+</section>
