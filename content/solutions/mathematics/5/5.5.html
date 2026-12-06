@@ -1,0 +1,113 @@
+<section id="q1">
+  <h2>Question 1. A product of three cosines</h2>
+  <p>Differentiate one factor at a time and keep the other two unchanged. The angular multipliers 2 and 3 come from the chain rule.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mtext>y′ = −sin x cos 2x cos 3x</mtext></mrow></math></div><div><math display="block"><mrow><mtext>      − 2 cos x sin 2x cos 3x</mtext></mrow></math></div><div><math display="block"><mrow><mtext>      − 3 cos x cos 2x sin 3x</mtext></mrow></math></div></div>
+</section>
+
+<section id="q2">
+  <h2>Question 2. A square root of a factored quotient</h2>
+  <p>Where the radicand is positive and the factors are nonzero, use log of the absolute value of each linear factor. The denominator factors enter with minus signs, and the outer square root contributes 1/2.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mtext>2 log y = log|x−1| + log|x−2| − log|x−3| − log|x−4| − log|x−5|</mtext></mrow></math></div><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>y</mtext><mtext>2</mtext></mfrac><mtext> (</mtext><mfrac><mtext>1</mtext><mtext>x−1</mtext></mfrac><mtext> + </mtext><mfrac><mtext>1</mtext><mtext>x−2</mtext></mfrac><mtext> − </mtext><mfrac><mtext>1</mtext><mtext>x−3</mtext></mfrac><mtext> − </mtext><mfrac><mtext>1</mtext><mtext>x−4</mtext></mfrac><mtext> − </mtext><mfrac><mtext>1</mtext><mtext>x−5</mtext></mfrac><mtext>)</mtext></mrow></math></div></div>
+</section>
+
+<section id="q3">
+  <h2>Question 3. A logarithm raised to a variable power</h2>
+  <p>For log x > 0, write log y = cos x · log(log x). The product rule acts on both factors, and the derivative on the left is y′/y.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = (log x)^(cos x) [−sin x · log(log x) + </mtext><mfrac><mtext>cos x</mtext><mtext>x log x</mtext></mfrac><mtext>]</mtext></mrow></math></div></div>
+</section>
+
+<section id="q4">
+  <h2>Question 4. Two variable powers</h2>
+  <p>The first term gives log(xˣ) = x log x. The second gives log(2^(sin x)) = sin x log 2. Differentiate each logarithm, then multiply by its original power.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mtext>y′ = xˣ(log x + 1) − 2^(sin x) · cos x · log 2</mtext></mrow></math></div></div>
+</section>
+
+<section id="q5">
+  <h2>Question 5. A product of integer powers</h2>
+  <p>On intervals where the factors are nonzero, log|y| converts the product into a sum. Differentiate to obtain the three reciprocal terms.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = y (</mtext><mfrac><mtext>2</mtext><mtext>x+3</mtext></mfrac><mtext> + </mtext><mfrac><mtext>3</mtext><mtext>x+4</mtext></mfrac><mtext> + </mtext><mfrac><mtext>4</mtext><mtext>x+5</mtext></mfrac><mtext>)</mtext></mrow></math></div></div>
+  <p>At x = −3, −4, or −5, the corresponding factor vanishes to degree at least two, so y′ = 0. This also follows by differentiating the original polynomial.</p>
+</section>
+
+<section id="q6">
+  <h2>Question 6. Two powers with variable bases and exponents</h2>
+  <p>Call the terms U and V in their given order. Their logarithms are x log(x + 1/x) and (1 + 1/x) log x. Differentiate each product of functions and multiply by the matching original term.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mtext>log U = x log(x + 1/x),    log V = (1 + 1/x) log x</mtext></mrow></math></div><div><math display="block"><mrow><mtext>U′ = U [log(x + 1/x) + x · </mtext><mfrac><mtext>1 − 1/x²</mtext><mtext>x + 1/x</mtext></mfrac><mtext>]</mtext></mrow></math></div><div><math display="block"><mrow><mtext>V′ = V [−</mtext><mfrac><mtext>log x</mtext><mtext>x²</mtext></mfrac><mtext> + </mtext><mfrac><mtext>1 + 1/x</mtext><mtext>x</mtext></mfrac><mtext>]</mtext></mrow></math></div><div><math display="block"><mrow><mtext>y′ = U′ + V′</mtext></mrow></math></div></div>
+</section>
+
+<section id="q7">
+  <h2>Question 7. Powers involving logarithms</h2>
+  <p>The two logarithms are x log(log x) and (log x)². Their derivatives are log(log x) + 1/log x and 2 log x/x respectively.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = (log x)ˣ [log(log x) + </mtext><mfrac><mtext>1</mtext><mtext>log x</mtext></mfrac><mtext>]</mtext></mrow></math></div><div><math display="block"><mrow><mtext>     + x^(log x) · </mtext><mfrac><mtext>2 log x</mtext><mtext>x</mtext></mfrac></mrow></math></div></div>
+</section>
+
+<section id="q8">
+  <h2>Question 8. A sine power plus inverse sine</h2>
+  <p>On the shared interior of the real domain, the first logarithm is x log(sin x). The derivative of inverse sine at √x contributes 1/√(1 − x) multiplied by the derivative of √x.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = (sin x)ˣ[log(sin x) + x cot x] + </mtext><mfrac><mtext>1</mtext><mrow><mn>2</mn><msqrt><mtext>x(1 − x)</mtext></msqrt></mrow></mfrac></mrow></math></div></div>
+</section>
+
+<section id="q9">
+  <h2>Question 9. A pair of trigonometric powers</h2>
+  <p>The logarithms of the two terms are sin x · log x and cos x · log(sin x). Use the product rule for both.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = x^(sin x) [cos x · log x + </mtext><mfrac><mtext>sin x</mtext><mtext>x</mtext></mfrac><mtext>]</mtext></mrow></math></div><div><math display="block"><mrow><mtext>+ (sin x)^(cos x)[−sin x · log(sin x) + cos x · cot x]</mtext></mrow></math></div></div>
+</section>
+
+<section id="q10">
+  <h2>Question 10. A variable power and a rational term</h2>
+  <p>The first term has logarithm x cos x · log x. For the fraction, the quotient-rule numerator is 2x(x² − 1) − 2x(x² + 1) = −4x.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = x^(x cos x)[(cos x − x sin x)log x + cos x]</mtext></mrow></math></div><div><math display="block"><mrow><mtext>     − </mtext><mfrac><mtext>4x</mtext><mtext>(x² − 1)²</mtext></mfrac></mrow></math></div></div>
+</section>
+
+<section id="q11">
+  <h2>Question 11. Powers of x times sine or cosine</h2>
+  <p>Name the original terms U and V. Where x cos x and x sin x are positive, use log U = x log(x cos x) and log V = log(x sin x)/x. The inner logarithmic derivatives are 1/x − tan x and 1/x + cot x.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mtext>U′ = U[log(x cos x) + 1 − x tan x]</mtext></mrow></math></div><div><math display="block"><mrow><mtext>V′ = V [</mtext><mfrac><mtext>1/x + cot x</mtext><mtext>x</mtext></mfrac><mtext> − </mtext><mfrac><mtext>log(x sin x)</mtext><mtext>x²</mtext></mfrac><mtext>]</mtext></mrow></math></div><div><math display="block"><mrow><mtext>y′ = U′ + V′</mtext></mrow></math></div></div>
+</section>
+
+<section id="q12">
+  <h2>Question 12. An implicit sum of powers</h2>
+  <p>On the positive-base domain, write each power as an exponential of a product. Differentiate the relation and group the y′ terms.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mtext>xʸ [y′ log x + </mtext><mfrac><mtext>y</mtext><mtext>x</mtext></mfrac><mtext>] + yˣ [log y + </mtext><mfrac><mtext>x y′</mtext><mtext>y</mtext></mfrac><mtext>] = 0</mtext></mrow></math></div><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>−(xʸ y/x + yˣ log y)</mtext><mtext>xʸ log x + yˣ x/y</mtext></mfrac></mrow></math></div></div>
+</section>
+
+<section id="q13">
+  <h2>Question 13. Equal powers with interchanged bases</h2>
+  <p>Take logs to obtain x log y = y log x. Differentiate the products and isolate y′.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mtext>log y + </mtext><mfrac><mtext>x y′</mtext><mtext>y</mtext></mfrac><mtext> = y′ log x + </mtext><mfrac><mtext>y</mtext><mtext>x</mtext></mfrac></mrow></math></div><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>y/x − log y</mtext><mtext>x/y − log x</mtext></mfrac></mrow></math></div></div>
+</section>
+
+<section id="q14">
+  <h2>Question 14. Equal powers of two cosines</h2>
+  <p>On the positive-base intervals, the logarithmic equation is y log(cos x) = x log(cos y). Applying the product and chain rules produces a term in y′ on each side.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mtext>y′ log(cos x) − y tan x = log(cos y) − xy′ tan y</mtext></mrow></math></div><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>log(cos y) + y tan x</mtext><mtext>log(cos x) + x tan y</mtext></mfrac></mrow></math></div></div>
+</section>
+
+<section id="q15">
+  <h2>Question 15. A product equal to an exponential</h2>
+  <p>Differentiate both sides with the product and chain rules. Replace exp(x − y) by xy after differentiating.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mtext>y + xy′ = xy(1 − y′)</mtext></mrow></math></div><div><math display="block"><mrow><mtext>(x + xy)y′ = xy − y</mtext></mrow></math></div><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>y(x − 1)</mtext><mtext>x(1 + y)</mtext></mfrac></mrow></math></div></div>
+</section>
+
+<section id="q16">
+  <h2>Question 16. A product that expands to a geometric sum</h2>
+  <p>When the factors are expanded, every power x⁰ through x¹⁵ appears exactly once: its exponent is a unique sum of some of 1, 2, 4, and 8. Differentiate the sum term by term.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mtext>f(x) = 1 + x + x² + ⋯ + x¹⁵</mtext></mrow></math></div><div><math display="block"><mrow><mtext>f′(x) = 1 + 2x + 3x² + ⋯ + 15x¹⁴</mtext></mrow></math></div><div><math display="block"><mrow><mtext>f′(1) = 1 + 2 + ⋯ + 15 = </mtext><mfrac><mtext>15 · 16</mtext><mtext>2</mtext></mfrac><mtext> = 120</mtext></mrow></math></div></div>
+</section>
+
+<section id="q17">
+  <h2>Question 17. Three routes to the same polynomial derivative</h2>
+  <p>(i) With A = x² − 5x + 8 and B = x³ + 7x + 9, the product rule gives (2x − 5)B + A(3x² + 7).</p>
+  <p>(ii) The expanded product is x⁵ − 5x⁴ + 15x³ − 26x² + 11x + 72. Apply the power rule term by term.</p>
+  <p>(iii) Where A and B are nonzero, log|y| = log|A| + log|B|. Differentiating and multiplying by AB gives BA′ + AB′. At a zero of either factor the polynomial derivative from (ii) still applies.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mtext>y′ = 5x⁴ − 20x³ + 45x² − 52x + 11</mtext></mrow></math></div></div>
+</section>
+
+<section id="q18">
+  <h2>Question 18. A three-factor product rule</h2>
+  <p>First group the product as (uv)w. Apply the two-factor rule to the outer product and then to uv.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mtext>((uv)w)′ = (u′v + uv′)w + uvw′</mtext></mrow></math></div><div><math display="block"><mrow><mtext>= u′vw + uv′w + uvw′</mtext></mrow></math></div></div>
+  <p>For the logarithmic proof on intervals where all factors are nonzero, differentiate log|uvw| = log|u| + log|v| + log|w|.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>(uvw)′</mtext><mtext>uvw</mtext></mfrac><mtext> = </mtext><mfrac><mtext>u′</mtext><mtext>u</mtext></mfrac><mtext> + </mtext><mfrac><mtext>v′</mtext><mtext>v</mtext></mfrac><mtext> + </mtext><mfrac><mtext>w′</mtext><mtext>w</mtext></mfrac></mrow></math></div></div>
+  <p>Multiplication by uvw gives the same identity. The ordinary product-rule derivation also applies at zeros.</p>
+</section>

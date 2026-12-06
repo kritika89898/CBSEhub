@@ -1,0 +1,187 @@
+<section id="q1">
+<h2>Question 1. Reducing the slope to a ratio</h2>
+<p>Set y = xv with x nonzero. Division by x² turns the slope into a function of v alone. Subtract v and separate.</p>
+<div class="math-steps">
+<math display="block"><mi>v</mi><mo>+</mo><mi>x</mi><mi>v</mi><mo>′</mo><mo>=</mo><mfrac><mrow><mn>1</mn><mo>+</mo><msup><mi>v</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>1</mn><mo>+</mo><mi>v</mi></mrow></mfrac></math>
+<math display="block"><mi>x</mi><mi>v</mi><mo>′</mo><mo>=</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mi>v</mi></mrow><mrow><mn>1</mn><mo>+</mo><mi>v</mi></mrow></mfrac></math>
+<math display="block"><mo>∫</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mi>v</mi></mrow><mrow><mn>1</mn><mo>−</mo><mi>v</mi></mrow></mfrac><mi>d</mi><mi>v</mi><mo>=</mo><mo>∫</mo><mfrac><mrow><mi>d</mi><mi>x</mi></mrow><mrow><mi>x</mi></mrow></mfrac></math>
+<math display="block"><mo>−</mo><mi>v</mi><mo>−</mo><mn>2</mn><mi>ln</mi><mo>|</mo><mn>1</mn><mo>−</mo><mi>v</mi><mo>|</mo><mo>=</mo><mi>ln</mi><mo>|</mo><mi>x</mi><mo>|</mo><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Substitute v = y/x. The constant ratio v = 1, excluded in the separation, also gives y = x.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. A direct logarithmic integral</h2>
+<p>The slope is 1 + y/x, which depends only on v = y/x. Differentiating y = xv gives y′ = v + xv′.</p>
+<div class="math-steps">
+<math display="block"><mi>v</mi><mo>+</mo><mi>x</mi><mi>v</mi><mo>′</mo><mo>=</mo><mn>1</mn><mo>+</mo><mi>v</mi></math>
+<math display="block"><mi>v</mi><mo>=</mo><mi>ln</mi><mo>|</mo><mi>x</mi><mo>|</mo><mo>+</mo><mi>C</mi></math>
+<math display="block"><mi>y</mi><mo>=</mo><mi>x</mi><mo>(</mo><mi>ln</mi><mo>|</mo><mi>x</mi><mo>|</mo><mo>+</mo><mi>C</mi><mo>)</mo></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The last line gives the general solution for x nonzero.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. An arctangent and a logarithm</h2>
+<p>With v = y/x, the slope depends on v alone. Subtract v, then integrate the two terms in the separated rational expression.</p>
+<div class="math-steps">
+<math display="block"><mi>v</mi><mo>+</mo><mi>x</mi><mi>v</mi><mo>′</mo><mo>=</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mi>v</mi></mrow><mrow><mn>1</mn><mo>−</mo><mi>v</mi></mrow></mfrac></math>
+<math display="block"><mi>x</mi><mi>v</mi><mo>′</mo><mo>=</mo><mfrac><mrow><mn>1</mn><mo>+</mo><msup><mi>v</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>1</mn><mo>−</mo><mi>v</mi></mrow></mfrac></math>
+<math display="block"><mo>∫</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mi>v</mi></mrow><mrow><mn>1</mn><mo>+</mo><msup><mi>v</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mi>d</mi><mi>v</mi><mo>=</mo><mo>∫</mo><mfrac><mrow><mi>d</mi><mi>x</mi></mrow><mrow><mi>x</mi></mrow></mfrac></math>
+<math display="block"><mi>arctan</mi><mi>v</mi><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mo>(</mo><mn>1</mn><mo>+</mo><msup><mi>v</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo><mo>=</mo><mi>ln</mi><mo>|</mo><mi>x</mi><mo>|</mo><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Set v = y/x in the last line.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. A family of circles</h2>
+<p>Both differential coefficients are homogeneous of degree two. For nonzero x, divide by x². The result is an exact differential by the quotient rule.</p>
+<div class="math-steps">
+<math display="block"><mi>d</mi><mo>(</mo><mi>x</mi><mo>+</mo><mfrac><mrow><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mi>x</mi></mrow></mfrac><mo>)</mo><mo>=</mo><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mrow><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>)</mo><mi>d</mi><mi>x</mi><mo>+</mo><mfrac><mrow><mn>2</mn><mi>y</mi></mrow><mrow><mi>x</mi></mrow></mfrac><mi>d</mi><mi>y</mi></math>
+<math display="block"><mi>x</mi><mo>+</mo><mfrac><mrow><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mi>x</mi></mrow></mfrac><mo>=</mo><mi>C</mi></math>
+<math display="block"><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup><mo>=</mo><mi>C</mi><mi>x</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The last line gives the solution curves on the intervals used in the derivation.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Checking constant ratios</h2>
+<p>With v = y/x, the slope is 1 − 2v² + v, a function of v. Separate after subtracting v. Factor the quadratic to integrate it.</p>
+<div class="math-steps">
+<math display="block"><mi>x</mi><mi>v</mi><mo>′</mo><mo>=</mo><mn>1</mn><mo>−</mo><mn>2</mn><msup><mi>v</mi><mrow><mn>2</mn></mrow></msup></math>
+<math display="block"><mo>∫</mo><mfrac><mrow><mi>d</mi><mi>v</mi></mrow><mrow><mn>1</mn><mo>−</mo><mn>2</mn><msup><mi>v</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>=</mo><mo>∫</mo><mfrac><mrow><mi>d</mi><mi>x</mi></mrow><mrow><mi>x</mi></mrow></mfrac></math>
+<math display="block"><mi>ln</mi><mo>|</mo><mfrac><mrow><mn>1</mn><mo>+</mo><msqrt><mrow><mn>2</mn></mrow></msqrt><mi>v</mi></mrow><mrow><mn>1</mn><mo>−</mo><msqrt><mrow><mn>2</mn></mrow></msqrt><mi>v</mi></mrow></mfrac><mo>|</mo><mo>=</mo><mn>2</mn><msqrt><mrow><mn>2</mn></mrow></msqrt><mi>ln</mi><mo>|</mo><mi>x</mi><mo>|</mo><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Use v = y/x. The ratios v = ±1/√2 also give straight-line solutions.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Preserving the square-root sign</h2>
+<p>On each half-axis the slope depends only on y/x. With y = xv, the radical becomes |x| times the square root of 1 + v².</p>
+<div class="math-steps">
+<math display="block"><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mi>v</mi><mo>′</mo><mo>=</mo><mo>|</mo><mi>x</mi><mo>|</mo><msqrt><mrow><mn>1</mn><mo>+</mo><msup><mi>v</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt></math>
+<math display="block"><mfrac><mrow><mi>d</mi><mi>v</mi></mrow><mrow><msqrt><mrow><mn>1</mn><mo>+</mo><msup><mi>v</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>d</mi><mi>x</mi></mrow><mrow><mo>|</mo><mi>x</mi><mo>|</mo></mrow></mfrac></math>
+<math display="block"><mi>ln</mi><mo>(</mo><mi>v</mi><mo>+</mo><msqrt><mrow><mn>1</mn><mo>+</mo><msup><mi>v</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt><mo>)</mo><mo>=</mo><mi>s</mi><mi>ln</mi><mo>|</mo><mi>x</mi><mo>|</mo><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Here s = 1 on x > 0 and s = −1 on x &lt; 0. The logarithm on the left is an antiderivative of the separated integrand.</p>
+</section>
+
+<section id="q7">
+<h2>Question 7. Finding a product that stays constant</h2>
+<p>Both coefficients carry a factor x² after y = xv. Rearranging shows the homogeneous slope and gives an equation that matches the product rule.</p>
+<div class="math-steps">
+<math display="block"><mo>(</mo><mi>v</mi><mi>sin</mi><mi>v</mi><mo>−</mo><mi>cos</mi><mi>v</mi><mo>)</mo><mi>x</mi><mi>v</mi><mo>′</mo><mo>=</mo><mn>2</mn><mi>v</mi><mi>cos</mi><mi>v</mi></math>
+<math display="block"><mfrac><mrow><mi>d</mi></mrow><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mo>(</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mi>v</mi><mi>cos</mi><mi>v</mi><mo>)</mo><mo>=</mo><mn>2</mn><mi>x</mi><mi>v</mi><mi>cos</mi><mi>v</mi><mo>+</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>(</mo><mi>cos</mi><mi>v</mi><mo>−</mo><mi>v</mi><mi>sin</mi><mi>v</mi><mo>)</mo><mi>v</mi><mo>′</mo><mo>=</mo><mn>0</mn></math>
+<math display="block"><mi>x</mi><mi>y</mi><mi>cos</mi><mo>(</mo><mfrac><mrow><mi>y</mi></mrow><mrow><mi>x</mi></mrow></mfrac><mo>)</mo><mo>=</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The product is constant on solution intervals with x nonzero.</p>
+</section>
+
+<section id="q8">
+<h2>Question 8. Separating the sine of the ratio</h2>
+<p>After dividing by x, the slope is v − sin v for v = y/x. Separate where sin v is nonzero. The half-angle identity supplies the antiderivative.</p>
+<div class="math-steps">
+<math display="block"><mi>x</mi><mi>v</mi><mo>′</mo><mo>=</mo><mo>−</mo><mi>sin</mi><mi>v</mi></math>
+<math display="block"><mo>∫</mo><mfrac><mrow><mi>d</mi><mi>v</mi></mrow><mrow><mi>sin</mi><mi>v</mi></mrow></mfrac><mo>=</mo><mo>−</mo><mo>∫</mo><mfrac><mrow><mi>d</mi><mi>x</mi></mrow><mrow><mi>x</mi></mrow></mfrac></math>
+<math display="block"><mi>ln</mi><mo>|</mo><mi>tan</mi><mo>(</mo><mfrac><mrow><mi>v</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>)</mo><mo>|</mo><mo>=</mo><mo>−</mo><mi>ln</mi><mo>|</mo><mi>x</mi><mo>|</mo><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> In this family x tan(v/2) is constant. Every line y = kπx for integer k is also a solution.</p>
+</section>
+
+<section id="q9">
+<h2>Question 9. Using x as the dependent variable</h2>
+<p>The normalized slope depends on the ratio, and the logarithm requires x/y to be positive. Set x = yu and then w = ln u + 1.</p>
+<div class="math-steps">
+<math display="block"><mi>y</mi><mfrac><mrow><mi>d</mi><mi>u</mi></mrow><mrow><mi>d</mi><mi>y</mi></mrow></mfrac><mo>=</mo><mi>u</mi><mo>(</mo><mi>ln</mi><mi>u</mi><mo>+</mo><mn>1</mn><mo>)</mo></math>
+<math display="block"><mi>y</mi><mfrac><mrow><mi>d</mi><mi>w</mi></mrow><mrow><mi>d</mi><mi>y</mi></mrow></mfrac><mo>=</mo><mi>w</mi></math>
+<math display="block"><mfrac><mrow><mi>d</mi></mrow><mrow><mi>d</mi><mi>y</mi></mrow></mfrac><mo>(</mo><mfrac><mrow><mi>w</mi></mrow><mrow><mi>y</mi></mrow></mfrac><mo>)</mo><mo>=</mo><mn>0</mn></math>
+<math display="block"><mi>ln</mi><mo>(</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mi>y</mi></mrow></mfrac><mo>)</mo><mo>+</mo><mn>1</mn><mo>=</mo><mi>C</mi><mi>y</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The implicit equation holds on the logarithm’s domain. The derivation retains the case w = 0.</p>
+</section>
+
+<section id="q10">
+<h2>Question 10. An exponential exact differential</h2>
+<p>Both coefficients depend on x/y alone, so they have degree zero under common scaling. Apply the product rule to the exponential term.</p>
+<div class="math-steps">
+<math display="block"><mi>d</mi><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><msup><mi>e</mi><mrow><mfrac><mrow><mi>x</mi></mrow><mrow><mi>y</mi></mrow></mfrac></mrow></msup><mo>)</mo><mo>=</mo><mo>(</mo><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mfrac><mrow><mi>x</mi></mrow><mrow><mi>y</mi></mrow></mfrac></mrow></msup><mo>)</mo><mi>d</mi><mi>x</mi><mo>+</mo><msup><mi>e</mi><mrow><mfrac><mrow><mi>x</mi></mrow><mrow><mi>y</mi></mrow></mfrac></mrow></msup><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mi>y</mi></mrow></mfrac><mo>)</mo><mi>d</mi><mi>y</mi></math>
+<math display="block"><mi>x</mi><mo>+</mo><mi>y</mi><msup><mi>e</mi><mrow><mfrac><mrow><mi>x</mi></mrow><mrow><mi>y</mi></mrow></mfrac></mrow></msup><mo>=</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The second line is the implicit solution on intervals where y is nonzero.</p>
+</section>
+
+<section id="q11">
+<h2>Question 11. Using the initial value at (1, 1)</h2>
+<p>Near (1, 1), set v = y/x. The separated integral splits into an arctangent term and a logarithmic term.</p>
+<div class="math-steps">
+<math display="block"><mi>x</mi><mi>v</mi><mo>′</mo><mo>=</mo><mo>−</mo><mfrac><mrow><mn>1</mn><mo>+</mo><msup><mi>v</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>1</mn><mo>+</mo><mi>v</mi></mrow></mfrac></math>
+<math display="block"><mi>arctan</mi><mi>v</mi><mo>+</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mo>(</mo><mn>1</mn><mo>+</mo><msup><mi>v</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo><mo>=</mo><mo>−</mo><mi>ln</mi><mi>x</mi><mo>+</mo><mi>C</mi></math>
+<math display="block"><mi>ln</mi><mo>(</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo><mo>+</mo><mn>2</mn><mi>arctan</mi><mo>(</mo><mfrac><mrow><mi>y</mi></mrow><mrow><mi>x</mi></mrow></mfrac><mo>)</mo><mo>=</mo><mi>ln</mi><mn>2</mn><mo>+</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>2</mn></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The last line uses x = y = 1 to fix the constant.</p>
+</section>
+
+<section id="q12">
+<h2>Question 12. A rational particular solution</h2>
+<p>Write v = y/x, so the initial condition gives v = 1 when x = 1. Separate and use partial fractions.</p>
+<div class="math-steps">
+<math display="block"><mi>x</mi><mi>v</mi><mo>′</mo><mo>=</mo><mo>−</mo><mi>v</mi><mo>(</mo><mi>v</mi><mo>+</mo><mn>2</mn><mo>)</mo></math>
+<math display="block"><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mo>|</mo><mfrac><mrow><mi>v</mi></mrow><mrow><mi>v</mi><mo>+</mo><mn>2</mn></mrow></mfrac><mo>|</mo><mo>=</mo><mo>−</mo><mi>ln</mi><mi>x</mi><mo>+</mo><mi>C</mi></math>
+<math display="block"><mfrac><mrow><mi>v</mi></mrow><mrow><mi>v</mi><mo>+</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>3</mn><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></math>
+<math display="block"><mi>y</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>x</mi></mrow><mrow><mn>3</mn><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>1</mn></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Use the interval x > 1/√3, which contains x = 1.</p>
+</section>
+
+<section id="q13">
+<h2>Question 13. Fixing the cotangent constant</h2>
+<p>Set v = y/x. Near the given initial value, sin v is nonzero, so its square can be divided out and integrated.</p>
+<div class="math-steps">
+<math display="block"><mi>x</mi><mi>v</mi><mo>′</mo><mo>=</mo><mo>−</mo><msup><mi>sin</mi><mrow><mn>2</mn></mrow></msup><mi>v</mi></math>
+<math display="block"><mo>−</mo><mi>cot</mi><mi>v</mi><mo>=</mo><mo>−</mo><mi>ln</mi><mi>x</mi><mo>+</mo><mi>C</mi></math>
+<math display="block"><mi>cot</mi><mo>(</mo><mfrac><mrow><mi>y</mi></mrow><mrow><mi>x</mi></mrow></mfrac><mo>)</mo><mo>=</mo><mn>1</mn><mo>+</mo><mi>ln</mi><mi>x</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Select the branch through v = π/4 at x = 1.</p>
+</section>
+
+<section id="q14">
+<h2>Question 14. An undefined initial slope</h2>
+<p>The equation contains the cosecant of y/x. At (1, 0) that term is undefined. Away from the zeros of sine, separation still yields the following identity.</p>
+<div class="math-steps">
+<math display="block"><mi>x</mi><mi>v</mi><mo>′</mo><mo>=</mo><mo>−</mo><mi>cosec</mi><mi>v</mi></math>
+<math display="block"><mo>−</mo><mi>cos</mi><mi>v</mi><mo>=</mo><mo>−</mo><mi>ln</mi><mi>x</mi><mo>+</mo><mi>C</mi></math>
+<math display="block"><mi>cos</mi><mi>v</mi><mo>=</mo><mn>1</mn><mo>+</mo><mi>ln</mi><mi>x</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The final identity gives branches that approach (1, 0) from x &lt; 1. No classical solution satisfies the original equation at that point.</p>
+</section>
+
+<section id="q15">
+<h2>Question 15. Separating an inverse square</h2>
+<p>Set v = y/x and cancel the linear terms in v. The initial value v = 2 ensures that division by v² is valid near x = 1.</p>
+<div class="math-steps">
+<math display="block"><mi>x</mi><mi>v</mi><mo>′</mo><mo>=</mo><mfrac><mrow><msup><mi>v</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>2</mn></mrow></mfrac></math>
+<math display="block"><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>v</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mi>x</mi><mo>+</mo><mi>C</mi></math>
+<math display="block"><mi>C</mi><mo>=</mo><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></math>
+<math display="block"><mi>y</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>x</mi></mrow><mrow><mn>1</mn><mo>−</mo><mi>ln</mi><mi>x</mi></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Use the interval 0 &lt; x &lt; e containing x = 1.</p>
+</section>
+
+<section id="q16">
+<h2>Question 16. Choosing the substitution</h2>
+<p>The right side uses x/y and the derivative is with respect to y. Write x = vy to turn that ratio into v.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><mi>d</mi><mi>x</mi></mrow><mrow><mi>d</mi><mi>y</mi></mrow></mfrac><mo>=</mo><mi>v</mi><mo>+</mo><mi>y</mi><mfrac><mrow><mi>d</mi><mi>v</mi></mrow><mrow><mi>d</mi><mi>y</mi></mrow></mfrac></math>
+<math display="block"><mi>y</mi><mfrac><mrow><mi>d</mi><mi>v</mi></mrow><mrow><mi>d</mi><mi>y</mi></mrow></mfrac><mo>=</mo><mi>h</mi><mo>(</mo><mi>v</mi><mo>)</mo><mo>−</mo><mi>v</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Choose x = vy, option C.</p>
+</section>
+
+<section id="q17">
+<h2>Question 17. Comparing polynomial degrees</h2>
+<p>A homogeneous slope obtained by taking the quotient of two homogeneous polynomials requires both to scale by the same power. For option D both are degree two.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mi>x</mi><mi>y</mi><mo>−</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><msup><mi>v</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>1</mn><mo>−</mo><mi>v</mi><mo>−</mo><msup><mi>v</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Option D.</p>
+</section>

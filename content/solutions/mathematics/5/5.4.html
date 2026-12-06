@@ -1,0 +1,62 @@
+<section id="q1">
+  <h2>Question 1. An exponential divided by sine</h2>
+  <p>The numerator differentiates to itself and sine differentiates to cosine. Apply the quotient rule with denominator sin² x.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>eˣ sin x − eˣ cos x</mtext><mtext>sin² x</mtext></mfrac></mrow></math></div><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>eˣ(sin x − cos x)</mtext><mtext>sin² x</mtext></mfrac></mrow></math></div></div>
+</section>
+
+<section id="q2">
+  <h2>Question 2. Exponential of inverse sine</h2>
+  <p>The derivative of eᵘ is eᵘu′. Here u = sin⁻¹ x, so multiply the original exponential by the inverse-sine derivative.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>exp(sin⁻¹ x)</mtext><msqrt><mtext>1 − x²</mtext></msqrt></mfrac></mrow></math></div></div>
+  <p>The derivative is defined for |x| < 1.</p>
+</section>
+
+<section id="q3">
+  <h2>Question 3. Exponential of a cube</h2>
+  <p>The derivative of the exponent x³ is 3x². Multiply it by the original exponential.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = 3x² exp(x³)</mtext></mrow></math></div></div>
+</section>
+
+<section id="q4">
+  <h2>Question 4. Sine of an inverse tangent</h2>
+  <p>Let u = tan⁻¹(e⁻ˣ). The derivatives of the outer sine, the inverse tangent, and the inner exponential give the three factors.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = cos u · </mtext><mfrac><mtext>1</mtext><mtext>1 + e⁻²ˣ</mtext></mfrac><mtext> · (−e⁻ˣ)</mtext></mrow></math></div><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>−e⁻ˣ cos(tan⁻¹(e⁻ˣ))</mtext><mtext>1 + e⁻²ˣ</mtext></mfrac></mrow></math></div></div>
+</section>
+
+<section id="q5">
+  <h2>Question 5. Logarithm of a cosine</h2>
+  <p>Inside the logarithm, u = cos(eˣ), so u′ = −eˣ sin(eˣ). Divide by u, as required by the derivative of the logarithm.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>−eˣ sin(eˣ)</mtext><mtext>cos(eˣ)</mtext></mfrac></mrow></math></div><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = −eˣ tan(eˣ)</mtext></mrow></math></div></div>
+  <p>This holds on the open intervals where cos(eˣ) > 0.</p>
+</section>
+
+<section id="q6">
+  <h2>Question 6. A sum of five exponentials</h2>
+  <p>Each exp(xᵏ) contributes kxᵏ⁻¹ times itself. Add the five derivatives.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = eˣ + 2x exp(x²) + 3x² exp(x³)</mtext></mrow></math></div><div><math display="block"><mrow><mtext>+ 4x³ exp(x⁴) + 5x⁴ exp(x⁵)</mtext></mrow></math></div></div>
+</section>
+
+<section id="q7">
+  <h2>Question 7. Square root of an exponential</h2>
+  <p>Rewrite the square root as exp(√x/2). The exponent has derivative 1/(4√x).</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>exp(√x/2)</mtext><mrow><mn>4</mn><msqrt><mtext>x</mtext></msqrt></mrow></mfrac></mrow></math></div></div>
+</section>
+
+<section id="q8">
+  <h2>Question 8. Logarithm of a logarithm</h2>
+  <p>Differentiating the outer logarithm introduces 1/log x. The inner derivative is 1/x.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>1</mtext><mtext>x log x</mtext></mfrac></mrow></math></div></div>
+</section>
+
+<section id="q9">
+  <h2>Question 9. Cosine divided by a logarithm</h2>
+  <p>The quotient rule uses u′ = −sin x and v′ = 1/x. Multiply numerator and denominator by x to combine the terms.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>−x log x sin x − cos x</mtext><mtext>x(log x)²</mtext></mfrac></mrow></math></div></div>
+  <p>Here x > 0 and x ≠ 1.</p>
+</section>
+
+<section id="q10">
+  <h2>Question 10. Cosine of a sum</h2>
+  <p>The outer derivative is negative sine of the original angle. The inner sum differentiates to 1/x + eˣ.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = −sin(log x + eˣ) · (</mtext><mfrac><mtext>1</mtext><mtext>x</mtext></mfrac><mtext> + eˣ)</mtext></mrow></math></div></div>
+</section>

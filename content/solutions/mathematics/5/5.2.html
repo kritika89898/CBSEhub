@@ -1,0 +1,64 @@
+<section id="q1">
+  <h2>Question 1. Sine of a quadratic</h2>
+  <p>Set u = x² + 5, so u′ = 2x. The derivative of sin u is cos u multiplied by the derivative of the angle.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mtext>2x cos(x² + 5)</mtext></mrow></math></div></div>
+</section>
+
+<section id="q2">
+  <h2>Question 2. Cosine of a sine</h2>
+  <p>The outer cosine contributes −sin(sin x). The inner sin x contributes cos x.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mtext>−cos x · sin(sin x)</mtext></mrow></math></div></div>
+</section>
+
+<section id="q3">
+  <h2>Question 3. Sine of a linear angle</h2>
+  <p>The inner expression ax + b has derivative a. Multiply that by the cosine of the original angle.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mtext>a cos(ax + b)</mtext></mrow></math></div></div>
+</section>
+
+<section id="q4">
+  <h2>Question 4. Three nested functions</h2>
+  <p>Put u = √x and v = tan u. The derivative of sec v is sec v tan v, and v′ = sec² u · u′.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>sec(tan √x) tan(tan √x) sec²(√x)</mtext><mrow><mn>2</mn><msqrt><mtext>x</mtext></msqrt></mrow></mfrac></mrow></math></div></div>
+  <p>This formula applies for x > 0 wherever the trigonometric functions are defined. The right derivative at x = 0 is 1/2, using the small-angle limit (sec t − 1)/t² → 1/2 and tan(√x)/√x → 1.</p>
+</section>
+
+<section id="q5">
+  <h2>Question 5. A quotient of trigonometric functions</h2>
+  <p>Take u = sin(ax + b), v = cos(cx + d). Then u′ = a cos(ax + b), v′ = −c sin(cx + d), and the quotient rule has numerator u′v − uv′.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>a cos(ax + b) cos(cx + d) + c sin(ax + b) sin(cx + d)</mtext><mtext>cos²(cx + d)</mtext></mfrac></mrow></math></div></div>
+  <p>Use the formula where cos(cx + d) is nonzero.</p>
+</section>
+
+<section id="q6">
+  <h2>Question 6. A product with two chain rules</h2>
+  <p>The derivative of cos(x³) is −3x² sin(x³). For the other factor, differentiate the square, then the sine, then x⁵.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mtext>(sin²(x⁵))′ = 2 sin(x⁵) cos(x⁵) · 5x⁴</mtext></mrow></math></div><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = −3x² sin(x³) sin²(x⁵)</mtext></mrow></math></div><div><math display="block"><mrow><mtext>    + 10x⁴ cos(x³) sin(x⁵) cos(x⁵)</mtext></mrow></math></div></div>
+</section>
+
+<section id="q7">
+  <h2>Question 7. A square root of cotangent</h2>
+  <p>Let u = cot(x²). The derivative of 2√u is u′/√u, and the derivative of cot(x²) is −2x csc²(x²).</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>−2x csc²(x²)</mtext><msqrt><mtext>cot(x²)</mtext></msqrt></mfrac></mrow></math></div></div>
+  <p>The formula is valid wherever the cotangent is defined and positive.</p>
+</section>
+
+<section id="q8">
+  <h2>Question 8. Cosine of a square root</h2>
+  <p>The inner derivative is 1/(2√x), and the outer derivative is −sin(√x).</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>dy</mtext><mtext>dx</mtext></mfrac><mtext> = </mtext><mfrac><mtext>−sin(√x)</mtext><mrow><mn>2</mn><msqrt><mtext>x</mtext></msqrt></mrow></mfrac></mrow></math></div></div>
+  <p>This formula is for x > 0. If a right derivative at 0 is required, (cos t − 1)/t² → −1/2 with t = √x.</p>
+</section>
+
+<section id="q9">
+  <h2>Question 9. The corner of an absolute-value graph</h2>
+  <p>At x = 1, f(1 + h) = |h| and f(1) = 0. Use that in the definition of the derivative.</p>
+  <div class="math-steps"><div><math display="block"><mrow><mfrac><mtext>f(1 + h) − f(1)</mtext><mtext>h</mtext></mfrac><mtext> = </mtext><mfrac><mtext>|h|</mtext><mtext>h</mtext></mfrac></mrow></math></div><div><math display="block"><mrow><mtext>The quotient is −1 for h &lt; 0 and 1 for h > 0.</mtext></mrow></math></div></div>
+  <p>The one-sided slopes are unequal, so the derivative at 1 does not exist.</p>
+</section>
+
+<section id="q10">
+  <h2>Question 10. The jumps of the greatest integer function</h2>
+  <p>At n = 1 or 2, the value is n. Immediately to the left of n, the value is n − 1. The left-hand limit and the function value therefore differ at both points.</p>
+  <p>Differentiability implies continuity, so neither 1 nor 2 can have a derivative.</p>
+</section>

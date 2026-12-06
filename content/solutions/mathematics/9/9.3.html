@@ -1,0 +1,248 @@
+<section id="q1">
+<h2>Question 1. A half-angle substitution</h2>
+<p>Use the half-angle formulas on the numerator and denominator. The ratio reduces to the square of a tangent.</p>
+<div class="math-steps">
+<math display="block"><mi>y</mi><mo>′</mo><mo>=</mo><msup><mi>tan</mi><mrow><mn>2</mn></mrow></msup><mo>(</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>)</mo><mo>=</mo><msup><mi>sec</mi><mrow><mn>2</mn></mrow></msup><mo>(</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>)</mo><mo>−</mo><mn>1</mn></math>
+<math display="block"><mi>y</mi><mo>=</mo><mn>2</mn><mi>tan</mi><mo>(</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>)</mo><mo>−</mo><mi>x</mi><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Use any interval on which the original denominator is nonzero.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Separation with a square root</h2>
+<p>The square root is positive on the given range, so move it to the left before integrating.</p>
+<div class="math-steps">
+<math display="block"><mo>∫</mo><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><msqrt><mrow><mn>4</mn><mo>−</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt></mrow></mfrac><mo>=</mo><mo>∫</mo><mi>d</mi><mi>x</mi></math>
+<math display="block"><mi>arcsin</mi><mo>(</mo><mfrac><mrow><mi>y</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>)</mo><mo>=</mo><mi>x</mi><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Take a solution interval on which x + C lies between −π/2 and π/2.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. A constant minus the dependent variable</h2>
+<p>Move the term in y to the right and divide by 1 − y. The derivative of 1 − y with respect to y is −1.</p>
+<div class="math-steps">
+<math display="block"><mo>∫</mo><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><mn>1</mn><mo>−</mo><mi>y</mi></mrow></mfrac><mo>=</mo><mo>∫</mo><mi>d</mi><mi>x</mi></math>
+<math display="block"><mo>−</mo><mi>ln</mi><mo>|</mo><mn>1</mn><mo>−</mo><mi>y</mi><mo>|</mo><mo>=</mo><mi>x</mi><mo>+</mo><mi>C</mi></math>
+<math display="block"><mi>y</mi><mo>=</mo><mn>1</mn><mo>+</mo><mi>K</mi><msup><mi>e</mi><mrow><mo>−</mo><mi>x</mi></mrow></msup></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The stated restriction requires K ≠ 0.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Recognising a product differential</h2>
+<p>Differentiate tan x · tan y using the product rule. Its differential is exactly the left side of the given equation.</p>
+<div class="math-steps">
+<math display="block"><mi>d</mi><mo>(</mo><mi>tan</mi><mi>x</mi><mi>tan</mi><mi>y</mi><mo>)</mo><mo>=</mo><msup><mi>sec</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi><mi>tan</mi><mi>y</mi><mi>d</mi><mi>x</mi><mo>+</mo><mi>tan</mi><mi>x</mi><msup><mi>sec</mi><mrow><mn>2</mn></mrow></msup><mi>y</mi><mi>d</mi><mi>y</mi></math>
+<math display="block"><mi>tan</mi><mi>x</mi><mi>tan</mi><mi>y</mi><mo>=</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The product is constant on intervals where both tangents are defined.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. A logarithmic derivative</h2>
+<p>The difference of the exponentials is the derivative of their sum. The sum is always positive.</p>
+<div class="math-steps">
+<math display="block"><mi>y</mi><mo>′</mo><mo>=</mo><mfrac><mrow><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>x</mi></mrow></msup></mrow><mrow><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mo>+</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>x</mi></mrow></msup></mrow></mfrac></math>
+<math display="block"><mi>y</mi><mo>=</mo><mi>ln</mi><mo>(</mo><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mo>+</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>x</mi></mrow></msup><mo>)</mo><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Differentiating the logarithm recovers the given ratio.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Arctangent after separation</h2>
+<p>The positive factor 1 + y² can be divided out for every real y. The remaining right side is a polynomial.</p>
+<div class="math-steps">
+<math display="block"><mo>∫</mo><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><mn>1</mn><mo>+</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>=</mo><mo>∫</mo><mo>(</mo><mn>1</mn><mo>+</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo><mi>d</mi><mi>x</mi></math>
+<math display="block"><mi>arctan</mi><mi>y</mi><mo>=</mo><mi>x</mi><mo>+</mo><mfrac><mrow><msup><mi>x</mi><mrow><mn>3</mn></mrow></msup></mrow><mrow><mn>3</mn></mrow></mfrac><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The implicit equation describes the general solution on its intervals of definition.</p>
+</section>
+
+<section id="q7">
+<h2>Question 7. A logarithm as a new variable</h2>
+<p>For y > 0, set u = ln y, so u′ = y′/y. On intervals where x ≠ 0, the equation says the derivative of u/x is zero.</p>
+<div class="math-steps">
+<math display="block"><mi>x</mi><mi>u</mi><mo>′</mo><mo>=</mo><mi>u</mi></math>
+<math display="block"><mo>(</mo><mfrac><mrow><mi>u</mi></mrow><mrow><mi>x</mi></mrow></mfrac><mo>)</mo><mo>′</mo><mo>=</mo><mfrac><mrow><mi>x</mi><mi>u</mi><mo>′</mo><mo>−</mo><mi>u</mi></mrow><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>0</mn></math>
+<math display="block"><mi>u</mi><mo>=</mo><mi>C</mi><mi>x</mi></math>
+<math display="block"><mi>y</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>C</mi><mi>x</mi></mrow></msup></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The case C = 0 includes the constant solution y = 1.</p>
+</section>
+
+<section id="q8">
+<h2>Question 8. Separating two fifth powers</h2>
+<p>For nonzero x and y, divide by x⁵y⁵. Both sides are then powers that integrate directly.</p>
+<div class="math-steps">
+<math display="block"><mo>∫</mo><msup><mi>y</mi><mrow><mo>−</mo><mn>5</mn></mrow></msup><mi>d</mi><mi>y</mi><mo>=</mo><mo>−</mo><mo>∫</mo><msup><mi>x</mi><mrow><mo>−</mo><mn>5</mn></mrow></msup><mi>d</mi><mi>x</mi></math>
+<math display="block"><mo>−</mo><mfrac><mrow><msup><mi>y</mi><mrow><mo>−</mo><mn>4</mn></mrow></msup></mrow><mrow><mn>4</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><msup><mi>x</mi><mrow><mo>−</mo><mn>4</mn></mrow></msup></mrow><mrow><mn>4</mn></mrow></mfrac><mo>+</mo><msub><mi>C</mi><mrow><mn>1</mn></mrow></msub></math>
+<math display="block"><msup><mi>y</mi><mrow><mo>−</mo><mn>4</mn></mrow></msup><mo>+</mo><msup><mi>x</mi><mrow><mo>−</mo><mn>4</mn></mrow></msup><mo>=</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> On intervals with x ≠ 0, y = 0 also satisfies the original equation.</p>
+</section>
+
+<section id="q9">
+<h2>Question 9. Integrating inverse sine</h2>
+<p>Integration by parts gives x arcsin x minus a simpler integral. Use the derivative of 1 − x² to evaluate that integral.</p>
+<div class="math-steps">
+<math display="block"><mi>y</mi><mo>=</mo><mi>x</mi><mi>arcsin</mi><mi>x</mi><mo>−</mo><mo>∫</mo><mfrac><mrow><mi>x</mi><mi>d</mi><mi>x</mi></mrow><mrow><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt></mrow></mfrac></math>
+<math display="block"><mi>y</mi><mo>=</mo><mi>x</mi><mi>arcsin</mi><mi>x</mi><mo>+</mo><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The derivative equals arcsin x on −1 &lt; x &lt; 1.</p>
+</section>
+
+<section id="q10">
+<h2>Question 10. Recognising a quotient differential</h2>
+<p>Where the denominator is nonzero, the differential of tan y divided by 1 − eˣ has the given left side as its numerator, over the squared denominator.</p>
+<div class="math-steps">
+<math display="block"><mi>d</mi><mo>(</mo><mfrac><mrow><mi>tan</mi><mi>y</mi></mrow><mrow><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup></mrow></mfrac><mo>)</mo><mo>=</mo><mn>0</mn></math>
+<math display="block"><mi>tan</mi><mi>y</mi><mo>=</mo><mi>C</mi><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mo>)</mo></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The last relation can also be checked by direct differentiation wherever tan y is defined, even when x = 0.</p>
+</section>
+
+<section id="q11">
+<h2>Question 11. Partial fractions with an initial value</h2>
+<p>Factor the coefficient of y′ as (x + 1)(x² + 1). The decomposition below follows by multiplying through and equating coefficients.</p>
+<div class="math-steps">
+<math display="block"><mi>y</mi><mo>′</mo><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>3</mn><mi>x</mi><mo>−</mo><mn>1</mn></mrow><mrow><mn>2</mn><mo>(</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>1</mn><mo>)</mo></mrow></mfrac></math>
+<math display="block"><mi>y</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mo>|</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>|</mo><mo>+</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mi>ln</mi><mo>(</mo><mn>1</mn><mo>+</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>arctan</mi><mi>x</mi><mo>+</mo><mi>C</mi></math>
+<math display="block"><mi>C</mi><mo>=</mo><mn>1</mn></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The particular solution uses C = 1 on the interval x &gt; −1 containing the initial point.</p>
+</section>
+
+<section id="q12">
+<h2>Question 12. A logarithm fixed at x = 2</h2>
+<p>Separate the rational derivative into partial fractions. Work on x > 1, the interval containing the initial point.</p>
+<div class="math-steps">
+<math display="block"><mi>y</mi><mo>′</mo><mo>=</mo><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>x</mi></mrow></mfrac><mo>+</mo><mfrac><mrow><mi>x</mi></mrow><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>1</mn></mrow></mfrac></math>
+<math display="block"><mi>y</mi><mo>=</mo><mo>−</mo><mi>ln</mi><mi>x</mi><mo>+</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mo>(</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>)</mo><mo>+</mo><mi>C</mi></math>
+<math display="block"><mn>0</mn><mo>=</mo><mo>−</mo><mi>ln</mi><mn>2</mn><mo>+</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mn>3</mn><mo>+</mo><mi>C</mi></math>
+<math display="block"><mi>y</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mo>(</mo><mfrac><mrow><mn>4</mn><mo>(</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>)</mo></mrow><mrow><mn>3</mn><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>)</mo></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The last expression satisfies y(2) = 0.</p>
+</section>
+
+<section id="q13">
+<h2>Question 13. All admissible slopes</h2>
+<p>For |a| ≤ 1, the cosine equation gives a discrete set of allowable slopes. A derivative has the intermediate value property, so it must take a single value from that set on a connected interval.</p>
+<div class="math-steps">
+<math display="block"><mi>m</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>k</mi><mo>±</mo><mi>arccos</mi><mi>a</mi></math>
+<math display="block"><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mn>1</mn></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Here k is any integer. For |a| &gt; 1, there is no real solution.</p>
+</section>
+
+<section id="q14">
+<h2>Question 14. Using the initial value at the origin</h2>
+<p>Integrate y′/y = tan x near the initial point, where y is positive and cos x is positive.</p>
+<div class="math-steps">
+<math display="block"><mi>ln</mi><mi>y</mi><mo>=</mo><mo>−</mo><mi>ln</mi><mo>(</mo><mi>cos</mi><mi>x</mi><mo>)</mo><mo>+</mo><mi>C</mi></math>
+<math display="block"><mi>y</mi><mo>=</mo><mi>K</mi><mi>sec</mi><mi>x</mi></math>
+<math display="block"><mn>1</mn><mo>=</mo><mi>K</mi><mi>sec</mi><mn>0</mn></math>
+<math display="block"><mi>y</mi><mo>=</mo><mi>sec</mi><mi>x</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> This solution holds on the interval (−π/2, π/2) containing the initial point.</p>
+</section>
+
+<section id="q15">
+<h2>Question 15. An exponential times a sine</h2>
+<p>Differentiate the expression on the right below. The terms involving cos x cancel, leaving the given derivative. The initial point then fixes the additive constant.</p>
+<div class="math-steps">
+<math display="block"><mo>∫</mo><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mi>sin</mi><mi>x</mi><mi>d</mi><mi>x</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mo>(</mo><mi>sin</mi><mi>x</mi><mo>−</mo><mi>cos</mi><mi>x</mi><mo>)</mo><mo>+</mo><mi>C</mi></math>
+<math display="block"><mn>0</mn><mo>=</mo><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>+</mo><mi>C</mi></math>
+<math display="block"><mi>y</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>[</mo><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mo>(</mo><mi>sin</mi><mi>x</mi><mo>−</mo><mi>cos</mi><mi>x</mi><mo>)</mo><mo>]</mo></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> This curve passes through (0, 0).</p>
+</section>
+
+<section id="q16">
+<h2>Question 16. A separated equation through (1, −1)</h2>
+<p>Near the initial point both x and y + 2 are positive. Divide by x(y + 2), split each rational expression, and integrate.</p>
+<div class="math-steps">
+<math display="block"><mo>∫</mo><mo>(</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mi>y</mi><mo>+</mo><mn>2</mn></mrow></mfrac><mo>)</mo><mi>d</mi><mi>y</mi><mo>=</mo><mo>∫</mo><mo>(</mo><mn>1</mn><mo>+</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mi>x</mi></mrow></mfrac><mo>)</mo><mi>d</mi><mi>x</mi></math>
+<math display="block"><mi>y</mi><mo>−</mo><mn>2</mn><mi>ln</mi><mo>(</mo><mi>y</mi><mo>+</mo><mn>2</mn><mo>)</mo><mo>=</mo><mi>x</mi><mo>+</mo><mn>2</mn><mi>ln</mi><mi>x</mi><mo>+</mo><mi>C</mi></math>
+<math display="block"><mo>−</mo><mn>1</mn><mo>=</mo><mn>1</mn><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The solution through (1, −1) satisfies y − 2 ln(y + 2) = x + 2 ln x − 2, using the branch with y near −1.</p>
+</section>
+
+<section id="q17">
+<h2>Question 17. Reconstructing a curve from its tangent</h2>
+<p>The slope condition gives y y′ = x. Double both sides so that each is the derivative of a square.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><mi>d</mi></mrow><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mo>(</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo><mo>=</mo><mfrac><mrow><mi>d</mi></mrow><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mo>(</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo></math>
+<math display="block"><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup><mo>=</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>4</mn></math>
+<math display="block"><mi>y</mi><mo>=</mo><mo>−</mo><msqrt><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>4</mn></mrow></msqrt></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Use the negative square root because the curve goes through (0, −2).</p>
+</section>
+
+<section id="q18">
+<h2>Question 18. A tangent slope measured from a fixed point</h2>
+<p>The slope to the given fixed point is (y + 3)/(x + 4). The specified tangent slope is twice this. Separate the variables near (−2, 1).</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><mi>y</mi><mo>+</mo><mn>3</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>2</mn><mi>d</mi><mi>x</mi></mrow><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow></mfrac></math>
+<math display="block"><mi>y</mi><mo>+</mo><mn>3</mn><mo>=</mo><mi>K</mi><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup></math>
+<math display="block"><mn>4</mn><mo>=</mo><mi>K</mi><mo>·</mo><mn>4</mn></math>
+<math display="block"><mi>y</mi><mo>=</mo><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>4</mn><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>3</mn></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Use the interval x &gt; −4 containing the given point.</p>
+</section>
+
+<section id="q19">
+<h2>Question 19. Linear volume growth</h2>
+<p>The volume is proportional to the cube of the radius. Since volume changes at a constant rate, r³ also changes linearly. The values at t = 0 and t = 3 determine its slope.</p>
+<div class="math-steps">
+<math display="block"><msup><mi>r</mi><mrow><mn>3</mn></mrow></msup><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>27</mn></math>
+<math display="block"><mfrac><mrow><msup><mi>r</mi><mrow><mn>3</mn></mrow></msup><mo>(</mo><mn>3</mn><mo>)</mo><mo>−</mo><msup><mi>r</mi><mrow><mn>3</mn></mrow></msup><mo>(</mo><mn>0</mn><mo>)</mo></mrow><mrow><mn>3</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>216</mn><mo>−</mo><mn>27</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>=</mo><mn>63</mn></math>
+<math display="block"><msup><mi>r</mi><mrow><mn>3</mn></mrow></msup><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>27</mn><mo>+</mo><mn>63</mn><mi>t</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The radius at time t is the cube root of 27 + 63t, for t ≥ 0 in the model.</p>
+</section>
+
+<section id="q20">
+<h2>Question 20. Finding a continuous growth rate</h2>
+<p>A continuous annual rate of r% means the balance P satisfies P′ = (r/100)P. Integrate to express the ratio of the balances.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><mi>P</mi><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mrow><mi>P</mi><mo>(</mo><mn>0</mn><mo>)</mo></mrow></mfrac><mo>=</mo><msup><mi>e</mi><mrow><mfrac><mrow><mi>r</mi><mi>t</mi></mrow><mrow><mn>100</mn></mrow></mfrac></mrow></msup></math>
+<math display="block"><mn>2</mn><mo>=</mo><msup><mi>e</mi><mrow><mfrac><mrow><mi>r</mi></mrow><mrow><mn>10</mn></mrow></mfrac></mrow></msup></math>
+<math display="block"><mi>r</mi><mo>=</mo><mn>10</mn><mi>ln</mi><mn>2</mn><mo>≈</mo><mn>6.931</mn></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The annual rate is approximately 6.931%.</p>
+</section>
+
+<section id="q21">
+<h2>Question 21. Applying a continuous growth rate</h2>
+<p>At 5% continuous annual growth, the balance is multiplied by e^(0.05t) after t years. Substitute t = 10.</p>
+<div class="math-steps">
+<math display="block"><mi>P</mi><mo>(</mo><mn>10</mn><mo>)</mo><mo>=</mo><mn>1000</mn><msup><mi>e</mi><mrow><mn>0.05</mn><mo>·</mo><mn>10</mn></mrow></msup></math>
+<math display="block"><mi>P</mi><mo>(</mo><mn>10</mn><mo>)</mo><mo>=</mo><mn>1000</mn><msup><mi>e</mi><mrow><mn>0.5</mn></mrow></msup></math>
+<math display="block"><mi>P</mi><mo>(</mo><mn>10</mn><mo>)</mo><mo>≈</mo><mn>1648</mn></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Using the approximation in the exercise, the balance is ₹1,648.</p>
+</section>
+
+<section id="q22">
+<h2>Question 22. Time to double an exponentially growing count</h2>
+<p>Write the count as its starting value times e^(kt). The 10% increase fixes k through the ratio after two hours. Then use the doubling ratio.</p>
+<div class="math-steps">
+<math display="block"><mn>1.10</mn><mo>=</mo><msup><mi>e</mi><mrow><mn>2</mn><mi>k</mi></mrow></msup></math>
+<math display="block"><mn>2</mn><mo>=</mo><msup><mi>e</mi><mrow><mi>k</mi><mi>t</mi></mrow></msup></math>
+<math display="block"><mi>t</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>ln</mi><mn>2</mn></mrow><mrow><mi>ln</mi><mo>(</mo><mn>1.10</mn><mo>)</mo></mrow></mfrac><mo>≈</mo><mn>14.55</mn></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The count doubles in approximately 14.55 hours.</p>
+</section>
+
+<section id="q23">
+<h2>Question 23. Matching the solution to an option</h2>
+<p>Separate the exponential in y from the exponential in x. The integral on the left has a minus sign.</p>
+<div class="math-steps">
+<math display="block"><msup><mi>e</mi><mrow><mo>−</mo><mi>y</mi></mrow></msup><mi>d</mi><mi>y</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mi>d</mi><mi>x</mi></math>
+<math display="block"><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>y</mi></mrow></msup><mo>=</mo><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mo>+</mo><msub><mi>C</mi><mrow><mn>1</mn></mrow></msub></math>
+<math display="block"><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mo>+</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>y</mi></mrow></msup><mo>=</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Option A.</p>
+</section>
