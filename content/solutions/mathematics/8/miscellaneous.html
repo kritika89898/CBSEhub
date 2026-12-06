@@ -1,0 +1,51 @@
+<section id="q1">
+  <h2>Question 1. Two positive areas above the x-axis</h2>
+  <p>Both functions are positive on their stated intervals, so integrate directly. The vertical sides become the integration limits.</p>
+  <div class="math-steps">
+    <div><math><msub><mi>A</mi><mrow><mn>1</mn></mrow></msub><mo>=</mo><msup><msub><mo>∫</mo><mrow><mn>1</mn></mrow></msub><mrow><mn>2</mn></mrow></msup><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mi>d</mi><mi>x</mi><mo>=</mo><mo>[</mo><mfrac><mrow><msup><mi>x</mi><mrow><mn>3</mn></mrow></msup></mrow><mrow><mn>3</mn></mrow></mfrac><msup><msub><mo>]</mo><mrow><mn>1</mn></mrow></msub><mrow><mn>2</mn></mrow></msup><mo>=</mo><mfrac><mrow><mn>8</mn><mo>−</mo><mn>1</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>7</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math></div>
+    <div><math><msub><mi>A</mi><mrow><mn>2</mn></mrow></msub><mo>=</mo><msup><msub><mo>∫</mo><mrow><mn>1</mn></mrow></msub><mrow><mn>5</mn></mrow></msup><msup><mi>x</mi><mrow><mn>4</mn></mrow></msup><mi>d</mi><mi>x</mi><mo>=</mo><mo>[</mo><mfrac><mrow><msup><mi>x</mi><mrow><mn>5</mn></mrow></msup></mrow><mrow><mn>5</mn></mrow></mfrac><msup><msub><mo>]</mo><mrow><mn>1</mn></mrow></msub><mrow><mn>5</mn></mrow></msup><mo>=</mo><mfrac><mrow><mn>3125</mn><mo>−</mo><mn>1</mn></mrow><mrow><mn>5</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3124</mn></mrow><mrow><mn>5</mn></mrow></mfrac></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mn>7</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math> and <math><mfrac><mrow><mn>3124</mn></mrow><mrow><mn>5</mn></mrow></mfrac></math> square units, respectively.</p>
+</section>
+
+<section id="q2">
+  <h2>Question 2. Area of the graph of an absolute value</h2>
+  <p>The graph is a V with vertex (−3, 0). It reaches height 3 at both x = −6 and x = 0. Split the integral at the vertex, where the expression inside the absolute value changes sign.</p>
+  <div class="math-steps">
+    <div><math><msup><msub><mo>∫</mo><mrow><mo>−</mo><mn>6</mn></mrow></msub><mrow><mn>0</mn></mrow></msup><mo>|</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>|</mo><mi>d</mi><mi>x</mi><mo>=</mo><msup><msub><mo>∫</mo><mrow><mo>−</mo><mn>6</mn></mrow></msub><mrow><mo>−</mo><mn>3</mn></mrow></msup><mo>−</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo><mi>d</mi><mi>x</mi><mo>+</mo><msup><msub><mo>∫</mo><mrow><mo>−</mo><mn>3</mn></mrow></msub><mrow><mn>0</mn></mrow></msup><mo>(</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>)</mo><mi>d</mi><mi>x</mi></math></div>
+    <div><math><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn><mo>+</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>·</mo><mn>3</mn><mo>·</mo><mn>3</mn><mo>=</mo><mn>9</mn></math></div>
+  </div>
+  <p>Each part is the area of a triangle with base and height 3.</p>
+  <figure><svg viewBox="0 0 320 170" width="320" height="170" style="max-width:100%;height:auto" role="img" aria-labelledby="app-int-absolute-line"><title id="app-int-absolute-line">The graph is V-shaped. Between x = −6 and x = 0, its two shaded triangles meet at (−3, 0).</title><path d="M66 121V49L156 121L246 49V121Z" fill="#2bae84" fill-opacity=".28"/><path d="M38 27L156 121L274 27" fill="none" stroke="#237e65" stroke-width="2"/><path d="M26 121H298M246 12V151" fill="none" stroke="currentColor" stroke-width="1"/><g fill="currentColor" font-size="13" font-family="system-ui"><text x="47" y="143">−6</text><text x="145" y="143">−3</text><text x="242" y="143">0</text><text x="254" y="53">3</text><text x="302" y="126">x</text><text x="254" y="19">y</text></g></svg><figcaption>The graph is V-shaped. Between x = −6 and x = 0, its two shaded triangles meet at (−3, 0).</figcaption></figure>
+  <p class="math-result"><strong>Answer.</strong> The integral is 9.</p>
+</section>
+
+<section id="q3">
+  <h2>Question 3. Adding both lobes of a sine wave</h2>
+  <p>Sine is nonnegative from 0 to π and nonpositive from π to 2π. The second integral gives signed area, so reverse its sign to obtain geometric area.</p>
+  <div class="math-steps">
+    <div><math><mi>A</mi><mo>=</mo><msup><msub><mo>∫</mo><mrow><mn>0</mn></mrow></msub><mrow><mi>π</mi></mrow></msup><mi>sin</mi><mi>x</mi><mi>d</mi><mi>x</mi><mo>−</mo><msup><msub><mo>∫</mo><mrow><mi>π</mi></mrow></msub><mrow><mn>2</mn><mi>π</mi></mrow></msup><mi>sin</mi><mi>x</mi><mi>d</mi><mi>x</mi></math></div>
+    <div><math><mi>A</mi><mo>=</mo><mo>[</mo><mo>−</mo><mi>cos</mi><mi>x</mi><msup><msub><mo>]</mo><mrow><mn>0</mn></mrow></msub><mrow><mi>π</mi></mrow></msup><mo>−</mo><mo>[</mo><mo>−</mo><mi>cos</mi><mi>x</mi><msup><msub><mo>]</mo><mrow><mi>π</mi></mrow></msub><mrow><mn>2</mn><mi>π</mi></mrow></msup><mo>=</mo><mn>2</mn><mo>−</mo><mo>(</mo><mo>−</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>4</mn></math></div>
+  </div>
+  <figure><svg viewBox="0 0 320 170" width="320" height="170" style="max-width:100%;height:auto" role="img" aria-labelledby="app-int-sine-lobes"><title id="app-int-sine-lobes">One shaded sine lobe is above the axis from 0 to π. The other lies below the axis from π to 2π.</title><path d="M42 80 C82 15 122 15 162 80 C202 145 242 145 282 80 Z" fill="#2bae84" fill-opacity=".28"/><path d="M42 80 C82 15 122 15 162 80 C202 145 242 145 282 80" fill="none" stroke="#237e65" stroke-width="2"/><path d="M26 80H298M42 12V151" fill="none" stroke="currentColor" stroke-width="1"/><g fill="currentColor" font-size="13" font-family="system-ui"><text x="33" y="99">0</text><text x="158" y="99">π</text><text x="269" y="99">2π</text><text x="300" y="85">x</text></g></svg><figcaption>One shaded sine lobe is above the axis from 0 to π. The other lies below the axis from π to 2π.</figcaption></figure>
+  <p class="math-result"><strong>Answer.</strong> The total area is 4 square units.</p>
+</section>
+
+<section id="q4">
+  <h2>Question 4. Area on both sides of the x-axis</h2>
+  <p>The cubic is negative to the left of zero and positive to the right. Integrate the negated cubic on [−2, 0] and the original cubic on [0, 1].</p>
+  <div class="math-steps">
+    <div><math><mi>A</mi><mo>=</mo><mo>−</mo><msup><msub><mo>∫</mo><mrow><mo>−</mo><mn>2</mn></mrow></msub><mrow><mn>0</mn></mrow></msup><msup><mi>x</mi><mrow><mn>3</mn></mrow></msup><mi>d</mi><mi>x</mi><mo>+</mo><msup><msub><mo>∫</mo><mrow><mn>0</mn></mrow></msub><mrow><mn>1</mn></mrow></msup><msup><mi>x</mi><mrow><mn>3</mn></mrow></msup><mi>d</mi><mi>x</mi></math></div>
+    <div><math><mi>A</mi><mo>=</mo><mo>−</mo><mo>[</mo><mfrac><mrow><msup><mi>x</mi><mrow><mn>4</mn></mrow></msup></mrow><mrow><mn>4</mn></mrow></mfrac><msup><msub><mo>]</mo><mrow><mo>−</mo><mn>2</mn></mrow></msub><mrow><mn>0</mn></mrow></msup><mo>+</mo><mo>[</mo><mfrac><mrow><msup><mi>x</mi><mrow><mn>4</mn></mrow></msup></mrow><mrow><mn>4</mn></mrow></mfrac><msup><msub><mo>]</mo><mrow><mn>0</mn></mrow></msub><mrow><mn>1</mn></mrow></msup><mo>=</mo><mn>4</mn><mo>+</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>17</mn></mrow><mrow><mn>4</mn></mrow></mfrac></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mn>17</mn></mrow><mrow><mn>4</mn></mrow></mfrac></math> square units, option D.</p>
+</section>
+
+<section id="q5">
+  <h2>Question 5. Two symmetric areas for a signed quadratic</h2>
+  <p>For x &lt; 0, the function is −x². For x ≥ 0, it is x². Taking geometric area makes both strips have height x², and the two halves are equal by symmetry.</p>
+  <div class="math-steps">
+    <div><math><mi>A</mi><mo>=</mo><mn>2</mn><msup><msub><mo>∫</mo><mrow><mn>0</mn></mrow></msub><mrow><mn>1</mn></mrow></msup><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mi>d</mi><mi>x</mi><mo>=</mo><mn>2</mn><mo>[</mo><mfrac><mrow><msup><mi>x</mi><mrow><mn>3</mn></mrow></msup></mrow><mrow><mn>3</mn></mrow></mfrac><msup><msub><mo>]</mo><mrow><mn>0</mn></mrow></msub><mrow><mn>1</mn></mrow></msup><mo>=</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math> square units, option C.</p>
+</section>

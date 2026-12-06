@@ -55,7 +55,8 @@
           ],
           "solutionReprint": "2026–27"
         }
-      ]
+      ],
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lech101.pdf"
     },
     {
       "number": 2,
@@ -88,7 +89,8 @@
           ],
           "solutionReprint": "2026–27"
         }
-      ]
+      ],
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lech102.pdf"
     },
     {
       "number": 3,
@@ -133,7 +135,8 @@
           ],
           "solutionReprint": "2026–27"
         }
-      ]
+      ],
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lech103.pdf"
     },
     {
       "number": 4,
@@ -183,9 +186,11 @@
             "4.36",
             "4.37",
             "4.38"
-          ]
+          ],
+          "solutionReprint": "2026–27"
         }
-      ]
+      ],
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lech104.pdf"
     },
     {
       "number": 5,
@@ -231,7 +236,8 @@
           ],
           "solutionReprint": "2026–27"
         }
-      ]
+      ],
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lech105.pdf"
     },
     {
       "number": 6,
@@ -268,7 +274,8 @@
           ],
           "solutionReprint": "2026–27"
         }
-      ]
+      ],
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lech201.pdf"
     },
     {
       "number": 7,
@@ -313,9 +320,11 @@
             "7.31",
             "7.32",
             "7.33"
-          ]
+          ],
+          "solutionReprint": "2026–27"
         }
-      ]
+      ],
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lech202.pdf"
     },
     {
       "number": 8,
@@ -350,7 +359,8 @@
           ],
           "solutionReprint": "2026–27"
         }
-      ]
+      ],
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lech203.pdf"
     },
     {
       "number": 9,
@@ -379,7 +389,8 @@
           ],
           "solutionReprint": "2026–27"
         }
-      ]
+      ],
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lech204.pdf"
     },
     {
       "number": 10,
@@ -419,7 +430,8 @@
           ],
           "solutionReprint": "2026–27"
         }
-      ]
+      ],
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lech205.pdf"
     }
   ]
 }

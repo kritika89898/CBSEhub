@@ -110,7 +110,7 @@ def home(catalog):
     <section class="intro home-intro">
       <p class="eyebrow">CBSE · Class 12</p>
       <h1>Class 12 study materials</h1>
-      <p class="lead">Browse chapters in Mathematics, Physics, and Chemistry and read worked exercise solutions as they’re published.</p>
+      <p class="lead">Find NCERT textbook chapters and step-by-step exercise solutions for Mathematics, Physics, and Chemistry.</p>
     </section>
     <div class="directory">
       <section aria-labelledby="subjects-title">
@@ -165,9 +165,14 @@ def chapter_page(subject, chapter):
     label = LABELS[subject]
     edition = chapter.get("indexedReprint")
     edition_note = f'<p class="edition">Exercise index checked against the NCERT {escape(edition)} reprint.</p>' if edition else ""
+    textbook_url = chapter.get("textbookPdf")
+    textbook_link = (
+        f'<div class="resource-links"><a href="{escape(textbook_url, quote=True)}">Official NCERT chapter PDF</a></div>'
+        if textbook_url else ""
+    )
     return f"""
     {breadcrumbs([("Class 12", "../../../"), (label, "../"), (title, None)])}
-    <section class="intro"><h1>{escape(title)}</h1><p class="lead">Chapter {chapter["number"]} · Class 12 {label}</p></section>
+    <section class="intro"><h1>{escape(title)}</h1><p class="lead">Chapter {chapter["number"]} · Class 12 {label}</p>{textbook_link}</section>
     <section aria-labelledby="exercises-title"><h2 id="exercises-title">Exercises</h2>
       <table><thead><tr><th scope="col">Exercise</th><th scope="col">Questions</th><th scope="col">Worked solutions</th></tr></thead>
       <tbody>{"".join(rows)}</tbody></table>

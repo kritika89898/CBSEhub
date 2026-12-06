@@ -1,0 +1,246 @@
+<section id="q1">
+<h2>Question 1. A squared sine with a linear argument</h2>
+<p>Use the power-reduction identity to replace the square by a constant and a cosine. The new cosine argument has derivative 4.</p>
+<div class="math-steps">
+<math display="block"><msup><mi>sin</mi><mrow><mn>2</mn></mrow></msup><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>5</mn><mo>)</mo><mo>=</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mi>cos</mi><mo>(</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>10</mn><mo>)</mo></mrow><mrow><mn>2</mn></mrow></mfrac></math>
+<math display="block"><mi>I</mi><mo>=</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mi>sin</mi><mo>(</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>10</mn><mo>)</mo></mrow><mrow><mn>8</mn></mrow></mfrac><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The second line is the antiderivative.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. A sine times a cosine</h2>
+<p>The product-to-sum formula gives sine of the sum and sine of the difference. The difference is −x, so that sine is negative.</p>
+<div class="math-steps">
+<math display="block"><mi>sin</mi><mo>(</mo><mn>3</mn><mi>x</mi><mo>)</mo><mi>cos</mi><mo>(</mo><mn>4</mn><mi>x</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mi>sin</mi><mo>(</mo><mn>7</mn><mi>x</mi><mo>)</mo><mo>−</mo><mi>sin</mi><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac></math>
+<math display="block"><mi>I</mi><mo>=</mo><mo>−</mo><mfrac><mrow><mi>cos</mi><mo>(</mo><mn>7</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>14</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mi>cos</mi><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Differentiation gives the two sine terms with their original coefficients.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. A product of three cosines</h2>
+<p>Combine the first two cosines, then distribute the remaining cosine. Use the power-reduction identity on the square of cos 6x.</p>
+<div class="math-steps">
+<math display="block"><mi>cos</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo><mi>cos</mi><mo>(</mo><mn>4</mn><mi>x</mi><mo>)</mo><mi>cos</mi><mo>(</mo><mn>6</mn><mi>x</mi><mo>)</mo><mo>=</mo><mfrac><mrow><msup><mi>cos</mi><mrow><mn>2</mn></mrow></msup><mo>(</mo><mn>6</mn><mi>x</mi><mo>)</mo><mo>+</mo><mi>cos</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo><mi>cos</mi><mo>(</mo><mn>6</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>2</mn></mrow></mfrac></math>
+<math display="block"><mo>=</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mi>cos</mi><mo>(</mo><mn>12</mn><mi>x</mi><mo>)</mo><mo>+</mo><mi>cos</mi><mo>(</mo><mn>8</mn><mi>x</mi><mo>)</mo><mo>+</mo><mi>cos</mi><mo>(</mo><mn>4</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>4</mn></mrow></mfrac></math>
+<math display="block"><mi>I</mi><mo>=</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mn>4</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mi>sin</mi><mo>(</mo><mn>12</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>48</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mi>sin</mi><mo>(</mo><mn>8</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>32</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mi>sin</mi><mo>(</mo><mn>4</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>16</mn></mrow></mfrac><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The constant term contributes x/4.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. An odd power of sine</h2>
+<p>Keep one sine factor for the substitution u = cos(2x + 1). Replace the squared sine by 1 − u².</p>
+<div class="math-steps">
+<math display="block"><mi>d</mi><mi>u</mi><mo>=</mo><mo>−</mo><mn>2</mn><mi>sin</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo><mi>d</mi><mi>x</mi></math>
+<math display="block"><mi>I</mi><mo>=</mo><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>∫</mo><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo><mi>d</mi><mi>u</mi></math>
+<math display="block"><mi>I</mi><mo>=</mo><mo>−</mo><mfrac><mrow><mi>cos</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mrow><mn>2</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msup><mi>cos</mi><mrow><mn>3</mn></mrow></msup><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mrow><mn>6</mn></mrow></mfrac><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The factor 1/2 comes from the derivative of the angle.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Equal odd powers of sine and cosine</h2>
+<p>Use sin x cos x = sin(2x)/2 before cubing. Then take u = cos(2x) and save one sine factor for du.</p>
+<div class="math-steps">
+<math display="block"><msup><mi>sin</mi><mrow><mn>3</mn></mrow></msup><mi>x</mi><msup><mi>cos</mi><mrow><mn>3</mn></mrow></msup><mi>x</mi><mo>=</mo><mfrac><mrow><msup><mi>sin</mi><mrow><mn>3</mn></mrow></msup><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>8</mn></mrow></mfrac></math>
+<math display="block"><mi>I</mi><mo>=</mo><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>16</mn></mrow></mfrac><mo>∫</mo><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo><mi>d</mi><mi>u</mi></math>
+<math display="block"><mi>I</mi><mo>=</mo><mo>−</mo><mfrac><mrow><mi>cos</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>16</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><msup><mi>cos</mi><mrow><mn>3</mn></mrow></msup><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>48</mn></mrow></mfrac><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The two denominators include both the cubed factor and the substitution factor.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. A product of three sines</h2>
+<p>Combine sin x and sin 3x to get half the difference of cos 2x and cos 4x. Multiplying by sin 2x produces three sine terms.</p>
+<div class="math-steps">
+<math display="block"><mi>sin</mi><mi>x</mi><mi>sin</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo><mi>sin</mi><mo>(</mo><mn>3</mn><mi>x</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mi>sin</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo><mi>cos</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo><mo>−</mo><mi>sin</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo><mi>cos</mi><mo>(</mo><mn>4</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>2</mn></mrow></mfrac></math>
+<math display="block"><mo>=</mo><mfrac><mrow><mi>sin</mi><mo>(</mo><mn>4</mn><mi>x</mi><mo>)</mo><mo>−</mo><mi>sin</mi><mo>(</mo><mn>6</mn><mi>x</mi><mo>)</mo><mo>+</mo><mi>sin</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>4</mn></mrow></mfrac></math>
+<math display="block"><mi>I</mi><mo>=</mo><mo>−</mo><mfrac><mrow><mi>cos</mi><mo>(</mo><mn>4</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>16</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mi>cos</mi><mo>(</mo><mn>6</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>24</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mi>cos</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>8</mn></mrow></mfrac><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Differentiate each cosine using its own angle multiplier.</p>
+</section>
+
+<section id="q7">
+<h2>Question 7. A product of two sines</h2>
+<p>Use half the difference of the cosines of the difference angle and the sum angle.</p>
+<div class="math-steps">
+<math display="block"><mi>sin</mi><mo>(</mo><mn>4</mn><mi>x</mi><mo>)</mo><mi>sin</mi><mo>(</mo><mn>8</mn><mi>x</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mi>cos</mi><mo>(</mo><mn>4</mn><mi>x</mi><mo>)</mo><mo>−</mo><mi>cos</mi><mo>(</mo><mn>12</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>2</mn></mrow></mfrac></math>
+<math display="block"><mi>I</mi><mo>=</mo><mfrac><mrow><mi>sin</mi><mo>(</mo><mn>4</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>8</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mi>sin</mi><mo>(</mo><mn>12</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>24</mn></mrow></mfrac><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The second line is the antiderivative.</p>
+</section>
+
+<section id="q8">
+<h2>Question 8. A half-angle tangent</h2>
+<p>Express 1 − cos x and 1 + cos x in half-angle form. Their ratio is tan²(x/2), which is sec²(x/2) − 1.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><mn>1</mn><mo>−</mo><mi>cos</mi><mi>x</mi></mrow><mrow><mn>1</mn><mo>+</mo><mi>cos</mi><mi>x</mi></mrow></mfrac><mo>=</mo><msup><mi>tan</mi><mrow><mn>2</mn></mrow></msup><mo>(</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>)</mo></math>
+<math display="block"><mi>I</mi><mo>=</mo><mn>2</mn><mi>tan</mi><mo>(</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>)</mo><mo>−</mo><mi>x</mi><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Use any interval where the original denominator is nonzero.</p>
+</section>
+
+<section id="q9">
+<h2>Question 9. Separating a constant from a cosine quotient</h2>
+<p>Write cos x as (1 + cos x) − 1. The reciprocal term uses 1 + cos x = 2 cos²(x/2).</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><mi>cos</mi><mi>x</mi></mrow><mrow><mn>1</mn><mo>+</mo><mi>cos</mi><mi>x</mi></mrow></mfrac><mo>=</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><msup><mi>sec</mi><mrow><mn>2</mn></mrow></msup><mo>(</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>)</mo></math>
+<math display="block"><mi>I</mi><mo>=</mo><mi>x</mi><mo>−</mo><mi>tan</mi><mo>(</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>)</mo><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The factor 1/2 cancels the chain-rule factor from the half-angle.</p>
+</section>
+
+<section id="q10">
+<h2>Question 10. Reducing the fourth power of sine</h2>
+<p>Square the half-angle expression for sin²x. Reduce the resulting square of cos 2x once more.</p>
+<div class="math-steps">
+<math display="block"><msup><mi>sin</mi><mrow><mn>4</mn></mrow></msup><mi>x</mi><mo>=</mo><mfrac><mrow><mn>3</mn><mo>−</mo><mn>4</mn><mi>cos</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo><mo>+</mo><mi>cos</mi><mo>(</mo><mn>4</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>8</mn></mrow></mfrac></math>
+<math display="block"><mi>I</mi><mo>=</mo><mfrac><mrow><mn>3</mn><mi>x</mi></mrow><mrow><mn>8</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mi>sin</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>4</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mi>sin</mi><mo>(</mo><mn>4</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>32</mn></mrow></mfrac><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The second line is the antiderivative.</p>
+</section>
+
+<section id="q11">
+<h2>Question 11. Reducing the fourth power of cosine</h2>
+<p>Start with cos²(2x) = (1 + cos 4x)/2. Squaring and reducing cos²(4x) yields a constant and two cosines.</p>
+<div class="math-steps">
+<math display="block"><msup><mi>cos</mi><mrow><mn>4</mn></mrow></msup><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>3</mn><mo>+</mo><mn>4</mn><mi>cos</mi><mo>(</mo><mn>4</mn><mi>x</mi><mo>)</mo><mo>+</mo><mi>cos</mi><mo>(</mo><mn>8</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>8</mn></mrow></mfrac></math>
+<math display="block"><mi>I</mi><mo>=</mo><mfrac><mrow><mn>3</mn><mi>x</mi></mrow><mrow><mn>8</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mi>sin</mi><mo>(</mo><mn>4</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>8</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mi>sin</mi><mo>(</mo><mn>8</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>64</mn></mrow></mfrac><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The sign of the middle term follows from the plus sign in the cosine power-reduction formula.</p>
+</section>
+
+<section id="q12">
+<h2>Question 12. Cancelling a factor using the Pythagorean identity</h2>
+<p>Replace sin²x by 1 − cos²x and factor it. Cancel 1 + cos x on intervals where that factor is nonzero.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><msup><mi>sin</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi></mrow><mrow><mn>1</mn><mo>+</mo><mi>cos</mi><mi>x</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mo>(</mo><mn>1</mn><mo>−</mo><mi>cos</mi><mi>x</mi><mo>)</mo><mo>(</mo><mn>1</mn><mo>+</mo><mi>cos</mi><mi>x</mi><mo>)</mo></mrow><mrow><mn>1</mn><mo>+</mo><mi>cos</mi><mi>x</mi></mrow></mfrac><mo>=</mo><mn>1</mn><mo>−</mo><mi>cos</mi><mi>x</mi></math>
+<math display="block"><mi>I</mi><mo>=</mo><mi>x</mi><mo>−</mo><mi>sin</mi><mi>x</mi><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> This formula applies on each interval of the original domain.</p>
+</section>
+
+<section id="q13">
+<h2>Question 13. A difference of double-angle cosines</h2>
+<p>Write each double-angle cosine as twice the square of its cosine minus one. Factor the difference of squares.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><mi>cos</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo><mo>−</mo><mi>cos</mi><mo>(</mo><mn>2</mn><mi>α</mi><mo>)</mo></mrow><mrow><mi>cos</mi><mi>x</mi><mo>−</mo><mi>cos</mi><mi>α</mi></mrow></mfrac><mo>=</mo><mn>2</mn><mo>(</mo><mi>cos</mi><mi>x</mi><mo>+</mo><mi>cos</mi><mi>α</mi><mo>)</mo></math>
+<math display="block"><mi>I</mi><mo>=</mo><mn>2</mn><mi>sin</mi><mi>x</mi><mo>+</mo><mn>2</mn><mi>x</mi><mi>cos</mi><mi>α</mi><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Here α is constant, and the cancellation holds where cos x ≠ cos α.</p>
+</section>
+
+<section id="q14">
+<h2>Question 14. Recognising a squared denominator</h2>
+<p>The denominator is (sin x + cos x)², and the numerator is the derivative of the sum in that square. Set u = sin x + cos x.</p>
+<div class="math-steps">
+<math display="block"><mi>d</mi><mi>u</mi><mo>=</mo><mo>(</mo><mi>cos</mi><mi>x</mi><mo>−</mo><mi>sin</mi><mi>x</mi><mo>)</mo><mi>d</mi><mi>x</mi></math>
+<math display="block"><mi>I</mi><mo>=</mo><mo>∫</mo><mfrac><mrow><mi>d</mi><mi>u</mi></mrow><mrow><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>sin</mi><mi>x</mi><mo>+</mo><mi>cos</mi><mi>x</mi></mrow></mfrac><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The formula holds where sin x + cos x is nonzero.</p>
+</section>
+
+<section id="q15">
+<h2>Question 15. An odd power of tangent times secant</h2>
+<p>Set u = sec(2x) so that one tangent factor times the secant gives du/2. Replace the remaining square of tangent by u² − 1.</p>
+<div class="math-steps">
+<math display="block"><mi>d</mi><mi>u</mi><mo>=</mo><mn>2</mn><mi>sec</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo><mi>tan</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo><mi>d</mi><mi>x</mi></math>
+<math display="block"><mi>I</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>∫</mo><mo>(</mo><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>)</mo><mi>d</mi><mi>u</mi></math>
+<math display="block"><mi>I</mi><mo>=</mo><mfrac><mrow><msup><mi>sec</mi><mrow><mn>3</mn></mrow></msup><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>6</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mi>sec</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mrow><mn>2</mn></mrow></mfrac><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The result is valid on intervals where the secant is defined.</p>
+</section>
+
+<section id="q16">
+<h2>Question 16. Reducing a fourth power of tangent</h2>
+<p>Write the fourth power as tan²x(sec²x − 1). The first term uses u = tan x, and the second uses tan²x = sec²x − 1.</p>
+<div class="math-steps">
+<math display="block"><mi>I</mi><mo>=</mo><mo>∫</mo><msup><mi>tan</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi><msup><mi>sec</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi><mi>d</mi><mi>x</mi><mo>−</mo><mo>∫</mo><mo>(</mo><msup><mi>sec</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi><mo>−</mo><mn>1</mn><mo>)</mo><mi>d</mi><mi>x</mi></math>
+<math display="block"><mi>I</mi><mo>=</mo><mfrac><mrow><msup><mi>tan</mi><mrow><mn>3</mn></mrow></msup><mi>x</mi></mrow><mrow><mn>3</mn></mrow></mfrac><mo>−</mo><mi>tan</mi><mi>x</mi><mo>+</mo><mi>x</mi><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Both terms are valid on the same intervals as tan x.</p>
+</section>
+
+<section id="q17">
+<h2>Question 17. Splitting the numerator of a trigonometric quotient</h2>
+<p>Separate the two cubes in the numerator and cancel a squared factor in each term. The remaining terms match the derivatives of secant and negative cosecant.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><msup><mi>sin</mi><mrow><mn>3</mn></mrow></msup><mi>x</mi><mo>+</mo><msup><mi>cos</mi><mrow><mn>3</mn></mrow></msup><mi>x</mi></mrow><mrow><msup><mi>sin</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi><msup><mi>cos</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>sin</mi><mi>x</mi></mrow><mrow><msup><mi>cos</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi></mrow></mfrac><mo>+</mo><mfrac><mrow><mi>cos</mi><mi>x</mi></mrow><mrow><msup><mi>sin</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi></mrow></mfrac></math>
+<math display="block"><mi>I</mi><mo>=</mo><mi>sec</mi><mi>x</mi><mo>−</mo><mi>cosec</mi><mi>x</mi><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Use intervals where sin x and cos x are both nonzero.</p>
+</section>
+
+<section id="q18">
+<h2>Question 18. A double-angle identity in the numerator</h2>
+<p>The identity cos 2x = 1 − 2 sin²x makes the numerator 1.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><mi>cos</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo><mo>+</mo><mn>2</mn><msup><mi>sin</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi></mrow><mrow><msup><mi>cos</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi></mrow></mfrac><mo>=</mo><msup><mi>sec</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi></math>
+<math display="block"><mi>I</mi><mo>=</mo><mi>tan</mi><mi>x</mi><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The answer follows from the derivative of tangent.</p>
+</section>
+
+<section id="q19">
+<h2>Question 19. Using tangent as the substitution variable</h2>
+<p>Set u = tan x. Since sin x cos³x = tan x cos⁴x, the integrand becomes sec⁴x divided by tan x. Reserve one sec²x for du.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><mi>d</mi><mi>x</mi></mrow><mrow><mi>sin</mi><mi>x</mi><msup><mi>cos</mi><mrow><mn>3</mn></mrow></msup><mi>x</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msup><mi>sec</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi></mrow><mrow><mi>tan</mi><mi>x</mi></mrow></mfrac><mo>(</mo><msup><mi>sec</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi><mi>d</mi><mi>x</mi><mo>)</mo></math>
+<math display="block"><mi>I</mi><mo>=</mo><mo>∫</mo><mfrac><mrow><mn>1</mn><mo>+</mo><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mi>u</mi></mrow></mfrac><mi>d</mi><mi>u</mi></math>
+<math display="block"><mi>I</mi><mo>=</mo><mi>ln</mi><mo>|</mo><mi>tan</mi><mi>x</mi><mo>|</mo><mo>+</mo><mfrac><mrow><msup><mi>tan</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Use intervals where the original denominator is nonzero.</p>
+</section>
+
+<section id="q20">
+<h2>Question 20. A logarithmic derivative</h2>
+<p>Factor cos 2x as (cos x − sin x)(cos x + sin x). One factor cancels and the other is the derivative of the remaining denominator.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><mi>cos</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo></mrow><mrow><msup><mrow><mo>(</mo><mi>cos</mi><mi>x</mi><mo>+</mo><mi>sin</mi><mi>x</mi><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>cos</mi><mi>x</mi><mo>−</mo><mi>sin</mi><mi>x</mi></mrow><mrow><mi>cos</mi><mi>x</mi><mo>+</mo><mi>sin</mi><mi>x</mi></mrow></mfrac></math>
+<math display="block"><mi>I</mi><mo>=</mo><mi>ln</mi><mo>|</mo><mi>cos</mi><mi>x</mi><mo>+</mo><mi>sin</mi><mi>x</mi><mo>|</mo><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The denominator must remain nonzero on the interval of integration.</p>
+</section>
+
+<section id="q21">
+<h2>Question 21. The principal branch of inverse sine</h2>
+<p>For 0 ≤ x ≤ π, rewrite cos x as sin(π/2 − x). That angle is in the principal inverse-sine range. Elsewhere, the composition is piecewise linear.</p>
+<div class="math-steps">
+<math display="block"><mi>arcsin</mi><mo>(</mo><mi>cos</mi><mi>x</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>−</mo><mi>x</mi></math>
+<math display="block"><mi>I</mi><mo>=</mo><mfrac><mrow><mi>π</mi><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>2</mn></mrow></mfrac><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The displayed answer is for 0 ≤ x ≤ π. On kπ ≤ x ≤ (k + 1)π, the integrand is (−1)ᵏ times ((k + 1/2)π − x). Integrate that linear expression on each interval and match constants at shared endpoints when a continuous antiderivative across intervals is required.</p>
+</section>
+
+<section id="q22">
+<h2>Question 22. A difference of shifted tangents</h2>
+<p>The difference of tan(x − a) and tan(x − b) is sin(b − a) divided by the original cosine product. Integrate each tangent through the logarithm of its cosine.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><mn>1</mn></mrow><mrow><mi>cos</mi><mo>(</mo><mi>x</mi><mo>−</mo><mi>a</mi><mo>)</mo><mi>cos</mi><mo>(</mo><mi>x</mi><mo>−</mo><mi>b</mi><mo>)</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>tan</mi><mo>(</mo><mi>x</mi><mo>−</mo><mi>a</mi><mo>)</mo><mo>−</mo><mi>tan</mi><mo>(</mo><mi>x</mi><mo>−</mo><mi>b</mi><mo>)</mo></mrow><mrow><mi>sin</mi><mo>(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo>)</mo></mrow></mfrac></math>
+<math display="block"><mi>I</mi><mo>=</mo><mfrac><mrow><mi>ln</mi><mo>|</mo><mi>cos</mi><mo>(</mo><mi>x</mi><mo>−</mo><mi>b</mi><mo>)</mo><mo>|</mo><mo>−</mo><mi>ln</mi><mo>|</mo><mi>cos</mi><mo>(</mo><mi>x</mi><mo>−</mo><mi>a</mi><mo>)</mo><mo>|</mo></mrow><mrow><mi>sin</mi><mo>(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo>)</mo></mrow></mfrac><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> This formula assumes sin(b − a) ≠ 0. If b − a = kπ, the integrand is (−1)ᵏ sec²(x − a), with antiderivative (−1)ᵏ tan(x − a) + C.</p>
+</section>
+
+<section id="q23">
+<h2>Question 23. Choosing an antiderivative for a difference of squares</h2>
+<p>Split the fraction by dividing each numerator term separately. The antiderivative of negative cosecant squared is positive cotangent.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><msup><mi>sin</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi><mo>−</mo><msup><mi>cos</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi></mrow><mrow><msup><mi>sin</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi><msup><mi>cos</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi></mrow></mfrac><mo>=</mo><msup><mi>sec</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi><mo>−</mo><msup><mi>cosec</mi><mrow><mn>2</mn></mrow></msup><mi>x</mi></math>
+<math display="block"><mi>I</mi><mo>=</mo><mi>tan</mi><mi>x</mi><mo>+</mo><mi>cot</mi><mi>x</mi><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Option A.</p>
+</section>
+
+<section id="q24">
+<h2>Question 24. A product-rule substitution inside secant squared</h2>
+<p>Set u = x e to the power x. The derivative of this product is exactly the numerator.</p>
+<div class="math-steps">
+<math display="block"><mi>u</mi><mo>=</mo><mi>x</mi><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup></math>
+<math display="block"><mi>d</mi><mi>u</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mo>(</mo><mn>1</mn><mo>+</mo><mi>x</mi><mo>)</mo><mi>d</mi><mi>x</mi></math>
+<math display="block"><mi>I</mi><mo>=</mo><mo>∫</mo><msup><mi>sec</mi><mrow><mn>2</mn></mrow></msup><mi>u</mi><mi>d</mi><mi>u</mi><mo>=</mo><mi>tan</mi><mo>(</mo><mi>x</mi><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mo>)</mo><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Option B.</p>
+</section>

@@ -1,0 +1,99 @@
+<section id="q1">
+  <h2>Question 1. A circle-form radical</h2>
+  <p>Use the standard antiderivative for √(a² − u²) with a = 2 and u = x. The coefficient of the inverse-sine term is a²/2.</p>
+  <div class="math-steps">
+    <div><math><mo>∫</mo><msqrt><mrow><mn>4</mn><mo>−</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt><mi>d</mi><mi>x</mi><mo>=</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><msqrt><mrow><mn>4</mn><mo>−</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt><mo>+</mo><mn>2</mn><mi>arcsin</mi><mo>(</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>)</mo><mo>+</mo><mi>C</mi></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><msqrt><mrow><mn>4</mn><mo>−</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt><mo>+</mo><mn>2</mn><mi>arcsin</mi><mo>(</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>)</mo><mo>+</mo><mi>C</mi></math>.</p>
+</section>
+
+<section id="q2">
+  <h2>Question 2. Accounting for a scaled variable</h2>
+  <p>Use u = 2x and dx = du/2. Integrate the resulting circle-form radical with a = 1 before replacing u.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>∫</mo><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt><mi>d</mi><mi>u</mi><mo>=</mo><mfrac><mrow><mi>u</mi></mrow><mrow><mn>4</mn></mrow></mfrac><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt><mo>+</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mi>arcsin</mi><mi>u</mi><mo>+</mo><mi>C</mi></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><msqrt><mrow><mn>1</mn><mo>−</mo><mn>4</mn><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt><mo>+</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mi>arcsin</mi><mo>(</mo><mn>2</mn><mi>x</mi><mo>)</mo><mo>+</mo><mi>C</mi></math>.</p>
+</section>
+
+<section id="q3">
+  <h2>Question 3. Completing the square with a positive remainder</h2>
+  <p>The radicand is <math><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>2</mn></math>. Set u = x + 2. In the positive-remainder radical formula, the logarithm coefficient is 2/2.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><mo>∫</mo><msqrt><mrow><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>2</mn></mrow></msqrt><mi>d</mi><mi>u</mi><mo>=</mo><mfrac><mrow><mi>u</mi></mrow><mrow><mn>2</mn></mrow></mfrac><msqrt><mrow><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>2</mn></mrow></msqrt><mo>+</mo><mi>ln</mi><mo>(</mo><mi>u</mi><mo>+</mo><msqrt><mrow><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>2</mn></mrow></msqrt><mo>)</mo><mo>+</mo><mi>C</mi></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow><mrow><mn>2</mn></mrow></mfrac><msqrt><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>6</mn></mrow></msqrt><mo>+</mo><mi>ln</mi><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>+</mo><msqrt><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>6</mn></mrow></msqrt><mo>)</mo><mo>+</mo><mi>C</mi></math>.</p>
+</section>
+
+<section id="q4">
+  <h2>Question 4. Completing the square with a negative remainder</h2>
+  <p>The radicand is <math><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>3</mn></math>. With u = x + 2, the formula for √(u² − a²) subtracts a²/2 times a logarithm.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><mo>∫</mo><msqrt><mrow><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>3</mn></mrow></msqrt><mi>d</mi><mi>u</mi><mo>=</mo><mfrac><mrow><mi>u</mi></mrow><mrow><mn>2</mn></mrow></mfrac><msqrt><mrow><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>3</mn></mrow></msqrt><mo>−</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mo>|</mo><mi>u</mi><mo>+</mo><msqrt><mrow><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>3</mn></mrow></msqrt><mo>|</mo><mo>+</mo><mi>C</mi></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow><mrow><mn>2</mn></mrow></mfrac><msqrt><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow></msqrt><mo>−</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mo>|</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>+</mo><msqrt><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow></msqrt><mo>|</mo><mo>+</mo><mi>C</mi></math>.</p>
+</section>
+
+<section id="q5">
+  <h2>Question 5. A circle form after a shift</h2>
+  <p>Complete the square as <math><mn>5</mn><mo>−</mo><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup></math>. Set u = x + 2 and use the inverse-sine form because the squared variable is subtracted.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><mo>∫</mo><msqrt><mrow><mn>5</mn><mo>−</mo><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt><mi>d</mi><mi>u</mi><mo>=</mo><mfrac><mrow><mi>u</mi></mrow><mrow><mn>2</mn></mrow></mfrac><msqrt><mrow><mn>5</mn><mo>−</mo><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt><mo>+</mo><mfrac><mrow><mn>5</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>arcsin</mi><mo>(</mo><mfrac><mrow><mi>u</mi></mrow><mrow><msqrt><mrow><mn>5</mn></mrow></msqrt></mrow></mfrac><mo>)</mo><mo>+</mo><mi>C</mi></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow><mrow><mn>2</mn></mrow></mfrac><msqrt><mrow><mn>1</mn><mo>−</mo><mn>4</mn><mi>x</mi><mo>−</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt><mo>+</mo><mfrac><mrow><mn>5</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>arcsin</mi><mo>(</mo><mfrac><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow><mrow><msqrt><mrow><mn>5</mn></mrow></msqrt></mrow></mfrac><mo>)</mo><mo>+</mo><mi>C</mi></math>.</p>
+</section>
+
+<section id="q6">
+  <h2>Question 6. A difference of squares under the root</h2>
+  <p>Rewrite the radicand as <math><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>9</mn></math>. The shift u = x + 2 leaves dx unchanged.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><mo>∫</mo><msqrt><mrow><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>9</mn></mrow></msqrt><mi>d</mi><mi>u</mi><mo>=</mo><mfrac><mrow><mi>u</mi></mrow><mrow><mn>2</mn></mrow></mfrac><msqrt><mrow><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>9</mn></mrow></msqrt><mo>−</mo><mfrac><mrow><mn>9</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mo>|</mo><mi>u</mi><mo>+</mo><msqrt><mrow><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>9</mn></mrow></msqrt><mo>|</mo><mo>+</mo><mi>C</mi></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow><mrow><mn>2</mn></mrow></mfrac><msqrt><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>5</mn></mrow></msqrt><mo>−</mo><mfrac><mrow><mn>9</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mo>|</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>+</mo><msqrt><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>5</mn></mrow></msqrt><mo>|</mo><mo>+</mo><mi>C</mi></math>.</p>
+</section>
+
+<section id="q7">
+  <h2>Question 7. An inverse sine with a fractional shift</h2>
+  <p>Set <math><mi>u</mi><mo>=</mo><mi>x</mi><mo>−</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>2</mn></mrow></mfrac></math> so <math><mn>1</mn><mo>+</mo><mn>3</mn><mi>x</mi><mo>−</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>=</mo><mfrac><mrow><mn>13</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>−</mo><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup></math>. In the circle-form antiderivative, a = √13/2.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><mfrac><mrow><mi>u</mi></mrow><mrow><mn>2</mn></mrow></mfrac><msqrt><mrow><mfrac><mrow><mn>13</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>−</mo><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt><mo>+</mo><mfrac><mrow><mn>13</mn></mrow><mrow><mn>8</mn></mrow></mfrac><mi>arcsin</mi><mo>(</mo><mfrac><mrow><mn>2</mn><mi>u</mi></mrow><mrow><msqrt><mrow><mn>13</mn></mrow></msqrt></mrow></mfrac><mo>)</mo><mo>+</mo><mi>C</mi></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mn>2</mn><mi>x</mi><mo>−</mo><mn>3</mn></mrow><mrow><mn>4</mn></mrow></mfrac><msqrt><mrow><mn>1</mn><mo>+</mo><mn>3</mn><mi>x</mi><mo>−</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt><mo>+</mo><mfrac><mrow><mn>13</mn></mrow><mrow><mn>8</mn></mrow></mfrac><mi>arcsin</mi><mo>(</mo><mfrac><mrow><mn>2</mn><mi>x</mi><mo>−</mo><mn>3</mn></mrow><mrow><msqrt><mrow><mn>13</mn></mrow></msqrt></mrow></mfrac><mo>)</mo><mo>+</mo><mi>C</mi></math>.</p>
+</section>
+
+<section id="q8">
+  <h2>Question 8. A shift by three halves</h2>
+  <p>Set <math><mi>u</mi><mo>=</mo><mi>x</mi><mo>+</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>2</mn></mrow></mfrac></math>. The completed square is <math><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mfrac><mrow><mn>9</mn></mrow><mrow><mn>4</mn></mrow></mfrac></math>, so use the negative-remainder radical formula.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><mfrac><mrow><mi>u</mi></mrow><mrow><mn>2</mn></mrow></mfrac><msqrt><mrow><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mfrac><mrow><mn>9</mn></mrow><mrow><mn>4</mn></mrow></mfrac></mrow></msqrt><mo>−</mo><mfrac><mrow><mn>9</mn></mrow><mrow><mn>8</mn></mrow></mfrac><mi>ln</mi><mo>|</mo><mi>u</mi><mo>+</mo><msqrt><mrow><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mfrac><mrow><mn>9</mn></mrow><mrow><mn>4</mn></mrow></mfrac></mrow></msqrt><mo>|</mo><mo>+</mo><mi>C</mi></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>3</mn></mrow><mrow><mn>4</mn></mrow></mfrac><msqrt><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>3</mn><mi>x</mi></mrow></msqrt><mo>−</mo><mfrac><mrow><mn>9</mn></mrow><mrow><mn>8</mn></mrow></mfrac><mi>ln</mi><mo>|</mo><mi>x</mi><mo>+</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>+</mo><msqrt><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>3</mn><mi>x</mi></mrow></msqrt><mo>|</mo><mo>+</mo><mi>C</mi></math>.</p>
+</section>
+
+<section id="q9">
+  <h2>Question 9. Factoring a constant out of a radical</h2>
+  <p>Because √9 = 3, take a factor of 1/3 outside. The radical that remains has the form √(x² + a²) with a = 3.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>∫</mo><msqrt><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>9</mn></mrow></msqrt><mi>d</mi><mi>x</mi></math></div>
+    <div><math><mi>I</mi><mo>=</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mn>6</mn></mrow></mfrac><msqrt><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>9</mn></mrow></msqrt><mo>+</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mo>(</mo><mi>x</mi><mo>+</mo><msqrt><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>9</mn></mrow></msqrt><mo>)</mo><mo>+</mo><mi>C</mi></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mi>x</mi></mrow><mrow><mn>6</mn></mrow></mfrac><msqrt><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>9</mn></mrow></msqrt><mo>+</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mo>(</mo><mi>x</mi><mo>+</mo><msqrt><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>9</mn></mrow></msqrt><mo>)</mo><mo>+</mo><mi>C</mi></math>.</p>
+</section>
+
+<section id="q10">
+  <h2>Question 10. Selecting the positive-remainder formula</h2>
+  <p>Use √(x² + a²) with a = 1. The derivative of the product term includes an extra piece, which the logarithm supplies to recover the original radical.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mn>2</mn></mrow></mfrac><msqrt><mrow><mn>1</mn><mo>+</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt><mo>+</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mo>(</mo><mi>x</mi><mo>+</mo><msqrt><mrow><mn>1</mn><mo>+</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt><mo>)</mo><mo>+</mo><mi>C</mi></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> Option A.</p>
+</section>
+
+<section id="q11">
+  <h2>Question 11. Selecting the correct shift and logarithm coefficient</h2>
+  <p>Write the radicand as <math><msup><mrow><mo>(</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>9</mn></math>. The variable u = x − 4 and the negative remainder determine the sign and size of the logarithm term.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><mfrac><mrow><mi>x</mi><mo>−</mo><mn>4</mn></mrow><mrow><mn>2</mn></mrow></mfrac><msqrt><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>7</mn></mrow></msqrt><mo>−</mo><mfrac><mrow><mn>9</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mo>|</mo><mi>x</mi><mo>−</mo><mn>4</mn><mo>+</mo><msqrt><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>8</mn><mi>x</mi><mo>+</mo><mn>7</mn></mrow></msqrt><mo>|</mo><mo>+</mo><mi>C</mi></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> Option D.</p>
+</section>

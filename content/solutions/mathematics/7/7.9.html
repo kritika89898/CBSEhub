@@ -1,0 +1,103 @@
+<section id="q1">
+  <h2>Question 1. A logarithmic substitution</h2>
+  <p>Set <math><mi>u</mi><mo>=</mo><mn>1</mn><mo>+</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></math> so du = 2x dx. The limits 0 and 1 for x become 1 and 2 for u.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><msup><msub><mo>∫</mo><mrow><mn>1</mn></mrow></msub><mrow><mn>2</mn></mrow></msup><mfrac><mrow><mi>d</mi><mi>u</mi></mrow><mrow><mi>u</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>[</mo><mi>ln</mi><mi>u</mi><msup><msub><mo>]</mo><mrow><mn>1</mn></mrow></msub><mrow><mn>2</mn></mrow></msup><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mn>2</mn></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mi>ln</mi><mn>2</mn></math>.</p>
+</section>
+
+<section id="q2">
+  <h2>Question 2. Using the remaining cosine as a differential</h2>
+  <p>Set <math><mi>u</mi><mo>=</mo><mi>sin</mi><mo>φ</mo></math> after writing the fifth power of cosine as <math><msup><mrow><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>sin</mi><mrow><mn>2</mn></mrow></msup><mo>φ</mo><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup><mi>cos</mi><mo>φ</mo></math>. The variable u runs from 0 to 1.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><msup><msub><mo>∫</mo><mrow><mn>0</mn></mrow></msub><mrow><mn>1</mn></mrow></msup><msup><mi>u</mi><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></msup><msup><mrow><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup><mi>d</mi><mi>u</mi></math></div>
+    <div><math><mi>I</mi><mo>=</mo><mo>[</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac><msup><mi>u</mi><mrow><mfrac><mrow><mn>3</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></msup><mo>−</mo><mfrac><mrow><mn>4</mn></mrow><mrow><mn>7</mn></mrow></mfrac><msup><mi>u</mi><mrow><mfrac><mrow><mn>7</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></msup><mo>+</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>11</mn></mrow></mfrac><msup><mi>u</mi><mrow><mfrac><mrow><mn>11</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></msup><msup><msub><mo>]</mo><mrow><mn>0</mn></mrow></msub><mrow><mn>1</mn></mrow></msup></math></div>
+    <div><math><mi>I</mi><mo>=</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mn>4</mn></mrow><mrow><mn>7</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>11</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>64</mn></mrow><mrow><mn>231</mn></mrow></mfrac></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mn>64</mn></mrow><mrow><mn>231</mn></mrow></mfrac></math>.</p>
+</section>
+
+<section id="q3">
+  <h2>Question 3. Making the inverse-sine branch explicit</h2>
+  <p>Let θ = arctan x. From x = 0 to x = 1, the angle 2θ stays within the principal arcsine range. The double-angle identity then gives the substitution below.</p>
+  <div class="math-steps">
+    <div><math><mi>sin</mi><mo>(</mo><mn>2</mn><mi>θ</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>2</mn><mi>x</mi></mrow><mrow><mn>1</mn><mo>+</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></math></div>
+    <div><math><mi>arcsin</mi><mo>(</mo><mfrac><mrow><mn>2</mn><mi>x</mi></mrow><mrow><mn>1</mn><mo>+</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>)</mo><mo>=</mo><mn>2</mn><mi>arctan</mi><mi>x</mi></math></div>
+  </div>
+  <p>Integrate the resulting expression by parts, using 2 arctan x as the first factor and dx as the second.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><mo>[</mo><mn>2</mn><mi>x</mi><mi>arctan</mi><mi>x</mi><msup><msub><mo>]</mo><mrow><mn>0</mn></mrow></msub><mrow><mn>1</mn></mrow></msup><mo>−</mo><msup><msub><mo>∫</mo><mrow><mn>0</mn></mrow></msub><mrow><mn>1</mn></mrow></msup><mfrac><mrow><mn>2</mn><mi>x</mi></mrow><mrow><mn>1</mn><mo>+</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mi>d</mi><mi>x</mi><mo>=</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>−</mo><mi>ln</mi><mn>2</mn></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mi>π</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>−</mo><mi>ln</mi><mn>2</mn></math>.</p>
+</section>
+
+<section id="q4">
+  <h2>Question 4. Removing a square root with the suggested substitution</h2>
+  <p>Put <math><mi>x</mi><mo>+</mo><mn>2</mn><mo>=</mo><msup><mi>t</mi><mrow><mn>2</mn></mrow></msup></math> with t positive, so x = t² − 2, √(x + 2) = t, and dx = 2t dt. The new limits are √2 and 2.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><msup><msub><mo>∫</mo><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></msub><mrow><mn>2</mn></mrow></msup><mo>(</mo><mn>2</mn><msup><mi>t</mi><mrow><mn>4</mn></mrow></msup><mo>−</mo><mn>4</mn><msup><mi>t</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo><mi>d</mi><mi>t</mi></math></div>
+    <div><math><mi>I</mi><mo>=</mo><mo>[</mo><mfrac><mrow><mn>2</mn><msup><mi>t</mi><mrow><mn>5</mn></mrow></msup></mrow><mrow><mn>5</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mn>4</mn><msup><mi>t</mi><mrow><mn>3</mn></mrow></msup></mrow><mrow><mn>3</mn></mrow></mfrac><msup><msub><mo>]</mo><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></msub><mrow><mn>2</mn></mrow></msup><mo>=</mo><mfrac><mrow><mn>32</mn><mo>+</mo><mn>16</mn><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow><mrow><mn>15</mn></mrow></mfrac></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mn>32</mn><mo>+</mo><mn>16</mn><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow><mrow><mn>15</mn></mrow></mfrac></math>.</p>
+</section>
+
+<section id="q5">
+  <h2>Question 5. A cosine substitution with reversed limits</h2>
+  <p>Let u = cos x. The sine times dx equals −du, and the limits for u are 1 and 0 in that order.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><mo>−</mo><msup><msub><mo>∫</mo><mrow><mn>1</mn></mrow></msub><mrow><mn>0</mn></mrow></msup><mfrac><mrow><mi>d</mi><mi>u</mi></mrow><mrow><mn>1</mn><mo>+</mo><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>=</mo><msup><msub><mo>∫</mo><mrow><mn>0</mn></mrow></msub><mrow><mn>1</mn></mrow></msup><mfrac><mrow><mi>d</mi><mi>u</mi></mrow><mrow><mn>1</mn><mo>+</mo><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></math></div>
+    <div><math><mi>I</mi><mo>=</mo><mo>[</mo><mi>arctan</mi><mi>u</mi><msup><msub><mo>]</mo><mrow><mn>0</mn></mrow></msub><mrow><mn>1</mn></mrow></msup><mo>=</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>4</mn></mrow></mfrac></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mi>π</mi></mrow><mrow><mn>4</mn></mrow></mfrac></math>.</p>
+</section>
+
+<section id="q6">
+  <h2>Question 6. Completing a square with a negative leading term</h2>
+  <p>Write the denominator as <math><mfrac><mrow><mn>17</mn><mo>−</mo><msup><mrow><mo>(</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>4</mn></mrow></mfrac></math>. Set u = 2x − 1, so the new limits are −1 and 3.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><mn>2</mn><msup><msub><mo>∫</mo><mrow><mo>−</mo><mn>1</mn></mrow></msub><mrow><mn>3</mn></mrow></msup><mfrac><mrow><mi>d</mi><mi>u</mi></mrow><mrow><mn>17</mn><mo>−</mo><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></math></div>
+    <div><math><mi>I</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>17</mn></mrow></msqrt></mrow></mfrac><mo>[</mo><mi>ln</mi><mo>(</mo><mfrac><mrow><msqrt><mrow><mn>17</mn></mrow></msqrt><mo>+</mo><mi>u</mi></mrow><mrow><msqrt><mrow><mn>17</mn></mrow></msqrt><mo>−</mo><mi>u</mi></mrow></mfrac><mo>)</mo><msup><msub><mo>]</mo><mrow><mo>−</mo><mn>1</mn></mrow></msub><mrow><mn>3</mn></mrow></msup></math></div>
+  </div>
+  <p>The logarithm has positive arguments on the whole interval because the endpoints lie between −√17 and √17.</p>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>17</mn></mrow></msqrt></mrow></mfrac><mi>ln</mi><mo>(</mo><mfrac><mrow><mo>(</mo><msqrt><mrow><mn>17</mn></mrow></msqrt><mo>+</mo><mn>3</mn><mo>)</mo><mo>(</mo><msqrt><mrow><mn>17</mn></mrow></msqrt><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mrow><mo>(</mo><msqrt><mrow><mn>17</mn></mrow></msqrt><mo>−</mo><mn>3</mn><mo>)</mo><mo>(</mo><msqrt><mrow><mn>17</mn></mrow></msqrt><mo>−</mo><mn>1</mn><mo>)</mo></mrow></mfrac><mo>)</mo></math>.</p>
+</section>
+
+<section id="q7">
+  <h2>Question 7. Reducing a quadratic to arctangent form</h2>
+  <p>The denominator is <math><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>4</mn></math>. Substitute <math><mi>u</mi><mo>=</mo><mfrac><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></math>, giving dx = 2 du and limits 0 and 1.</p>
+  <div class="math-steps">
+    <div><math><mi>I</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><msup><msub><mo>∫</mo><mrow><mn>0</mn></mrow></msub><mrow><mn>1</mn></mrow></msup><mfrac><mrow><mi>d</mi><mi>u</mi></mrow><mrow><mn>1</mn><mo>+</mo><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></math></div>
+    <div><math><mi>I</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>[</mo><mi>arctan</mi><mi>u</mi><msup><msub><mo>]</mo><mrow><mn>0</mn></mrow></msub><mrow><mn>1</mn></mrow></msup><mo>=</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>8</mn></mrow></mfrac></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mi>π</mi></mrow><mrow><mn>8</mn></mrow></mfrac></math>.</p>
+</section>
+
+<section id="q8">
+  <h2>Question 8. Spotting a product derivative</h2>
+  <p>The rational terms occur when differentiating an exponential divided by x. Apply the product rule to check the match, then substitute the endpoints.</p>
+  <div class="math-steps">
+    <div><math><mfrac><mrow><mi>d</mi></mrow><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mo>(</mo><mfrac><mrow><msup><mi>e</mi><mrow><mn>2</mn><mi>x</mi></mrow></msup></mrow><mrow><mn>2</mn><mi>x</mi></mrow></mfrac><mo>)</mo><mo>=</mo><mo>(</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>x</mi></mrow></mfrac><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>)</mo><msup><mi>e</mi><mrow><mn>2</mn><mi>x</mi></mrow></msup></math></div>
+    <div><math><mi>I</mi><mo>=</mo><mo>[</mo><mfrac><mrow><msup><mi>e</mi><mrow><mn>2</mn><mi>x</mi></mrow></msup></mrow><mrow><mn>2</mn><mi>x</mi></mrow></mfrac><msup><msub><mo>]</mo><mrow><mn>1</mn></mrow></msub><mrow><mn>2</mn></mrow></msup><mo>=</mo><mfrac><mrow><msup><mi>e</mi><mrow><mn>4</mn></mrow></msup></mrow><mrow><mn>4</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><msup><mi>e</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>2</mn></mrow></mfrac></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><msup><mi>e</mi><mrow><mn>4</mn></mrow></msup></mrow><mrow><mn>4</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><msup><mi>e</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>2</mn></mrow></mfrac></math>.</p>
+</section>
+
+<section id="q9">
+  <h2>Question 9. The cube root of a reciprocal expression</h2>
+  <p>On this interval x is positive. Rewrite the integrand to expose the derivative of <math><mi>u</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>−</mo><mn>1</mn></math>. The endpoints become 8 and 0.</p>
+  <div class="math-steps">
+    <div><math><mfrac><mrow><mroot><mrow><mi>x</mi><mo>−</mo><msup><mi>x</mi><mrow><mn>3</mn></mrow></msup></mrow><mn>3</mn></mroot></mrow><mrow><msup><mi>x</mi><mrow><mn>4</mn></mrow></msup></mrow></mfrac><mo>=</mo><msup><mi>x</mi><mrow><mo>−</mo><mn>3</mn></mrow></msup><mroot><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>−</mo><mn>1</mn></mrow><mn>3</mn></mroot></math></div>
+    <div><math><mi>I</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><msup><msub><mo>∫</mo><mrow><mn>0</mn></mrow></msub><mrow><mn>8</mn></mrow></msup><msup><mi>u</mi><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>3</mn></mrow></mfrac></mrow></msup><mi>d</mi><mi>u</mi><mo>=</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>8</mn></mrow></mfrac><mo>·</mo><msup><mn>8</mn><mrow><mfrac><mrow><mn>4</mn></mrow><mrow><mn>3</mn></mrow></mfrac></mrow></msup><mo>=</mo><mn>6</mn></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> 6, option A.</p>
+</section>
+
+<section id="q10">
+  <h2>Question 10. Differentiating an integral with variable upper limit</h2>
+  <p>The integrand <math><mi>t</mi><mi>sin</mi><mi>t</mi></math> is continuous. The fundamental theorem of calculus replaces t by the upper limit x when differentiating.</p>
+  <div class="math-steps">
+    <div><math><mfrac><mrow><mi>d</mi></mrow><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><msup><msub><mo>∫</mo><mrow><mn>0</mn></mrow></msub><mrow><mi>x</mi></mrow></msup><mi>t</mi><mi>sin</mi><mi>t</mi><mi>d</mi><mi>t</mi><mo>=</mo><mi>x</mi><mi>sin</mi><mi>x</mi></math></div>
+  </div>
+  <p class="math-result"><strong>Answer.</strong> <math><mi>x</mi><mi>sin</mi><mi>x</mi></math>, option B.</p>
+</section>

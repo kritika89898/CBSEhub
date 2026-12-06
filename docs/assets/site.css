@@ -92,6 +92,7 @@ tbody tr:hover { background: var(--soft); }
 .question-nav a { min-width: 2rem; text-align: center; padding: .28rem .16rem; }
 .worked table { margin-block: .8rem 1.15rem; }
 .worked td, .worked th { overflow-wrap: anywhere; }
+.table-wrap { overflow-x: auto; }
 .math-worked section[id^="q"] { margin-top: 1.9rem; padding-top: 1.35rem; }
 .math-worked math { font-size: 1.08em; }
 .math-steps {
@@ -102,6 +103,7 @@ tbody tr:hover { background: var(--soft); }
 }
 .math-steps > div { min-height: 1.85em; }
 .math-steps > div + div { padding-inline-start: 1.1em; }
+.math-steps > math[display="block"] { width: max-content; margin-inline: 0 auto; }
 .math-comparison {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

@@ -1,0 +1,168 @@
+<section id="q1">
+<h2>Question 1. Reversing the conditioning event</h2>
+<p>Both calculations use the same intersection. Each denominator is the probability of the event after the conditioning bar.</p>
+<div class="math-steps">
+<math display="block"><mi>P</mi><mo>(</mo><mi>E</mi><mo>|</mo><mi>F</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>0.2</mn></mrow><mrow><mn>0.3</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math>
+<math display="block"><mi>P</mi><mo>(</mo><mi>F</mi><mo>|</mo><mi>E</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>0.2</mn></mrow><mrow><mn>0.6</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The conditional probabilities are 2/3 and 1/3, respectively.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Using the conditional-probability formula</h2>
+<p>Restrict attention to B and divide the probability of the overlap by the probability of B.</p>
+<div class="math-steps">
+<math display="block"><mi>P</mi><mo>(</mo><mi>A</mi><mo>|</mo><mi>B</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mi>P</mi><mo>(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo>)</mo></mrow><mrow><mi>P</mi><mo>(</mo><mi>B</mi><mo>)</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0.32</mn></mrow><mrow><mn>0.5</mn></mrow></mfrac><mo>=</mo><mn>0.64</mn></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The probability is 0.64.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Finding the overlap before the union</h2>
+<p>Use the given conditional probability to find the intersection. Then reuse the intersection for the reverse conditional probability and subtract it once in the union.</p>
+<div class="math-steps">
+<math display="block"><mi>P</mi><mo>(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo>)</mo><mo>=</mo><mi>P</mi><mo>(</mo><mi>A</mi><mo>)</mo><mi>P</mi><mo>(</mo><mi>B</mi><mo>|</mo><mi>A</mi><mo>)</mo><mo>=</mo><mn>0.8</mn><mo>·</mo><mn>0.4</mn><mo>=</mo><mn>0.32</mn></math>
+<math display="block"><mi>P</mi><mo>(</mo><mi>A</mi><mo>|</mo><mi>B</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>0.32</mn></mrow><mrow><mn>0.5</mn></mrow></mfrac><mo>=</mo><mn>0.64</mn></math>
+<math display="block"><mi>P</mi><mo>(</mo><mi>A</mi><mo>∪</mo><mi>B</mi><mo>)</mo><mo>=</mo><mn>0.8</mn><mo>+</mo><mn>0.5</mn><mo>−</mo><mn>0.32</mn><mo>=</mo><mn>0.98</mn></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The three results are 0.32, 0.64 and 0.98.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Combining a probability relation and a conditional probability</h2>
+<p>The probability of A is half that of B. Find the overlap using the multiplication rule before evaluating the union.</p>
+<div class="math-steps">
+<math display="block"><mi>P</mi><mo>(</mo><mi>A</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>5</mn></mrow><mrow><mn>26</mn></mrow></mfrac></math>
+<math display="block"><mi>P</mi><mo>(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>5</mn></mrow><mrow><mn>13</mn></mrow></mfrac><mo>·</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>5</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>13</mn></mrow></mfrac></math>
+<math display="block"><mi>P</mi><mo>(</mo><mi>A</mi><mo>∪</mo><mi>B</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>5</mn></mrow><mrow><mn>26</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>5</mn></mrow><mrow><mn>13</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>13</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>11</mn></mrow><mrow><mn>26</mn></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The union has probability 11/26.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Recovering an intersection from a union</h2>
+<p>Add the probabilities of the individual events and subtract the union. This gives the overlap that was counted twice.</p>
+<div class="math-steps">
+<math display="block"><mi>P</mi><mo>(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>6</mn></mrow><mrow><mn>11</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>5</mn></mrow><mrow><mn>11</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mn>7</mn></mrow><mrow><mn>11</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4</mn></mrow><mrow><mn>11</mn></mrow></mfrac></math>
+<math display="block"><mi>P</mi><mo>(</mo><mi>A</mi><mo>|</mo><mi>B</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>4</mn></mrow><mrow><mn>5</mn></mrow></mfrac></math>
+<math display="block"><mi>P</mi><mo>(</mo><mi>B</mi><mo>|</mo><mi>A</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>4</mn></mrow><mrow><mn>6</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The three results are 4/11, 4/5 and 2/3.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Counting within three conditioned coin samples</h2>
+<p>(i) Given HH on the first two tosses, HHH and HHT remain. (ii) At most two heads removes HHH, leaving seven equally likely outcomes, three with exactly two heads. (iii) At least one tail removes HHH. Of those seven outcomes, only TTT has more than two tails.</p>
+<div class="math-steps">
+<math display="block"><mo>(</mo><mi>i</mi><mo>)</mo><mi>P</mi><mo>(</mo><mi>E</mi><mo>|</mo><mi>F</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></math>
+<math display="block"><mo>(</mo><mi>i</mi><mi>i</mi><mo>)</mo><mi>P</mi><mo>(</mo><mi>E</mi><mo>|</mo><mi>F</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>7</mn></mrow></mfrac></math>
+<math display="block"><mo>(</mo><mi>i</mi><mi>i</mi><mi>i</mi><mo>)</mo><mi>P</mi><mo>(</mo><mi>E</mi><mo>|</mo><mi>F</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>6</mn></mrow><mrow><mn>7</mn></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The conditional probabilities are 1/2, 3/7 and 6/7.</p>
+</section>
+
+<section id="q7">
+<h2>Question 7. Heads and tails on two coins</h2>
+<p>Read “one coin shows head” as exactly one head, so the conditioned outcomes in part (i) are HT and TH. Both contain one tail. In part (ii), conditioning on no head leaves only TT.</p>
+<div class="math-steps">
+<math display="block"><mo>(</mo><mi>i</mi><mo>)</mo><mi>P</mi><mo>(</mo><mi>E</mi><mo>|</mo><mi>F</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mn>1</mn></math>
+<math display="block"><mo>(</mo><mi>i</mi><mi>i</mi><mo>)</mo><mi>P</mi><mo>(</mo><mi>E</mi><mo>|</mo><mi>F</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>0</mn></mrow><mrow><mn>1</mn></mrow></mfrac><mo>=</mo><mn>0</mn></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The probabilities are 1 and 0. If “one coin shows head” is read as “at least one,” then part (i) is 2/3 for exactly one tail.</p>
+</section>
+
+<section id="q8">
+<h2>Question 8. Conditioning on the first two die rolls</h2>
+<p>The conditioned sequences start with 6 and 5. The third roll still has six equally likely outcomes, of which only one is 4.</p>
+<div class="math-steps">
+<math display="block"><mi>P</mi><mo>(</mo><mi>E</mi><mo>|</mo><mi>F</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>6</mn></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The probability is 1/6.</p>
+</section>
+
+<section id="q9">
+<h2>Question 9. A family lineup with someone fixed in the middle</h2>
+<p>With the father in the middle, the son and mother can trade places at the two ends. In either arrangement the son is on an end.</p>
+<div class="math-steps">
+<math display="block"><mi>P</mi><mo>(</mo><mi>E</mi><mo>|</mo><mi>F</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mn>1</mn></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The event is certain given the condition.</p>
+</section>
+
+<section id="q10">
+<h2>Question 10. Counting ordered outcomes for two dice</h2>
+<p>For (a), the red die must be 5 or 6 when the black die is 5. For (b), the red die can be 1, 2 or 3, giving 18 equally likely pairs. A sum of 8 occurs when red is 2 and black is 6, or red is 3 and black is 5.</p>
+<div class="math-steps">
+<math display="block"><mo>(</mo><mi>a</mi><mo>)</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>6</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math>
+<math display="block"><mo>(</mo><mi>b</mi><mo>)</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>18</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>9</mn></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The probabilities are 1/3 and 1/9.</p>
+</section>
+
+<section id="q11">
+<h2>Question 11. Conditioning using event sets on a die</h2>
+<p>The overlaps of E with F and G are {3} and {3, 5}, respectively. Within G, the union of E and F covers {2, 3, 5}, while their intersection covers only {3}. Divide each count by the size of its conditioning set.</p>
+<div class="math-steps">
+<math display="block"><mo>(</mo><mi>i</mi><mo>)</mo><mi>P</mi><mo>(</mo><mi>E</mi><mo>|</mo><mi>F</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>,</mo><mi>P</mi><mo>(</mo><mi>F</mi><mo>|</mo><mi>E</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math>
+<math display="block"><mo>(</mo><mi>i</mi><mi>i</mi><mo>)</mo><mi>P</mi><mo>(</mo><mi>E</mi><mo>|</mo><mi>G</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>,</mo><mi>P</mi><mo>(</mo><mi>G</mi><mo>|</mo><mi>E</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math>
+<math display="block"><mo>(</mo><mi>i</mi><mi>i</mi><mi>i</mi><mo>)</mo><mi>P</mi><mo>(</mo><mi>E</mi><mo>∪</mo><mi>F</mi><mo>|</mo><mi>G</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>,</mo><mi>P</mi><mo>(</mo><mi>E</mi><mo>∩</mo><mi>F</mi><mo>|</mo><mi>G</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The last line treats the union or intersection as the whole event being conditioned on G.</p>
+</section>
+
+<section id="q12">
+<h2>Question 12. Distinguishing the two family conditions</h2>
+<p>Write the older child first, assume independent births as in the standard model, and list BB, BG, GB and GG. The first condition retains BG and GG. The second retains BG, GB and GG.</p>
+<div class="math-steps">
+<math display="block"><mi>P</mi><mo>(</mo><mi>G</mi><mi>G</mi><mo>|</mo><mi>Y</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></math>
+<math display="block"><mi>P</mi><mo>(</mo><mi>G</mi><mi>G</mi><mo>|</mo><mi>G</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The probabilities are 1/2 and 1/3.</p>
+</section>
+
+<section id="q13">
+<h2>Question 13. Choosing only among multiple-choice questions</h2>
+<p>There are 500 easy and 400 difficult multiple-choice questions. The condition restricts the sample to these 900 questions.</p>
+<div class="math-steps">
+<math display="block"><mi>P</mi><mo>(</mo><mi>E</mi><mo>|</mo><mi>M</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>500</mn></mrow><mrow><mn>500</mn><mo>+</mo><mn>400</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn></mrow><mrow><mn>9</mn></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The conditional probability is 5/9.</p>
+</section>
+
+<section id="q14">
+<h2>Question 14. Removing doubles before counting a sum</h2>
+<p>There are 36 ordered dice outcomes. Removing the six doubles gives 30. Of the three pairs with sum 4, the pair (2, 2) is a double, leaving (1, 3) and (3, 1).</p>
+<div class="math-steps">
+<math display="block"><mi>P</mi><mo>(</mo><mi>S</mi><mo>|</mo><mi>D</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>30</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>15</mn></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The probability is 1/15.</p>
+</section>
+
+<section id="q15">
+<h2>Question 15. A conditional probability across branching trials</h2>
+<p>If the first die is 3, a die is rolled again. If 3 first appears on the second roll, that roll can only occur after an initial 3 or 6. On every path with a 3 the coin is absent, and the condition has positive probability.</p>
+<div class="math-steps">
+<math display="block"><mi>P</mi><mo>(</mo><mi>T</mi><mo>∩</mo><mi>D</mi><mo>)</mo><mo>=</mo><mn>0</mn></math>
+<math display="block"><mi>P</mi><mo>(</mo><mi>T</mi><mo>|</mo><mi>D</mi><mo>)</mo><mo>=</mo><mn>0</mn></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The probability of a coin tail given a 3 is zero.</p>
+</section>
+
+<section id="q16">
+<h2>Question 16. Conditioning on an event of probability zero</h2>
+<p>The elementary conditional formula divides by P(B). Here the denominator is zero, so the ratio is undefined.</p>
+<div class="math-steps">
+<math display="block"><mi>P</mi><mo>(</mo><mi>A</mi><mo>|</mo><mi>B</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mi>P</mi><mo>(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo>)</mo></mrow><mrow><mi>P</mi><mo>(</mo><mi>B</mi><mo>)</mo></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Option C.</p>
+</section>
+
+<section id="q17">
+<h2>Question 17. Checking the assumption needed to cancel an overlap</h2>
+<p>Assume both conditional probabilities are defined. The equality of the ratios lets us infer equal denominators when the common numerator is positive.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><mi>P</mi><mo>(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo>)</mo></mrow><mrow><mi>P</mi><mo>(</mo><mi>B</mi><mo>)</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>P</mi><mo>(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo>)</mo></mrow><mrow><mi>P</mi><mo>(</mo><mi>A</mi><mo>)</mo></mrow></mfrac></math>
+<math display="block"><mi>P</mi><mo>(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo>)</mo><mo>&gt;</mo><mn>0</mn><mo>⇒</mo><mi>P</mi><mo>(</mo><mi>A</mi><mo>)</mo><mo>=</mo><mi>P</mi><mo>(</mo><mi>B</mi><mo>)</mo></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Option D is the intended answer for positive overlap. As printed, disjoint positive-probability events also satisfy the equality, even when their probabilities differ.</p>
+</section>

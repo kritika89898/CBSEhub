@@ -1,0 +1,167 @@
+<section id="q1">
+<h2>Question 1. Order and degree in three forms</h2>
+<p>Identify the highest derivative first. To use its exponent as the degree, the equation must be polynomial in all the derivatives.</p>
+<div class="math-steps">
+<math display="block"><mo>(</mo><mi>i</mi><mo>)</mo><mfrac><mrow><msup><mi>d</mi><mrow><mn>2</mn></mrow></msup><mi>y</mi></mrow><mrow><mi>d</mi><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></math>
+<math display="block"><mo>(</mo><mi>i</mi><mi>i</mi><mo>)</mo><msup><mrow><mo>(</mo><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mo>)</mo></mrow><mrow><mn>3</mn></mrow></msup></math>
+<math display="block"><mo>(</mo><mi>i</mi><mi>i</mi><mi>i</mi><mo>)</mo><mfrac><mrow><msup><mi>d</mi><mrow><mn>4</mn></mrow></msup><mi>y</mi></mrow><mrow><mi>d</mi><msup><mi>x</mi><mrow><mn>4</mn></mrow></msup></mrow></mfrac><mo>−</mo><mi>sin</mi><mo>(</mo><mfrac><mrow><msup><mi>d</mi><mrow><mn>3</mn></mrow></msup><mi>y</mi></mrow><mrow><mi>d</mi><msup><mi>x</mi><mrow><mn>3</mn></mrow></msup></mrow></mfrac><mo>)</mo></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Part (i) has order 2, degree 1. Part (ii) has order 1, degree 3. Part (iii) has order 4 and undefined degree because a derivative occurs inside sine.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Verifying four candidate solutions</h2>
+<p>For (i), put u = xy and use u″ = xy″ + 2y′. For (ii), put g = a cos x + b sin x, so g″ = −g. For (iii), differentiate the product twice. For (iv), differentiate implicitly where y > 0 and substitute the given equation for 2y² ln y.</p>
+<div class="math-steps">
+<math display="block"><mo>(</mo><mi>i</mi><mo>)</mo><mi>u</mi><mo>″</mo><mo>−</mo><mi>u</mi><mo>=</mo><mn>2</mn><mo>−</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></math>
+<math display="block"><mo>(</mo><mi>i</mi><mi>i</mi><mo>)</mo><mi>y</mi><mo>″</mo><mo>−</mo><mn>2</mn><mi>y</mi><mo>′</mo><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mo>(</mo><mi>g</mi><mo>″</mo><mo>+</mo><mi>g</mi><mo>)</mo><mo>=</mo><mn>0</mn></math>
+<math display="block"><mo>(</mo><mi>i</mi><mi>i</mi><mi>i</mi><mo>)</mo><mi>y</mi><mo>″</mo><mo>=</mo><mn>6</mn><mi>cos</mi><mo>(</mo><mn>3</mn><mi>x</mi><mo>)</mo><mo>−</mo><mn>9</mn><mi>x</mi><mi>sin</mi><mo>(</mo><mn>3</mn><mi>x</mi><mo>)</mo><mo>=</mo><mn>6</mn><mi>cos</mi><mo>(</mo><mn>3</mn><mi>x</mi><mo>)</mo><mo>−</mo><mn>9</mn><mi>y</mi></math>
+<math display="block"><mo>(</mo><mi>i</mi><mi>v</mi><mo>)</mo><mi>x</mi><mi>y</mi><mo>=</mo><mo>(</mo><mn>2</mn><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup><mi>ln</mi><mi>y</mi><mo>+</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo><mi>y</mi><mo>′</mo><mo>=</mo><mo>(</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo><mi>y</mi><mo>′</mo></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Each proposed relation satisfies its corresponding differential equation on the intervals where it defines a differentiable solution.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Recognising a conserved quotient</h2>
+<p>Away from the origin, take the differential of the quotient (x² − y²)/(x² + y²)². The quotient rule makes its numerator a multiple of the given differential form.</p>
+<div class="math-steps">
+<math display="block"><mi>F</mi><mo>=</mo><mfrac><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><msup><mrow><mo>(</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac></math>
+<math display="block"><mi>d</mi><mi>F</mi><mo>=</mo><mfrac><mrow><mo>−</mo><mn>2</mn><mo>(</mo><msup><mi>x</mi><mrow><mn>3</mn></mrow></msup><mo>−</mo><mn>3</mn><mi>x</mi><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo><mi>d</mi><mi>x</mi><mo>+</mo><mn>2</mn><mo>(</mo><msup><mi>y</mi><mrow><mn>3</mn></mrow></msup><mo>−</mo><mn>3</mn><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mi>y</mi><mo>)</mo><mi>d</mi><mi>y</mi></mrow><mrow><msup><mrow><mo>(</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo></mrow><mrow><mn>3</mn></mrow></msup></mrow></mfrac></math>
+<math display="block"><mi>d</mi><mi>F</mi><mo>=</mo><mn>0</mn></math>
+<math display="block"><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup><mo>=</mo><mi>C</mi><msup><mrow><mo>(</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The last equation gives the one-constant family on regular intervals away from the origin.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. A separated square-root equation</h2>
+<p>For |x| < 1 and |y| < 1, both square roots in the separated form are positive. The two antiderivatives are inverse sines.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt></mrow></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><mi>d</mi><mi>x</mi></mrow><mrow><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt></mrow></mfrac></math>
+<math display="block"><mi>arcsin</mi><mi>y</mi><mo>+</mo><mi>arcsin</mi><mi>x</mi><mo>=</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The constant solutions y = ±1 also satisfy the equation where x ≠ ±1. If working on exterior real branches with |x| > 1 and |y| > 1, replace each inverse sine by ln|t + √(t² − 1)| evaluated at the corresponding variable.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Combining two inverse tangents</h2>
+<p>Both quadratics are positive. Separate them and complete the square. The two inverse tangents have a constant sum on a solution interval. Use the tangent addition formula.</p>
+<div class="math-steps">
+<math display="block"><mo>∫</mo><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mi>y</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mo>−</mo><mo>∫</mo><mfrac><mrow><mi>d</mi><mi>x</mi></mrow><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mi>x</mi><mo>+</mo><mn>1</mn></mrow></mfrac></math>
+<math display="block"><mi>arctan</mi><mo>(</mo><mfrac><mrow><mn>2</mn><mi>y</mi><mo>+</mo><mn>1</mn></mrow><mrow><msqrt><mrow><mn>3</mn></mrow></msqrt></mrow></mfrac><mo>)</mo><mo>+</mo><mi>arctan</mi><mo>(</mo><mfrac><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mrow><msqrt><mrow><mn>3</mn></mrow></msqrt></mrow></mfrac><mo>)</mo><mo>=</mo><mi>C</mi></math>
+<math display="block"><mi>tan</mi><mi>C</mi><mo>=</mo><mfrac><mrow><msqrt><mrow><mn>3</mn></mrow></msqrt><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mrow><mn>1</mn><mo>−</mo><mi>x</mi><mo>−</mo><mi>y</mi><mo>−</mo><mn>2</mn><mi>x</mi><mi>y</mi></mrow></mfrac></math>
+<math display="block"><mi>x</mi><mo>+</mo><mi>y</mi><mo>+</mo><mn>1</mn><mo>=</mo><mi>A</mi><mo>(</mo><mn>1</mn><mo>−</mo><mi>x</mi><mo>−</mo><mi>y</mi><mo>−</mo><mn>2</mn><mi>x</mi><mi>y</mi><mo>)</mo></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Here A = tan C/√3 whenever the tangent is finite. A sum with undefined tangent gives the limiting branch 1 − x − y − 2xy = 0.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. The differential of a cosine product</h2>
+<p>The product rule produces the negative of the left side when applied to cos x cos y. Therefore the product stays constant.</p>
+<div class="math-steps">
+<math display="block"><mi>d</mi><mo>(</mo><mi>cos</mi><mi>x</mi><mi>cos</mi><mi>y</mi><mo>)</mo><mo>=</mo><mo>−</mo><mi>sin</mi><mi>x</mi><mi>cos</mi><mi>y</mi><mi>d</mi><mi>x</mi><mo>−</mo><mi>cos</mi><mi>x</mi><mi>sin</mi><mi>y</mi><mi>d</mi><mi>y</mi></math>
+<math display="block"><mi>cos</mi><mi>x</mi><mi>cos</mi><mi>y</mi><mo>=</mo><mi>cos</mi><mn>0</mn><mi>cos</mi><mo>(</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>4</mn></mrow></mfrac><mo>)</mo><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Use the branch through (0, π/4).</p>
+</section>
+
+<section id="q7">
+<h2>Question 7. Two inverse tangents and an initial condition</h2>
+<p>Separate the differential equation. Substitution u = e to the power x changes the right side into the standard inverse-tangent integral.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><mi>d</mi><mi>y</mi></mrow><mrow><mn>1</mn><mo>+</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mi>d</mi><mi>x</mi></mrow><mrow><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mn>2</mn><mi>x</mi></mrow></msup></mrow></mfrac></math>
+<math display="block"><mi>arctan</mi><mi>y</mi><mo>+</mo><mi>arctan</mi><mo>(</mo><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mo>)</mo><mo>=</mo><mi>C</mi></math>
+<math display="block"><mi>C</mi><mo>=</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>4</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>4</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>2</mn></mrow></mfrac></math>
+<math display="block"><mi>y</mi><mo>=</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>x</mi></mrow></msup></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The positive reciprocal identity for the two inverse tangents gives the last line, which satisfies y(0) = 1.</p>
+</section>
+
+<section id="q8">
+<h2>Question 8. An exponential in the coordinate ratio</h2>
+<p>Move the term involving x dy to the left. The remaining combination y dx − x dy becomes the differential of x/y after dividing by y².</p>
+<div class="math-steps">
+<math display="block"><msup><mi>e</mi><mrow><mfrac><mrow><mi>x</mi></mrow><mrow><mi>y</mi></mrow></mfrac></mrow></msup><mfrac><mrow><mi>y</mi><mi>d</mi><mi>x</mi><mo>−</mo><mi>x</mi><mi>d</mi><mi>y</mi></mrow><mrow><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>=</mo><mi>d</mi><mi>y</mi></math>
+<math display="block"><mi>d</mi><mo>(</mo><msup><mi>e</mi><mrow><mfrac><mrow><mi>x</mi></mrow><mrow><mi>y</mi></mrow></mfrac></mrow></msup><mo>)</mo><mo>=</mo><mi>d</mi><mi>y</mi></math>
+<math display="block"><msup><mi>e</mi><mrow><mfrac><mrow><mi>x</mi></mrow><mrow><mi>y</mi></mrow></mfrac></mrow></msup><mo>=</mo><mi>y</mi><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Equivalently x = y ln(y + C), on the branch where y is nonzero and y + C is positive.</p>
+</section>
+
+<section id="q9">
+<h2>Question 9. Separating the difference of the coordinates</h2>
+<p>Set t = x − y, so dt = dx − dy. Near the given point t = 1, and division by t is valid.</p>
+<div class="math-steps">
+<math display="block"><mi>d</mi><mi>x</mi><mo>+</mo><mi>d</mi><mi>y</mi><mo>=</mo><mfrac><mrow><mi>d</mi><mi>t</mi></mrow><mrow><mi>t</mi></mrow></mfrac></math>
+<math display="block"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mi>ln</mi><mo>|</mo><mi>x</mi><mo>−</mo><mi>y</mi><mo>|</mo><mo>+</mo><mi>C</mi></math>
+<math display="block"><mo>−</mo><mn>1</mn><mo>=</mo><mi>ln</mi><mn>1</mn><mo>+</mo><mi>C</mi></math>
+<math display="block"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mi>ln</mi><mo>(</mo><mi>x</mi><mo>−</mo><mi>y</mi><mo>)</mo><mo>−</mo><mn>1</mn></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The last relation is the branch through (0, −1).</p>
+</section>
+
+<section id="q10">
+<h2>Question 10. A linear equation involving a square root</h2>
+<p>For real x the square root in the denominator requires x > 0. Rewrite the reciprocal-derivative form as an equation for y. The integrating factor is e to the power 2√x.</p>
+<div class="math-steps">
+<math display="block"><mi>y</mi><mo>′</mo><mo>+</mo><mfrac><mrow><mi>y</mi></mrow><mrow><msqrt><mrow><mi>x</mi></mrow></msqrt></mrow></mfrac><mo>=</mo><mfrac><mrow><msup><mi>e</mi><mrow><mo>−</mo><mn>2</mn><msqrt><mrow><mi>x</mi></mrow></msqrt></mrow></msup></mrow><mrow><msqrt><mrow><mi>x</mi></mrow></msqrt></mrow></mfrac></math>
+<math display="block"><mo>(</mo><msup><mi>e</mi><mrow><mn>2</mn><msqrt><mrow><mi>x</mi></mrow></msqrt></mrow></msup><mi>y</mi><mo>)</mo><mo>′</mo><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><mrow><mi>x</mi></mrow></msqrt></mrow></mfrac></math>
+<math display="block"><msup><mi>e</mi><mrow><mn>2</mn><msqrt><mrow><mi>x</mi></mrow></msqrt></mrow></msup><mi>y</mi><mo>=</mo><mn>2</mn><msqrt><mrow><mi>x</mi></mrow></msqrt><mo>+</mo><mi>C</mi></math>
+<math display="block"><mi>y</mi><mo>=</mo><msup><mi>e</mi><mrow><mo>−</mo><mn>2</mn><msqrt><mrow><mi>x</mi></mrow></msqrt></mrow></msup><mo>(</mo><mn>2</mn><msqrt><mrow><mi>x</mi></mrow></msqrt><mo>+</mo><mi>C</mi><mo>)</mo></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> On intervals using the original dx/dy form, also require that y′ is nonzero so that the reciprocal exists.</p>
+</section>
+
+<section id="q11">
+<h2>Question 11. A sine integrating factor</h2>
+<p>Multiply by sin x on the interval (0, π) containing π/2. The product rule eliminates both trigonometric quotients.</p>
+<div class="math-steps">
+<math display="block"><mo>(</mo><mi>y</mi><mi>sin</mi><mi>x</mi><mo>)</mo><mo>′</mo><mo>=</mo><mn>4</mn><mi>x</mi></math>
+<math display="block"><mi>y</mi><mi>sin</mi><mi>x</mi><mo>=</mo><mn>2</mn><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mi>C</mi></math>
+<math display="block"><mi>C</mi><mo>=</mo><mo>−</mo><mfrac><mrow><msup><mi>π</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>2</mn></mrow></mfrac></math>
+<math display="block"><mi>y</mi><mo>=</mo><mfrac><mrow><mn>2</mn><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mfrac><mrow><msup><mi>π</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mrow><mi>sin</mi><mi>x</mi></mrow></mfrac></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The numerator vanishes at x = π/2 as required.</p>
+</section>
+
+<section id="q12">
+<h2>Question 12. Making the exponential a new variable</h2>
+<p>Let u = e to the power y, so u′ = u y′. Multiplying the original equation by u creates a product derivative.</p>
+<div class="math-steps">
+<math display="block"><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo><mi>u</mi><mo>′</mo><mo>+</mo><mi>u</mi><mo>=</mo><mn>2</mn></math>
+<math display="block"><mo>(</mo><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo><mi>u</mi><mo>)</mo><mo>′</mo><mo>=</mo><mn>2</mn></math>
+<math display="block"><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo><mi>u</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></math>
+<math display="block"><mi>y</mi><mo>=</mo><mi>ln</mi><mo>(</mo><mfrac><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo>)</mo></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The constant follows from u(0) = 1. Use the logarithm’s real branch containing the initial point.</p>
+</section>
+
+<section id="q13">
+<h2>Question 13. A constant ratio</h2>
+<p>The numerator is proportional to the differential of x/y. The original denominator requires y to be nonzero.</p>
+<div class="math-steps">
+<math display="block"><mi>d</mi><mo>(</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mi>y</mi></mrow></mfrac><mo>)</mo><mo>=</mo><mfrac><mrow><mi>y</mi><mi>d</mi><mi>x</mi><mo>−</mo><mi>x</mi><mi>d</mi><mi>y</mi></mrow><mrow><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>0</mn></math>
+<math display="block"><mi>x</mi><mo>=</mo><mi>K</mi><mi>y</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> For a graph y(x) this gives y = Cx on the regular domain, option C. The vertical line x = 0 is available if treating x as a function of y.</p>
+</section>
+
+<section id="q14">
+<h2>Question 14. The integrating-factor formula when y is independent</h2>
+<p>Use μ = exp(∫P₁ dy). The coefficient of x is μ′/μ, so the new left side is the derivative of μx with respect to y.</p>
+<div class="math-steps">
+<math display="block"><mfrac><mrow><mi>d</mi></mrow><mrow><mi>d</mi><mi>y</mi></mrow></mfrac><mo>(</mo><mo>μ</mo><mi>x</mi><mo>)</mo><mo>=</mo><mo>μ</mo><msub><mi>Q</mi><mrow><mn>1</mn></mrow></msub></math>
+<math display="block"><mi>x</mi><msup><mi>e</mi><mrow><mo>∫</mo><msub><mi>P</mi><mrow><mn>1</mn></mrow></msub><mi>d</mi><mi>y</mi></mrow></msup><mo>=</mo><mo>∫</mo><msub><mi>Q</mi><mrow><mn>1</mn></mrow></msub><msup><mi>e</mi><mrow><mo>∫</mo><msub><mi>P</mi><mrow><mn>1</mn></mrow></msub><mi>d</mi><mi>y</mi></mrow></msup><mi>d</mi><mi>y</mi><mo>+</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Option C.</p>
+</section>
+
+<section id="q15">
+<h2>Question 15. A product rule in the differential form</h2>
+<p>Combine the two exponential terms by differentiating ye to the power x. The remaining 2x dx is the differential of x².</p>
+<div class="math-steps">
+<math display="block"><mi>d</mi><mo>(</mo><mi>y</mi><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mo>+</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo><mo>=</mo><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mi>d</mi><mi>y</mi><mo>+</mo><mo>(</mo><mi>y</mi><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mo>+</mo><mn>2</mn><mi>x</mi><mo>)</mo><mi>d</mi><mi>x</mi></math>
+<math display="block"><mi>y</mi><msup><mi>e</mi><mrow><mi>x</mi></mrow></msup><mo>+</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>=</mo><mi>C</mi></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> Option C.</p>
+</section>

@@ -1,0 +1,50 @@
+<section id="q1">
+<h2>Question 1. Angles from symbolic direction ratios</h2>
+<p>A direction-ratio triple must be nonzero to define a line direction. Take the dot product of the two triples and expand it.</p>
+<div class="math-steps">
+<math display="block"><mo>(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo><mi>c</mi><mo>)</mo><mo>·</mo><mo>(</mo><mi>b</mi><mo>−</mo><mi>c</mi><mo>,</mo><mi>c</mi><mo>−</mo><mi>a</mi><mo>,</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo>)</mo><mo>=</mo><mi>a</mi><mo>(</mo><mi>b</mi><mo>−</mo><mi>c</mi><mo>)</mo><mo>+</mo><mi>b</mi><mo>(</mo><mi>c</mi><mo>−</mo><mi>a</mi><mo>)</mo><mo>+</mo><mi>c</mi><mo>(</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo>)</mo></math>
+<math display="block"><mo>=</mo><mi>a</mi><mi>b</mi><mo>−</mo><mi>a</mi><mi>c</mi><mo>+</mo><mi>b</mi><mi>c</mi><mo>−</mo><mi>a</mi><mi>b</mi><mo>+</mo><mi>a</mi><mi>c</mi><mo>−</mo><mi>b</mi><mi>c</mi><mo>=</mo><mn>0</mn></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> For the stated lines the angle is 90°. If a = b = c, the second triple would be zero and would fail to define a line.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. The axis through the origin</h2>
+<p>The direction of the x-axis is the first Cartesian basis vector. Adding any real multiple of it to the origin leaves the y and z coordinates zero.</p>
+<div class="math-steps">
+<math display="block"><mover accent="true"><mrow><mi>r</mi></mrow><mo>→</mo></mover><mo>=</mo><mi>t</mi><mover accent="true"><mrow><mi>i</mi></mrow><mo>^</mo></mover></math>
+<math display="block"><mi>x</mi><mo>=</mo><mi>t</mi><mo>,</mo><mi>y</mi><mo>=</mo><mn>0</mn><mo>,</mo><mi>z</mi><mo>=</mo><mn>0</mn></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The line is the x-axis, with Cartesian equations <math><mi>y</mi><mo>=</mo><mn>0</mn><mo>,</mo><mi>z</mi><mo>=</mo><mn>0</mn></math>.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Finding the parameter for perpendicularity</h2>
+<p>The denominator triples give line directions. They must have dot product zero.</p>
+<div class="math-steps">
+<math display="block"><mover accent="true"><mrow><mi>u</mi></mrow><mo>→</mo></mover><mo>=</mo><mo>(</mo><mo>−</mo><mn>3</mn><mo>,</mo><mn>2</mn><mi>k</mi><mo>,</mo><mn>2</mn><mo>)</mo><mo>,</mo><mover accent="true"><mrow><mi>v</mi></mrow><mo>→</mo></mover><mo>=</mo><mo>(</mo><mn>3</mn><mi>k</mi><mo>,</mo><mn>1</mn><mo>,</mo><mo>−</mo><mn>5</mn><mo>)</mo></math>
+<math display="block"><mover accent="true"><mrow><mi>u</mi></mrow><mo>→</mo></mover><mo>·</mo><mover accent="true"><mrow><mi>v</mi></mrow><mo>→</mo></mover><mo>=</mo><mo>−</mo><mn>9</mn><mi>k</mi><mo>+</mo><mn>2</mn><mi>k</mi><mo>−</mo><mn>10</mn><mo>=</mo><mo>−</mo><mn>7</mn><mi>k</mi><mo>−</mo><mn>10</mn></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> <math><mi>k</mi><mo>=</mo><mo>−</mo><mfrac><mrow><mn>10</mn></mrow><mrow><mn>7</mn></mrow></mfrac></math>.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Distance along a normal to two skew lines</h2>
+<p>Their direction vectors are (1, −2, 2) and (3, −2, −2). Their fixed points are P = (6, 2, 2) and Q = (−4, 0, −1). Find a normal using the cross product, then take the absolute scalar projection of PQ.</p>
+<div class="math-steps">
+<math display="block"><mover accent="true"><mrow><mi>n</mi></mrow><mo>→</mo></mover><mo>=</mo><mo>(</mo><mn>1</mn><mo>,</mo><mo>−</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo>)</mo><mo>×</mo><mo>(</mo><mn>3</mn><mo>,</mo><mo>−</mo><mn>2</mn><mo>,</mo><mo>−</mo><mn>2</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>8</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>4</mn><mo>)</mo></math>
+<math display="block"><mover accent="true"><mrow><mi>P</mi><mi>Q</mi></mrow><mo>→</mo></mover><mo>=</mo><mo>(</mo><mo>−</mo><mn>10</mn><mo>,</mo><mo>−</mo><mn>2</mn><mo>,</mo><mo>−</mo><mn>3</mn><mo>)</mo><mo>,</mo><mo>|</mo><mover accent="true"><mrow><mi>n</mi></mrow><mo>→</mo></mover><mo>|</mo><mo>=</mo><mn>12</mn></math>
+<math display="block"><mi>D</mi><mo>=</mo><mfrac><mrow><mo>|</mo><mo>−</mo><mn>80</mn><mo>−</mo><mn>16</mn><mo>−</mo><mn>12</mn><mo>|</mo></mrow><mrow><mn>12</mn></mrow></mfrac><mo>=</mo><mn>9</mn></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The shortest distance is 9 units.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. A line perpendicular in direction to two given lines</h2>
+<p>Take the cross product of the two direction-ratio triples. Divide the resulting vector by 12 to get an equivalent direction. Start the line at the specified point.</p>
+<div class="math-steps">
+<math display="block"><mo>(</mo><mn>3</mn><mo>,</mo><mo>−</mo><mn>16</mn><mo>,</mo><mn>7</mn><mo>)</mo><mo>×</mo><mo>(</mo><mn>3</mn><mo>,</mo><mn>8</mn><mo>,</mo><mo>−</mo><mn>5</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>24</mn><mo>,</mo><mn>36</mn><mo>,</mo><mn>72</mn><mo>)</mo><mo>=</mo><mn>12</mn><mo>(</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>6</mn><mo>)</mo></math>
+<math display="block"><mover accent="true"><mrow><mi>r</mi></mrow><mo>→</mo></mover><mo>=</mo><mover accent="true"><mrow><mi>i</mi></mrow><mo>^</mo></mover><mo>+</mo><mn>2</mn><mover accent="true"><mrow><mi>j</mi></mrow><mo>^</mo></mover><mo>−</mo><mn>4</mn><mover accent="true"><mrow><mi>k</mi></mrow><mo>^</mo></mover><mo>+</mo><mi>t</mi><mo>(</mo><mn>2</mn><mover accent="true"><mrow><mi>i</mi></mrow><mo>^</mo></mover><mo>+</mo><mn>3</mn><mover accent="true"><mrow><mi>j</mi></mrow><mo>^</mo></mover><mo>+</mo><mn>6</mn><mover accent="true"><mrow><mi>k</mi></mrow><mo>^</mo></mover><mo>)</mo></math>
+</div>
+<p class="math-result"><strong>Answer.</strong> The displayed equation gives every point on the line for real t.</p>
+</section>

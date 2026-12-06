@@ -1,0 +1,180 @@
+<section id="q1">
+  <h2>Question 1. The peak of a logarithmic quotient</h2>
+  <p>Work on x &gt; 0, the domain of the natural logarithm. The denominator of the derivative is positive.</p>
+  <div class="math-steps">
+    <div><math><mi>f</mi><mo>′</mo><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mi>ln</mi><mi>x</mi></mrow><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></math></div>
+  </div>
+  <p>The numerator is positive before e and negative after e, so the function turns from increasing to decreasing there.</p>
+  <p class="math-result"><strong>Answer.</strong> The maximum is reached at x = e and equals <math><mfrac><mrow><mn>1</mn></mrow><mrow><mi>e</mi></mrow></mfrac></math>.</p>
+</section>
+
+<section id="q2">
+  <h2>Question 2. Changing area of an isosceles triangle</h2>
+  <p>Let s be either equal side and b the fixed base. Dropping the altitude splits the base into two lengths b/2. Write the area in terms of s, then use the chain rule.</p>
+  <div class="math-steps">
+    <div><math><mi>A</mi><mo>=</mo><mfrac><mrow><mi>b</mi></mrow><mrow><mn>2</mn></mrow></mfrac><msqrt><mrow><msup><mi>s</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mfrac><mrow><msup><mi>b</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>4</mn></mrow></mfrac></mrow></msqrt></math></div>
+    <div><math><mfrac><mrow><mi>d</mi><mi>A</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>b</mi><mi>s</mi></mrow><mrow><mn>2</mn><msqrt><mrow><msup><mi>s</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mfrac><mrow><msup><mi>b</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>4</mn></mrow></mfrac></mrow></msqrt></mrow></mfrac><mfrac><mrow><mi>d</mi><mi>s</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac></math></div>
+  </div>
+  <p>At s = b the altitude is <math><mfrac><mrow><msqrt><mrow><mn>3</mn></mrow></msqrt><mi>b</mi></mrow><mrow><mn>2</mn></mrow></mfrac></math>, and the side is shortening at 3 cm/s.</p>
+  <p class="math-result"><strong>Answer.</strong> <math><mfrac><mrow><mi>d</mi><mi>A</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mo>−</mo><msqrt><mrow><mn>3</mn></mrow></msqrt><mi>b</mi></math> cm²/s when b is measured in centimetres.</p>
+</section>
+
+<section id="q3">
+  <h2>Question 3. Periodic intervals of increase and decrease</h2>
+  <p>Split the given quotient into <math><mfrac><mrow><mn>4</mn><mi>sin</mi><mi>x</mi></mrow><mrow><mn>2</mn><mo>+</mo><mi>cos</mi><mi>x</mi></mrow></mfrac><mo>−</mo><mi>x</mi></math>. Differentiate by the quotient rule, then factor the numerator.</p>
+  <div class="math-steps">
+    <div><math><mi>f</mi><mo>′</mo><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>4</mn><mo>(</mo><mn>2</mn><mi>cos</mi><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mrow><msup><mrow><mo>(</mo><mn>2</mn><mo>+</mo><mi>cos</mi><mi>x</mi><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>−</mo><mn>1</mn></math></div>
+    <div><math><mi>f</mi><mo>′</mo><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mi>cos</mi><mi>x</mi><mo>(</mo><mn>4</mn><mo>−</mo><mi>cos</mi><mi>x</mi><mo>)</mo></mrow><mrow><msup><mrow><mo>(</mo><mn>2</mn><mo>+</mo><mi>cos</mi><mi>x</mi><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac></math></div>
+  </div>
+  <p>The sign is that of cos x, because both the denominator and 4 − cos x are positive.</p>
+  <p class="math-result"><strong>Answer.</strong> For each integer k, it increases on <math><mo>(</mo><mn>2</mn><mi>k</mi><mi>π</mi><mo>−</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>,</mo><mn>2</mn><mi>k</mi><mi>π</mi><mo>+</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>)</mo></math> and decreases on <math><mo>(</mo><mn>2</mn><mi>k</mi><mi>π</mi><mo>+</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>,</mo><mn>2</mn><mi>k</mi><mi>π</mi><mo>+</mo><mfrac><mrow><mn>3</mn><mi>π</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>)</mo></math>.</p>
+</section>
+
+<section id="q4">
+  <h2>Question 4. Monotonicity away from zero</h2>
+  <p>Differentiate and put the terms over a common denominator.</p>
+  <div class="math-steps">
+    <div><math><mi>f</mi><mo>′</mo><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>3</mn><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mfrac><mrow><mn>3</mn></mrow><mrow><msup><mi>x</mi><mrow><mn>4</mn></mrow></msup></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>3</mn><mo>(</mo><msup><mi>x</mi><mrow><mn>6</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>)</mo></mrow><mrow><msup><mi>x</mi><mrow><mn>4</mn></mrow></msup></mrow></mfrac></math></div>
+  </div>
+  <p>The derivative is positive where |x| &gt; 1 and negative where 0 &lt; |x| &lt; 1. The function is undefined at zero, so the two inner intervals are separate.</p>
+  <p class="math-result"><strong>Answer.</strong> Increasing on <math><mo>(</mo><mo>−</mo><mo>∞</mo><mo>,</mo><mo>−</mo><mn>1</mn><mo>)</mo></math> and <math><mo>(</mo><mn>1</mn><mo>,</mo><mo>∞</mo><mo>)</mo></math>, and decreasing on <math><mo>(</mo><mo>−</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo>)</mo></math> and <math><mo>(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>)</mo></math>.</p>
+</section>
+
+<section id="q5">
+  <h2>Question 5. Largest isosceles triangle in an ellipse</h2>
+  <p>Put the apex at (a, 0). The base endpoints are on the ellipse at the same x-coordinate and opposite y-coordinates. To justify the symmetry, observe that the squared chord length from the apex to a point on the ellipse is <math><msup><mi>a</mi><mrow><mn>2</mn></mrow></msup><mo>(</mo><mn>1</mn><mo>−</mo><mi>u</mi><msup><mo>)</mo><mrow><mn>2</mn></mrow></msup><mo>+</mo><msup><mi>b</mi><mrow><mn>2</mn></mrow></msup><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo></math>, where <math><mi>u</mi><mo>=</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mi>a</mi></mrow></mfrac></math>. Its derivative with respect to u is <math><mn>2</mn><mo>(</mo><msup><mi>a</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><msup><mi>b</mi><mrow><mn>2</mn></mrow></msup><mo>)</mo><mi>u</mi><mo>−</mo><mn>2</mn><msup><mi>a</mi><mrow><mn>2</mn></mrow></msup><mo>&lt;</mo><mn>0</mn></math> for −1 &lt; u &lt; 1. Equal chord lengths therefore force equal x-coordinates.</p>
+  <div class="math-steps">
+    <div><math><mi>A</mi><mo>=</mo><mi>b</mi><mo>(</mo><mi>a</mi><mo>−</mo><mi>x</mi><mo>)</mo><msqrt><mrow><mn>1</mn><mo>−</mo><mfrac><mrow><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><msup><mi>a</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></mrow></msqrt></math></div>
+    <div><math><mfrac><mrow><msup><mi>A</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><msup><mi>a</mi><mrow><mn>2</mn></mrow></msup><msup><mi>b</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>=</mo><msup><mrow><mo>(</mo><mn>1</mn><mo>−</mo><mi>u</mi><mo>)</mo></mrow><mrow><mn>3</mn></mrow></msup><mo>(</mo><mn>1</mn><mo>+</mo><mi>u</mi><mo>)</mo></math></div>
+    <div><math><mfrac><mrow><mi>d</mi></mrow><mrow><mi>d</mi><mi>u</mi></mrow></mfrac><mo>[</mo><msup><mrow><mo>(</mo><mn>1</mn><mo>−</mo><mi>u</mi><mo>)</mo></mrow><mrow><mn>3</mn></mrow></msup><mo>(</mo><mn>1</mn><mo>+</mo><mi>u</mi><mo>)</mo><mo>]</mo><mo>=</mo><mo>−</mo><mn>2</mn><msup><mrow><mo>(</mo><mn>1</mn><mo>−</mo><mi>u</mi><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup><mo>(</mo><mn>1</mn><mo>+</mo><mn>2</mn><mi>u</mi><mo>)</mo></math></div>
+  </div>
+  <p>The derivative changes from positive to negative at u = −1/2, so the optimal base is at x = −a/2.</p>
+  <figure><svg viewBox="0 0 340 175" width="340" height="175" style="max-width:100%;height:auto" role="img" aria-labelledby="ch6misc-ellipse"><title id="ch6misc-ellipse">The apex lies at the right end of the major axis. The vertical base lies at x = −a/2.</title><ellipse cx="165" cy="87" rx="120" ry="61" fill="none" stroke="currentColor"/><path d="M35 87H298M165 16V159" stroke="currentColor" opacity=".35"/><path d="M105 34L285 87L105 140Z" stroke="#237e65" stroke-width="2" fill="#2bae84" fill-opacity=".2"/><g fill="currentColor" font-size="13" font-family="system-ui"><text x="269" y="110">(a, 0)</text><text x="80" y="158">−a/2</text></g></svg><figcaption>The apex lies at the right end of the major axis. The vertical base lies at x = −a/2.</figcaption></figure>
+  <p class="math-result"><strong>Answer.</strong> The maximum area is <math><mfrac><mrow><mn>3</mn><msqrt><mrow><mn>3</mn></mrow></msqrt><mi>a</mi><mi>b</mi></mrow><mrow><mn>4</mn></mrow></mfrac></math>.</p>
+</section>
+
+<section id="q6">
+  <h2>Question 6. Least cost of an open tank</h2>
+  <p>Let a and b be the base dimensions in metres. The depth is 2 m, so <math><mi>a</mi><mi>b</mi><mo>=</mo><mn>4</mn></math>. The open top adds no cost. The area of the four sides is <math><mn>4</mn><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></math>.</p>
+  <div class="math-steps">
+    <div><math><mi>C</mi><mo>=</mo><mn>70</mn><mi>a</mi><mi>b</mi><mo>+</mo><mn>180</mn><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo><mo>=</mo><mn>280</mn><mo>+</mo><mn>180</mn><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo></math></div>
+    <div><math><mi>a</mi><mo>+</mo><mi>b</mi><mo>≥</mo><mn>2</mn><msqrt><mrow><mi>a</mi><mi>b</mi></mrow></msqrt><mo>=</mo><mn>4</mn></math></div>
+  </div>
+  <p>Equality holds when a = b = 2.</p>
+  <p class="math-result"><strong>Answer.</strong> The least cost is ₹1,000, for a base 2 m by 2 m.</p>
+</section>
+
+<section id="q7">
+  <h2>Question 7. Sharing a fixed perimeter between a square and circle</h2>
+  <p>Write the square’s side as s and the circle’s radius as r. With <math><mn>4</mn><mi>s</mi><mo>+</mo><mn>2</mn><mi>π</mi><mi>r</mi><mo>=</mo><mi>k</mi></math>, eliminate s to express their combined area as a quadratic in r.</p>
+  <div class="math-steps">
+    <div><math><mi>A</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><msup><mrow><mo>(</mo><mfrac><mrow><mi>k</mi><mo>−</mo><mn>2</mn><mi>π</mi><mi>r</mi></mrow><mrow><mn>4</mn></mrow></mfrac><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup></math></div>
+    <div><math><mi>A</mi><mo>′</mo><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi><mo>−</mo><mi>π</mi><mi>s</mi></math></div>
+    <div><math><mi>A</mi><mo>″</mo><mo>=</mo><mn>2</mn><mi>π</mi><mo>+</mo><mfrac><mrow><msup><mi>π</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>2</mn></mrow></mfrac><mo>&gt;</mo><mn>0</mn></math></div>
+  </div>
+  <p>The critical point is feasible, since <math><mi>r</mi><mo>=</mo><mfrac><mrow><mi>k</mi></mrow><mrow><mn>2</mn><mi>π</mi><mo>+</mo><mn>8</mn></mrow></mfrac></math> gives positive dimensions. The strict positive second derivative makes it the minimum.</p>
+  <p class="math-result"><strong>Answer.</strong> The combined area is least when <math><mi>s</mi><mo>=</mo><mn>2</mn><mi>r</mi></math>.</p>
+</section>
+
+<section id="q8">
+  <h2>Question 8. Largest window for a given perimeter</h2>
+  <p>Use r for the semicircle radius and h for the rectangular height. The shared diameter is inside the window, so the outer length is the two vertical sides, the bottom and the semicircular arc.</p>
+  <div class="math-steps">
+    <div><math><mn>2</mn><mi>h</mi><mo>+</mo><mn>2</mn><mi>r</mi><mo>+</mo><mi>π</mi><mi>r</mi><mo>=</mo><mn>10</mn></math></div>
+    <div><math><mi>A</mi><mo>=</mo><mn>2</mn><mi>r</mi><mi>h</mi><mo>+</mo><mfrac><mrow><mi>π</mi><msup><mi>r</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mn>10</mn><mi>r</mi><mo>−</mo><mo>(</mo><mn>2</mn><mo>+</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo>)</mo><msup><mi>r</mi><mrow><mn>2</mn></mrow></msup></math></div>
+    <div><math><mi>A</mi><mo>′</mo><mo>=</mo><mn>10</mn><mo>−</mo><mo>(</mo><mn>4</mn><mo>+</mo><mi>π</mi><mo>)</mo><mi>r</mi></math></div>
+  </div>
+  <p>The quadratic opens down. At its peak, put <math><mi>r</mi><mo>=</mo><mfrac><mrow><mn>10</mn></mrow><mrow><mn>4</mn><mo>+</mo><mi>π</mi></mrow></mfrac></math> into the perimeter equation to obtain h = r.</p>
+  <figure><svg viewBox="0 0 340 175" width="340" height="175" style="max-width:100%;height:auto" role="img" aria-labelledby="ch6misc-window"><title id="ch6misc-window">The shared diameter separates the semicircle from the rectangle. It is inside the opening.</title><path d="M106 151V84a57 57 0 0 1 114 0v67z" fill="#2bae84" fill-opacity=".18" stroke="currentColor" stroke-width="2"/><path d="M106 84H220" stroke="currentColor" stroke-dasharray="5 4"/><path d="M163 84V27" stroke="#237e65" stroke-width="2"/><g fill="currentColor" font-size="14" font-family="system-ui"><text x="168" y="57">r</text><text x="227" y="119">h</text><text x="155" y="169">2r</text></g></svg><figcaption>The shared diameter separates the semicircle from the rectangle. It is inside the opening.</figcaption></figure>
+  <p class="math-result"><strong>Answer.</strong> Use width <math><mfrac><mrow><mn>20</mn></mrow><mrow><mn>4</mn><mo>+</mo><mi>π</mi></mrow></mfrac></math> m, rectangular height <math><mfrac><mrow><mn>10</mn></mrow><mrow><mn>4</mn><mo>+</mo><mi>π</mi></mrow></mfrac></math> m and semicircle radius <math><mfrac><mrow><mn>10</mn></mrow><mrow><mn>4</mn><mo>+</mo><mi>π</mi></mrow></mfrac></math> m.</p>
+</section>
+
+<section id="q9">
+  <h2>Question 9. Shortest hypotenuse through a fixed point</h2>
+  <p>Place the perpendicular legs along the axes and P at (a, b). Let θ be the acute angle of the hypotenuse with the horizontal. The two pieces from P to the axis intercepts have horizontal projection a and vertical projection b, respectively.</p>
+  <div class="math-steps">
+    <div><math><mi>L</mi><mo>=</mo><mi>a</mi><mi>sec</mi><mi>θ</mi><mo>+</mo><mi>b</mi><mi>cosec</mi><mi>θ</mi></math></div>
+    <div><math><mi>L</mi><mo>′</mo><mo>=</mo><mfrac><mrow><mi>a</mi><mi>sin</mi><mi>θ</mi></mrow><mrow><msup><mi>cos</mi><mrow><mn>2</mn></mrow></msup><mi>θ</mi></mrow></mfrac><mo>−</mo><mfrac><mrow><mi>b</mi><mi>cos</mi><mi>θ</mi></mrow><mrow><msup><mi>sin</mi><mrow><mn>2</mn></mrow></msup><mi>θ</mi></mrow></mfrac></math></div>
+    <div><math><msup><mi>tan</mi><mrow><mn>3</mn></mrow></msup><mi>θ</mi><mo>=</mo><mfrac><mrow><mi>b</mi></mrow><mrow><mi>a</mi></mrow></mfrac></math></div>
+  </div>
+  <p>Multiplying L′ by <math><msup><mi>cos</mi><mrow><mn>2</mn></mrow></msup><mi>θ</mi><msup><mi>sin</mi><mrow><mn>2</mn></mrow></msup><mi>θ</mi></math> shows it switches from negative to positive at the critical angle. If <math><mi>u</mi><mo>=</mo><mroot><mrow><mi>a</mi></mrow><mn>3</mn></mroot></math> and <math><mi>v</mi><mo>=</mo><mroot><mrow><mi>b</mi></mrow><mn>3</mn></mroot></math>, the angle has cosine <math><mfrac><mrow><mi>u</mi></mrow><mrow><msqrt><mrow><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><msup><mi>v</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt></mrow></mfrac></math> and sine <math><mfrac><mrow><mi>v</mi></mrow><mrow><msqrt><mrow><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><msup><mi>v</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt></mrow></mfrac></math>. Substitute those in L.</p>
+  <figure><svg viewBox="0 0 340 175" width="340" height="175" style="max-width:100%;height:auto" role="img" aria-labelledby="ch6misc-triangle"><title id="ch6misc-triangle">The hypotenuse meets the coordinate axes and passes through P. Dashed projections mark its distances to the legs.</title><path d="M47 23V140H302Z" fill="#2bae84" fill-opacity=".12" stroke="currentColor" stroke-width="2"/><path d="M163 76H47M163 76V140" stroke="#237e65" stroke-width="2" stroke-dasharray="5 4"/><circle cx="163" cy="76" r="3.5" fill="currentColor"/><g fill="currentColor" font-size="14" font-family="system-ui"><text x="170" y="73">P</text><text x="97" y="69">a</text><text x="169" y="111">b</text><text x="271" y="135">θ</text></g></svg><figcaption>The hypotenuse meets the coordinate axes and passes through P. Dashed projections mark its distances to the legs.</figcaption></figure>
+  <p class="math-result"><strong>Answer.</strong> The shortest length is <math><msup><mrow><mo>(</mo><msup><mi>a</mi><mrow><mfrac><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></mrow></msup><mo>+</mo><msup><mi>b</mi><mrow><mfrac><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></mrow></msup><mo>)</mo></mrow><mrow><mfrac><mrow><mn>3</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></msup></math>.</p>
+</section>
+
+<section id="q10">
+  <h2>Question 10. Local extrema and changes in concavity</h2>
+  <p>Factor both derivatives. A zero of the first derivative is an extremum only when its sign changes. A zero of the second derivative is an inflection only when concavity changes.</p>
+  <div class="math-steps">
+    <div><math><mi>f</mi><mo>′</mo><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><msup><mrow><mo>(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo>)</mo></mrow><mrow><mn>3</mn></mrow></msup><msup><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup><mo>(</mo><mn>7</mn><mi>x</mi><mo>−</mo><mn>2</mn><mo>)</mo></math></div>
+    <div><math><mi>f</mi><mo>″</mo><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>6</mn><msup><mrow><mo>(</mo><mi>x</mi><mo>−</mo><mn>2</mn><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup><mo>(</mo><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>(</mo><mn>7</mn><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mn>4</mn><mi>x</mi><mo>−</mo><mn>2</mn><mo>)</mo></math></div>
+  </div>
+  <p>The first derivative turns negative at x = 2/7 and positive at x = 2. At x = −1 it stays positive on both sides.</p>
+  <p>The second derivative changes sign at the simple roots x = −1 and <math><mi>x</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mo>±</mo><mn>3</mn><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow><mrow><mn>7</mn></mrow></mfrac></math>. It keeps the same sign across the even-multiplicity root x = 2.</p>
+  <p class="math-result"><strong>Answer.</strong> Local maximum at <math><mi>x</mi><mo>=</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>7</mn></mrow></mfrac></math>, local minimum at x = 2, and inflection points at x = −1 and <math><mi>x</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mo>±</mo><mn>3</mn><msqrt><mrow><mn>2</mn></mrow></msqrt></mrow><mrow><mn>7</mn></mrow></mfrac></math>. The point coordinates are <math><mo>(</mo><mi>x</mi><mo>,</mo><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>)</mo></math> for those x-values.</p>
+</section>
+
+<section id="q11">
+  <h2>Question 11. Absolute bounds from a sine substitution</h2>
+  <p>Set u = sin x. As x varies over [0, π], u takes every value in [0, 1]. Express the double-angle cosine using u and complete the square.</p>
+  <div class="math-steps">
+    <div><math><mi>f</mi><mo>=</mo><mn>1</mn><mo>−</mo><mn>2</mn><msup><mi>u</mi><mrow><mn>2</mn></mrow></msup><mo>+</mo><mi>u</mi><mo>=</mo><mfrac><mrow><mn>9</mn></mrow><mrow><mn>8</mn></mrow></mfrac><mo>−</mo><mn>2</mn><msup><mrow><mo>(</mo><mi>u</mi><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup></math></div>
+  </div>
+  <p>The largest value is at u = 1/4. Compare u = 0 and u = 1 for the minimum, since the quadratic opens down.</p>
+  <p class="math-result"><strong>Answer.</strong> Maximum <math><mfrac><mrow><mn>9</mn></mrow><mrow><mn>8</mn></mrow></mfrac></math> when <math><mi>sin</mi><mi>x</mi><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac></math>, and minimum 0 at <math><mi>x</mi><mo>=</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>2</mn></mrow></mfrac></math>.</p>
+</section>
+
+<section id="q12">
+  <h2>Question 12. Height of the largest cone in a sphere</h2>
+  <p>Let h be the distance from the cone’s vertex to its base, and r the sphere radius. An axial section gives base-radius squared <math><msup><mi>r</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><msup><mrow><mo>(</mo><mi>r</mi><mo>−</mo><mi>h</mi><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup></math>.</p>
+  <div class="math-steps">
+    <div><math><mi>V</mi><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>3</mn></mrow></mfrac><msup><mi>h</mi><mrow><mn>2</mn></mrow></msup><mo>(</mo><mn>2</mn><mi>r</mi><mo>−</mo><mi>h</mi><mo>)</mo></math></div>
+    <div><math><mi>V</mi><mo>′</mo><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>3</mn></mrow></mfrac><mi>h</mi><mo>(</mo><mn>4</mn><mi>r</mi><mo>−</mo><mn>3</mn><mi>h</mi><mo>)</mo></math></div>
+  </div>
+  <p>On 0 &lt; h &lt; 2r, the derivative is positive up to the interior root and negative after it.</p>
+  <p class="math-result"><strong>Answer.</strong> The maximizing altitude is <math><mfrac><mrow><mn>4</mn><mi>r</mi></mrow><mrow><mn>3</mn></mrow></mfrac></math>.</p>
+</section>
+
+<section id="q13">
+  <h2>Question 13. Increasing behaviour from a positive derivative</h2>
+  <p>Choose any x₁ and x₂ with a &lt; x₁ &lt; x₂ &lt; b. Differentiability on (a, b) provides continuity on [x₁, x₂] and differentiability inside it. The mean value theorem gives a c between x₁ and x₂.</p>
+  <div class="math-steps">
+    <div><math><mi>f</mi><mo>(</mo><msub><mi>x</mi><mrow><mn>2</mn></mrow></msub><mo>)</mo><mo>−</mo><mi>f</mi><mo>(</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>)</mo><mo>=</mo><mi>f</mi><mo>′</mo><mo>(</mo><mi>c</mi><mo>)</mo><mo>(</mo><msub><mi>x</mi><mrow><mn>2</mn></mrow></msub><mo>−</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>)</mo><mo>&gt;</mo><mn>0</mn></math></div>
+  </div>
+  <p>This works for every such pair.</p>
+  <p class="math-result"><strong>Answer.</strong> The function is strictly increasing on (a, b).</p>
+</section>
+
+<section id="q14">
+  <h2>Question 14. Largest cylinder inscribed in a sphere</h2>
+  <p>Use h for the full cylinder height. In an axial cross section the right triangle from the sphere’s center to a rim point has legs equal to the base radius and half the height.</p>
+  <div class="math-steps">
+    <div><math><msup><mi>r</mi><mrow><mn>2</mn></mrow></msup><mo>=</mo><msup><mi>R</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mfrac><mrow><msup><mi>h</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>4</mn></mrow></mfrac></math></div>
+    <div><math><mi>V</mi><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo><mi>π</mi><mi>h</mi><mo>(</mo><msup><mi>R</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mfrac><mrow><msup><mi>h</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>4</mn></mrow></mfrac><mo>)</mo></math></div>
+    <div><math><mi>V</mi><mo>′</mo><mo>(</mo><mi>h</mi><mo>)</mo><mo>=</mo><mi>π</mi><mo>(</mo><msup><mi>R</mi><mrow><mn>2</mn></mrow></msup><mo>−</mo><mfrac><mrow><mn>3</mn><msup><mi>h</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>4</mn></mrow></mfrac><mo>)</mo></math></div>
+  </div>
+  <p>The derivative changes from positive to negative at its only positive zero. There, <math><msup><mi>r</mi><mrow><mn>2</mn></mrow></msup><mo>=</mo><mfrac><mrow><mn>2</mn><msup><mi>R</mi><mrow><mn>2</mn></mrow></msup></mrow><mrow><mn>3</mn></mrow></mfrac></math>.</p>
+  <p class="math-result"><strong>Answer.</strong> Height <math><mfrac><mrow><mn>2</mn><mi>R</mi></mrow><mrow><msqrt><mrow><mn>3</mn></mrow></msqrt></mrow></mfrac></math> and maximum volume <math><mfrac><mrow><mn>4</mn><mi>π</mi><msup><mi>R</mi><mrow><mn>3</mn></mrow></msup></mrow><mrow><mn>3</mn><msqrt><mrow><mn>3</mn></mrow></msqrt></mrow></mfrac></math>.</p>
+</section>
+
+<section id="q15">
+  <h2>Question 15. Largest coaxial cylinder in a cone</h2>
+  <p>Let y be the cylinder height, with its lower base on the cone’s base. The top circle lies in a section whose distance from the cone’s apex is h − y, so its radius is <math><mo>(</mo><mi>h</mi><mo>−</mo><mi>y</mi><mo>)</mo><mi>tan</mi><mi>α</mi></math>.</p>
+  <div class="math-steps">
+    <div><math><mi>V</mi><mo>(</mo><mi>y</mi><mo>)</mo><mo>=</mo><mi>π</mi><msup><mi>tan</mi><mrow><mn>2</mn></mrow></msup><mi>α</mi><mo>·</mo><mi>y</mi><msup><mrow><mo>(</mo><mi>h</mi><mo>−</mo><mi>y</mi><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup></math></div>
+    <div><math><mi>V</mi><mo>′</mo><mo>(</mo><mi>y</mi><mo>)</mo><mo>=</mo><mi>π</mi><msup><mi>tan</mi><mrow><mn>2</mn></mrow></msup><mi>α</mi><mo>·</mo><mo>(</mo><mi>h</mi><mo>−</mo><mi>y</mi><mo>)</mo><mo>(</mo><mi>h</mi><mo>−</mo><mn>3</mn><mi>y</mi><mo>)</mo></math></div>
+  </div>
+  <p>The factor h − y is positive in the interior. The other factor switches from positive to negative at y = h/3.</p>
+  <p class="math-result"><strong>Answer.</strong> The height is <math><mfrac><mrow><mi>h</mi></mrow><mrow><mn>3</mn></mrow></mfrac></math>, and the greatest volume is <math><mfrac><mrow><mn>4</mn><mi>π</mi><msup><mi>h</mi><mrow><mn>3</mn></mrow></msup><msup><mi>tan</mi><mrow><mn>2</mn></mrow></msup><mi>α</mi></mrow><mrow><mn>27</mn></mrow></mfrac></math>.</p>
+</section>
+
+<section id="q16">
+  <h2>Question 16. Wheat level in a cylindrical tank</h2>
+  <p>The base area is <math><mn>100</mn><mi>π</mi></math> m². If h is the depth in metres, volume is <math><mn>100</mn><mi>π</mi><mi>h</mi></math>. Differentiate with respect to time in hours.</p>
+  <div class="math-steps">
+    <div><math><mn>314</mn><mo>=</mo><mn>100</mn><mi>π</mi><mfrac><mrow><mi>d</mi><mi>h</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac></math></div>
+    <div><math><mfrac><mrow><mi>d</mi><mi>h</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>314</mn></mrow><mrow><mn>100</mn><mi>π</mi></mrow></mfrac><mo>≈</mo><mn>1</mn></math></div>
+  </div>
+  <p>Using π ≈ 3.14 gives the stated precision.</p>
+  <p class="math-result"><strong>Answer.</strong> About 1 m/h, option A.</p>
+</section>
