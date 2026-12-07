@@ -84,6 +84,7 @@ tbody tr:hover { background: var(--soft); }
 .reading-aside a { display: block; margin-bottom: .65rem; }
 .reading-aside [aria-current] { font-weight: 700; }
 .worked { max-width: 52rem; }
+.notes > section, .notes > h2, .past-papers > section { margin-top: 1.7rem; }
 .exercise-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: start; gap: .2rem 1rem; }
 .exercise-heading .intro { margin-bottom: .2rem; }
 .print-control { padding: .2rem 0; border: 0; background: transparent; text-decoration: underline; text-underline-offset: .2em; }

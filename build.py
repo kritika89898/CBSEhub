@@ -14,6 +14,7 @@ SUBJECTS = ("mathematics", "physics", "chemistry")
 LABELS = {"mathematics": "Mathematics", "physics": "Physics", "chemistry": "Chemistry"}
 MATH_CHAPTER = "class-12/mathematics/relations-and-functions/"
 PILOT = MATH_CHAPTER + "exercise-1-1/"
+PAPERS_ROUTE = "class-12/past-papers/"
 
 
 def slugify(text):
@@ -41,13 +42,16 @@ def attach_solution(subject, chapter, record):
     source = CONTENT / "solutions" / subject / str(chapter["number"]) / f'{record["id"]}.html'
     if not source.is_file():
         return
-    solution = source.read_text(encoding="utf-8")
+    record["solution"] = read_numbered_answers(source, record.get("questionCount"))
+
+
+def read_numbered_answers(source, count):
+    solution = source.read_text(encoding="utf-8-sig")
     sections = AnswerSections()
     sections.feed(solution)
-    count = record.get("questionCount")
     if not count or sections.ids != [f"q{number}" for number in range(1, count + 1)]:
         raise ValueError(f"Question coverage does not match catalog: {source}")
-    record["solution"] = solution
+    return solution
 
 
 def write_page(route, title, body, *, subject=None):
@@ -110,7 +114,7 @@ def home(catalog):
     <section class="intro home-intro">
       <p class="eyebrow">CBSE · Class 12</p>
       <h1>Class 12 study materials</h1>
-      <p class="lead">Find NCERT textbook chapters and step-by-step exercise solutions for Mathematics, Physics, and Chemistry.</p>
+      <p class="lead">Find chapter notes, NCERT exercise solutions, and previous year papers for Mathematics, Physics, and Chemistry.</p>
     </section>
     <div class="directory">
       <section aria-labelledby="subjects-title">
@@ -122,8 +126,7 @@ def home(catalog):
         <h2 id="quick-title">Quick links</h2>
         <ul><li><a href="{MATH_CHAPTER}">Relations and Functions</a></li>
           <li><a href="{PILOT}">Read Exercise 1.1 solutions</a></li>
-          <li><a href="https://www.cbse.gov.in/cbsenew/question-paper.html">Official CBSE past papers</a></li>
-          <li><a href="https://www.cbse.gov.in/cbsenew/marking-scheme.html">Official marking schemes</a></li></ul>
+          <li><a href="{PAPERS_ROUTE}">Previous year papers and marking schemes</a></li></ul>
       </aside>
     </div>"""
 
@@ -137,17 +140,18 @@ def subject_page(slug, subject):
         exercises = chapter["exercises"]
         available = sum("solution" in record for record in exercises)
         progress = f'{available} of {len(exercises)} available' if available else "In preparation"
+        notes = f'<a href="{chapter["slug"]}/notes/" aria-label="{escape(chapter["title"], quote=True)} revision notes">Notes</a>' if "notes" in chapter else "—"
         rows.append(f'<tr><td class="number">{number}</td><th scope="row">{chapter_title}</th>'
-                    f'<td>{len(exercises)}</td><td>{progress}</td></tr>')
+                    f'<td>{notes}</td><td>{progress}</td></tr>')
     return f"""
     {breadcrumbs([("Class 12", "../../"), (label, None)])}
     <section class="intro"><h1>Class 12 {label}</h1>
-      <p class="lead">Browse the chapter list and open available exercise solutions.</p>
+      <p class="lead">Browse chapter notes and worked exercises.</p>
       <div class="resource-links"><a href="{escape(subject['syllabusSource'], quote=True)}">Official CBSE syllabus</a>
-        <a href="https://ncert.nic.in/">Official NCERT website</a></div>
+        <a href="../past-papers/#{slug}">Previous year papers</a></div>
     </section>
     <section aria-labelledby="chapter-title"><h2 id="chapter-title">Chapter resources</h2>
-      <table><thead><tr><th scope="col">No.</th><th scope="col">Chapter</th><th scope="col">Exercises</th><th scope="col">Worked solutions</th></tr></thead>
+      <table><thead><tr><th scope="col">No.</th><th scope="col">Chapter</th><th scope="col">Revision</th><th scope="col">Worked solutions</th></tr></thead>
       <tbody>{"".join(rows)}</tbody></table>
     </section>"""
 
@@ -166,17 +170,120 @@ def chapter_page(subject, chapter):
     edition = chapter.get("indexedReprint")
     edition_note = f'<p class="edition">Exercise index checked against the NCERT {escape(edition)} reprint.</p>' if edition else ""
     textbook_url = chapter.get("textbookPdf")
-    textbook_link = (
-        f'<div class="resource-links"><a href="{escape(textbook_url, quote=True)}">Official NCERT chapter PDF</a></div>'
-        if textbook_url else ""
-    )
+    resources = []
+    if textbook_url:
+        resources.append(f'<a href="{escape(textbook_url, quote=True)}">Official NCERT chapter PDF</a>')
+    if "notes" in chapter:
+        resources.append('<a href="notes/">Revision notes</a>')
+    chapter_links = f'<div class="resource-links">{"".join(resources)}</div>' if resources else ""
     return f"""
     {breadcrumbs([("Class 12", "../../../"), (label, "../"), (title, None)])}
-    <section class="intro"><h1>{escape(title)}</h1><p class="lead">Chapter {chapter["number"]} · Class 12 {label}</p>{textbook_link}</section>
+    <section class="intro"><h1>{escape(title)}</h1><p class="lead">Chapter {chapter["number"]} · Class 12 {label}</p>{chapter_links}</section>
     <section aria-labelledby="exercises-title"><h2 id="exercises-title">Exercises</h2>
       <table><thead><tr><th scope="col">Exercise</th><th scope="col">Questions</th><th scope="col">Worked solutions</th></tr></thead>
       <tbody>{"".join(rows)}</tbody></table>
     </section>{edition_note}"""
+
+
+def notes_page(subject, chapter):
+    label, title = LABELS[subject], chapter["title"]
+    path = breadcrumbs([("Class 12", "../../../../"), (label, "../../"), (title, "../"), ("Revision notes", None)])
+    return f"""
+    {path}
+    <article class="worked math-worked notes">
+      <div class="exercise-heading">
+        <section class="intro">
+          <h1>{escape(title)} revision notes</h1>
+          <p class="lead">Chapter {chapter["number"]} · Class 12 {label}</p>
+        </section>
+        <button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button>
+      </div>
+      {chapter["notes"]}
+      <p class="back-link"><a href="../">See textbook and exercise solutions</a></p>
+    </article>"""
+
+
+def paper_table(subject, records):
+    label = LABELS[subject]
+    rows = []
+    for record in records:
+        year = str(record["year"])
+        exam = {"main": "Main", "supplementary": "Supplementary"}[record["exam"]]
+        description = f"{label}, {year} {exam.lower()}"
+        paper = escape(record["paper"], quote=True)
+        scheme = record.get("markingScheme")
+        link = (f'<a href="{escape(scheme, quote=True)}" aria-label="Marking scheme for {description} (ZIP)">Scheme (ZIP)</a>'
+                if scheme else "Unlisted by CBSE")
+        worked = record.get("worked")
+        solution_link = ""
+        if worked and "solution" in worked:
+            route = paper_solution_slug(record)
+            solution_link = f'<br><a href="{subject}/{route}/">Worked set {escape(worked["code"])}</a>'
+        rows.append(
+            f'<tr><th scope="row">{year} {exam}</th>'
+            f'<td><a href="{paper}" aria-label="Question papers for {description} (ZIP)">Papers (ZIP)</a>{solution_link}</td>'
+            f'<td>{link}</td></tr>'
+        )
+    return f"""
+    <section id="{subject}" aria-labelledby="{subject}-heading">
+      <h2 id="{subject}-heading">{label}</h2>
+      <table><thead><tr><th scope="col">Exam</th><th scope="col">Question papers</th><th scope="col">Marking schemes</th></tr></thead>
+      <tbody>{"".join(rows)}</tbody></table>
+    </section>"""
+
+
+def past_papers_page(papers):
+    subject_links = "".join(f'<a href="#{slug}">{LABELS[slug]}</a>' for slug in SUBJECTS)
+    return f"""
+    {breadcrumbs([("Class 12", "../../"), ("Previous year papers", None)])}
+    <section class="intro">
+      <h1>Class 12 previous year papers</h1>
+      <p class="lead">Download CBSE papers and marking schemes for the main and supplementary exams. Match the paper code to its marking scheme.</p>
+      <nav class="resource-links" aria-label="Jump to subject">{subject_links}</nav>
+    </section>
+    <div class="past-papers">{"".join(paper_table(slug, papers[slug]) for slug in SUBJECTS)}</div>
+    <nav class="resource-links" aria-label="CBSE archives">
+      <a href="https://www.cbse.gov.in/cbsenew/question-paper.html">CBSE question paper archive</a>
+      <a href="https://www.cbse.gov.in/cbsenew/marking-scheme.html">CBSE marking scheme archive</a>
+    </nav>"""
+
+
+def paper_solution_slug(record):
+    return f'{record["year"]}-{record["worked"]["code"].replace("/", "-")}'
+
+
+def question_navigation(question_ids):
+    links = "".join(f'<a href="#q{n}" aria-label="Question {escape(identifier)}">{escape(identifier)}</a>'
+                    for n, identifier in enumerate(question_ids, 1))
+    return f'<nav class="question-nav" aria-label="Jump to question"><strong>Jump to question</strong><div>{links}</div></nav>'
+
+
+def paper_solution_page(subject, record):
+    label = LABELS[subject]
+    worked = record["worked"]
+    count = worked["questionCount"]
+    code = escape(worked["code"])
+    title = f'{record["year"]} {label} board paper'
+    path = breadcrumbs([("Class 12", "../../../../"), ("Previous year papers", "../../"), (f"{label} {code}", None)])
+    paper_url = escape(record["paper"], quote=True)
+    scheme_url = escape(record["markingScheme"], quote=True)
+    return f"""
+    {path}
+    <article class="worked math-worked">
+      <div class="exercise-heading">
+        <section class="intro">
+          <h1>{title} worked solutions</h1>
+          <p class="lead">Class 12 · Set {code} · {count} questions</p>
+        </section>
+        <button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button>
+      </div>
+      <div class="resource-links">
+        <a href="{paper_url}">Official papers (ZIP)</a><a href="{scheme_url}">Official marking schemes (ZIP)</a>
+      </div>
+      {question_navigation(map(str, range(1, count + 1)))}
+      {worked["solution"]}
+      <p class="back-link"><a href="../../#{subject}">Back to {label} past papers</a></p>
+    </article>"""
 
 
 def exercise_page(subject, chapter, record):
@@ -185,8 +292,6 @@ def exercise_page(subject, chapter, record):
                         (chapter_title, "../"), (title, None)])
     count = record["questionCount"]
     question_ids = record.get("questionIds") or [str(number) for number in range(1, count + 1)]
-    links = "".join(f'<a href="#q{n}" aria-label="Question {escape(identifier)}">{escape(identifier)}</a>'
-                    for n, identifier in enumerate(question_ids, 1))
     related = "".join(
         f'<a href="../{exercise_slug(other["id"])}/"'
         + (' aria-current="page"' if other is record else "")
@@ -209,7 +314,7 @@ def exercise_page(subject, chapter, record):
           <p class="lead">{count} worked solutions · Class 12 {label}</p>
         </section><button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button></div>
         <p>The solutions follow the textbook’s question numbering.</p>
-        <nav class="question-nav" aria-label="Jump to question"><strong>Jump to question</strong><div>{links}</div></nav>
+        {question_navigation(question_ids)}
         {record["solution"]}
         {edition_note}
         <p class="back-link"><a href="../">Back to {escape(chapter_title)}</a></p>
@@ -224,16 +329,34 @@ catalog = {
 for slug, subject in catalog.items():
     for chapter in subject["chapters"]:
         chapter["slug"] = slugify(chapter["title"])
+        notes_file = CONTENT / "notes" / slug / f'{chapter["number"]}.html'
+        if notes_file.is_file():
+            chapter["notes"] = notes_file.read_text(encoding="utf-8-sig")
         for record in chapter["exercises"]:
             attach_solution(slug, chapter, record)
 
 write_page("", "Class 12 study materials", home(catalog))
+papers = json.loads((CONTENT / "class-12-past-papers.json").read_text(encoding="utf-8"))
+for slug, records in papers.items():
+    for record in records:
+        worked = record.get("worked")
+        if not worked:
+            continue
+        paper_slug = paper_solution_slug(record)
+        source = CONTENT / "paper-solutions" / slug / f"{paper_slug}.html"
+        if source.is_file():
+            worked["solution"] = read_numbered_answers(source, worked["questionCount"])
+            title = f'{LABELS[slug]} · {record["year"]} · {worked["code"]}'
+            write_page(f"{PAPERS_ROUTE}{slug}/{paper_slug}/", title, paper_solution_page(slug, record), subject=slug)
+write_page(PAPERS_ROUTE, "Class 12 previous year papers", past_papers_page(papers))
 for slug, subject in catalog.items():
     route = f"class-12/{slug}/"
     write_page(route, f"Class 12 {LABELS[slug]}", subject_page(slug, subject), subject=slug)
     for chapter in subject["chapters"]:
         chapter_route = f'{route}{chapter["slug"]}/'
         write_page(chapter_route, chapter["title"], chapter_page(slug, chapter), subject=slug)
+        if "notes" in chapter:
+            write_page(chapter_route + "notes/", f'{chapter["title"]} revision notes', notes_page(slug, chapter), subject=slug)
         for record in chapter["exercises"]:
             if "solution" in record:
                 exercise_route = chapter_route + exercise_slug(record["id"]) + "/"

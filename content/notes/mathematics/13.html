@@ -1,0 +1,16 @@
+<section>
+<h2>Conditional probability and independence</h2>
+<p>For <var>P</var>(<var>B</var>) &gt; 0, <var>P</var>(<var>A</var> | <var>B</var>) = <var>P</var>(<var>A</var> ∩ <var>B</var>)/<var>P</var>(<var>B</var>). Rearranging gives the multiplication rule. The events are independent if <var>P</var>(<var>A</var> ∩ <var>B</var>) = <var>P</var>(<var>A</var>)<var>P</var>(<var>B</var>). Mutually exclusive events have an empty intersection, so mutually exclusive events with positive probabilities are dependent.</p>
+</section>
+<section>
+<h2>Total probability and Bayes’ theorem</h2>
+<p>For an exhaustive, mutually exclusive set of cases <var>B</var><sub><var>i</var></sub> with positive probabilities, find <var>P</var>(<var>A</var>) by adding the weighted contributions <var>P</var>(<var>B</var><sub><var>i</var></sub>)<var>P</var>(<var>A</var> | <var>B</var><sub><var>i</var></sub>). To reverse conditioning, divide the contribution of the desired case by that total. A tree diagram helps when there are several stages.</p>
+</section>
+<section>
+<h2>Worked example</h2>
+<p>A factory makes 60% of its items on line <var>A</var> and 40% on line <var>B</var>. The lines have defect rates 2% and 5%, respectively. For a randomly selected item, the defective probabilities contributed by each line are 0.60 × 0.02 = 0.012 and 0.40 × 0.05 = 0.020. Given that it is defective, the chance it came from line <var>B</var> is 0.020/(0.012 + 0.020) = 5/8.</p>
+</section>
+<section>
+<h2>Common mistakes</h2>
+<p>Keep the conditioning event in the denominator. For draws without replacement, recalculate the next probability using the remaining objects. For an “at least one” event, check whether its complement is easier to count.</p>
+</section>

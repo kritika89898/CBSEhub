@@ -1,0 +1,16 @@
+<section>
+<h2>Choose the method</h2>
+<p>Use substitution when a function and a multiple of its derivative appear together. For a rational function, divide first if the numerator’s degree is at least the denominator’s. Then decompose proper fractions using the denominator’s factors, including each power of a repeated factor. Use integration by parts for a product when differentiating one factor makes the remaining integral simpler.</p>
+</section>
+<section>
+<h2>Key formulas</h2>
+<p>The power rule gives ∫<var>x</var><sup><var>n</var></sup> d<var>x</var> = <var>x</var><sup><var>n</var>+1</sup>/(<var>n</var> + 1) + <var>C</var> for <var>n</var> ≠ −1. The <var>n</var> = −1 case gives ln|<var>x</var>| + <var>C</var>. By parts, ∫<var>u</var> d<var>v</var> = <var>uv</var> − ∫<var>v</var> d<var>u</var>. For quadratics under a radical, completing the square reveals the standard form. If the numerator is linear, try rewriting it as a multiple of the denominator’s quadratic derivative plus a constant.</p><div class="table-wrap"><table><thead><tr><th scope="col">Integrand, with <var>a</var> &gt; 0</th><th scope="col">One antiderivative on a suitable interval</th></tr></thead><tbody><tr><td>1/(<var>x</var><sup>2</sup> + <var>a</var><sup>2</sup>)</td><td>arctan(<var>x</var>/<var>a</var>)/<var>a</var></td></tr><tr><td>1/(<var>x</var><sup>2</sup> − <var>a</var><sup>2</sup>)</td><td>ln|(<var>x</var> − <var>a</var>)/(<var>x</var> + <var>a</var>)|/(2<var>a</var>)</td></tr><tr><td>1/√(<var>a</var><sup>2</sup> − <var>x</var><sup>2</sup>)</td><td>arcsin(<var>x</var>/<var>a</var>)</td></tr><tr><td>1/√(<var>x</var><sup>2</sup> ± <var>a</var><sup>2</sup>)</td><td>ln|<var>x</var> + √(<var>x</var><sup>2</sup> ± <var>a</var><sup>2</sup>)|</td></tr></tbody></table></div><p>Multiply the corresponding reciprocal-root integrand by the quadratic to integrate a square root. For instance, differentiating <var>x</var>√(<var>a</var><sup>2</sup> − <var>x</var><sup>2</sup>) lets you rewrite its square-root integral in terms of arcsin.</p>
+</section>
+<section>
+<h2>Definite integration and worked example</h2>
+<p>For continuous <var>f</var> with antiderivative <var>F</var>, the integral from <var>a</var> to <var>b</var> is <var>F</var>(<var>b</var>) − <var>F</var>(<var>a</var>). The reflection <var>x</var> ↦ <var>a</var> + <var>b</var> − <var>x</var> preserves the integral. As an example, integrate 2<var>x</var> cos(<var>x</var><sup>2</sup>) from 0 to √(π/2). With <var>u</var> = <var>x</var><sup>2</sup>, the limits become 0 and π/2, and the integral becomes sin(π/2) − sin(0) = 1.</p>
+</section>
+<section>
+<h2>Common mistakes</h2>
+<p>Transform the bounds under substitution or return to the original variable before evaluating. Check singularities inside the interval. For an indefinite integral keep the constant of integration and use absolute values in real logarithms when required.</p>
+</section>

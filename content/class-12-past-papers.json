@@ -1,0 +1,199 @@
+{
+  "chemistry": [
+    {
+      "year": 2026,
+      "exam": "main",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2026/XII/Chemistry.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Chemistry.zip",
+      "worked": {
+        "code": "56/1/1",
+        "questionCount": 33
+      }
+    },
+    {
+      "year": 2026,
+      "exam": "supplementary",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2026-COMPTT/XII/CHEMISTRY.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026-COMPTT/XII/CHEMISTRY.zip"
+    },
+    {
+      "year": 2025,
+      "exam": "main",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/CHEMISTRY.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Chemistry.zip"
+    },
+    {
+      "year": 2025,
+      "exam": "supplementary",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2025-COMPTT/XII/Chemistry.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/CHEMISTRY.zip"
+    },
+    {
+      "year": 2024,
+      "exam": "main",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2024/XII/CHEMISTRY.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Chemistry.zip"
+    },
+    {
+      "year": 2024,
+      "exam": "supplementary",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2024-COMPTT/XII/Chemistry.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/Chemistry.zip"
+    },
+    {
+      "year": 2023,
+      "exam": "main",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2023/XII/CHEMISTRY.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/Chemistry.zip"
+    },
+    {
+      "year": 2023,
+      "exam": "supplementary",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2023-COMPTT/XII/Chemistry.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/XII/Chemistry.zip"
+    },
+    {
+      "year": 2022,
+      "exam": "main",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2022/XII/Chemistry.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/Chemistry.zip"
+    },
+    {
+      "year": 2022,
+      "exam": "supplementary",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2022-COMPTT/XII/CHEMISTRY.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/Chemistry.zip"
+    }
+  ],
+  "mathematics": [
+    {
+      "year": 2026,
+      "exam": "main",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2026/XII/Mathematics.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Mathematics.zip",
+      "worked": {
+        "code": "65/1/1",
+        "questionCount": 38
+      }
+    },
+    {
+      "year": 2026,
+      "exam": "supplementary",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2026-COMPTT/XII/MATHEMATICS.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026-COMPTT/XII/MATHEMATICS.zip"
+    },
+    {
+      "year": 2025,
+      "exam": "main",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/MATHEMATICS.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Math.zip"
+    },
+    {
+      "year": 2025,
+      "exam": "supplementary",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2025-COMPTT/XII/Mathematics.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/MATHEMATICS.zip"
+    },
+    {
+      "year": 2024,
+      "exam": "main",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2024/XII/MATHEMATICS.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Mathematics.zip"
+    },
+    {
+      "year": 2024,
+      "exam": "supplementary",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2024-COMPTT/XII/Mathematics.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/Mathematics.zip"
+    },
+    {
+      "year": 2023,
+      "exam": "main",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2023/XII/MATHEMATICS.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/Math_XII.zip"
+    },
+    {
+      "year": 2023,
+      "exam": "supplementary",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2023-COMPTT/XII/Mathematics.zip"
+    },
+    {
+      "year": 2022,
+      "exam": "main",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2022/XII/Math.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/Math.zip"
+    },
+    {
+      "year": 2022,
+      "exam": "supplementary",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2022-COMPTT/XII/MATHS.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/Maths.zip"
+    }
+  ],
+  "physics": [
+    {
+      "year": 2026,
+      "exam": "main",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2026/XII/Physics.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Physics_UPD_U.zip",
+      "worked": {
+        "code": "55/1/1",
+        "questionCount": 33
+      }
+    },
+    {
+      "year": 2026,
+      "exam": "supplementary",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2026-COMPTT/XII/PHYSICS.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026-COMPTT/XII/PHYSICS.zip"
+    },
+    {
+      "year": 2025,
+      "exam": "main",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/PHYSICS.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Physics.zip"
+    },
+    {
+      "year": 2025,
+      "exam": "supplementary",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2025-COMPTT/XII/Physics.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/PHYSICS.zip"
+    },
+    {
+      "year": 2024,
+      "exam": "main",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2024/XII/PHYSICS.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Physics.zip"
+    },
+    {
+      "year": 2024,
+      "exam": "supplementary",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2024-COMPTT/XII/Physics.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/Physics.zip"
+    },
+    {
+      "year": 2023,
+      "exam": "main",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2023/XII/PHYSICS.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/Physics.zip"
+    },
+    {
+      "year": 2023,
+      "exam": "supplementary",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2023-COMPTT/XII/Physics.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/XII/Physics.zip"
+    },
+    {
+      "year": 2022,
+      "exam": "main",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2022/XII/Physics.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/Physics.zip"
+    },
+    {
+      "year": 2022,
+      "exam": "supplementary",
+      "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2022-COMPTT/XII/PHYSICS.zip",
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/Physics.zip"
+    }
+  ]
+}
