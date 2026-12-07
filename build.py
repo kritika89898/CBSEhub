@@ -266,7 +266,8 @@ def paper_solution_page(subject, record):
     title = f'{record["year"]} {label} board paper'
     path = breadcrumbs([("Class 12", "../../../../"), ("Previous year papers", "../../"), (f"{label} {code}", None)])
     paper_url = escape(record["paper"], quote=True)
-    scheme_url = escape(record["markingScheme"], quote=True)
+    scheme = record.get("markingScheme")
+    scheme_link = f'<a href="{escape(scheme, quote=True)}">Official marking schemes (ZIP)</a>' if scheme else ""
     return f"""
     {path}
     <article class="worked math-worked">
@@ -278,7 +279,7 @@ def paper_solution_page(subject, record):
         <button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button>
       </div>
       <div class="resource-links">
-        <a href="{paper_url}">Official papers (ZIP)</a><a href="{scheme_url}">Official marking schemes (ZIP)</a>
+        <a href="{paper_url}">Official papers (ZIP)</a>{scheme_link}
       </div>
       {question_navigation(map(str, range(1, count + 1)))}
       {worked["solution"]}
