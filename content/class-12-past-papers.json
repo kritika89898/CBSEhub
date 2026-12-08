@@ -7,7 +7,9 @@
       "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Chemistry.zip",
       "worked": {
         "code": "56/1/1",
-        "questionCount": 33
+        "questionCount": 33,
+        "questionPdf": "https://askaide.in/papers/cbse-class-12-chemistry-question-paper-2026.pdf",
+        "markingPdf": "https://askaide.in/papers/cbse-class-12-chemistry-marking-scheme-2026.pdf"
       }
     },
     {
@@ -20,7 +22,13 @@
       "year": 2025,
       "exam": "main",
       "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/CHEMISTRY.zip",
-      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Chemistry.zip"
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Chemistry.zip",
+      "worked": {
+        "code": "56/1/1",
+        "questionCount": 33,
+        "questionPdf": "https://askaide.in/papers/cbse-class-12-chemistry-question-paper-2025.pdf",
+        "markingPdf": "https://askaide.in/papers/cbse-class-12-chemistry-marking-scheme-2025.pdf"
+      }
     },
     {
       "year": 2025,
@@ -73,7 +81,9 @@
       "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Mathematics.zip",
       "worked": {
         "code": "65/1/1",
-        "questionCount": 38
+        "questionCount": 38,
+        "questionPdf": "https://askaide.in/papers/cbse-class-12-mathematics-question-paper-2026.pdf",
+        "markingPdf": "https://askaide.in/papers/cbse-class-12-mathematics-marking-scheme-2026.pdf"
       }
     },
     {
@@ -86,7 +96,13 @@
       "year": 2025,
       "exam": "main",
       "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/MATHEMATICS.zip",
-      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Math.zip"
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Math.zip",
+      "worked": {
+        "code": "65/1/1",
+        "questionCount": 38,
+        "questionPdf": "https://askaide.in/papers/cbse-class-12-mathematics-question-paper-2025.pdf",
+        "markingPdf": "https://askaide.in/papers/cbse-class-12-mathematics-marking-scheme-2025.pdf"
+      }
     },
     {
       "year": 2025,
@@ -138,7 +154,9 @@
       "markingScheme": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Physics_UPD_U.zip",
       "worked": {
         "code": "55/1/1",
-        "questionCount": 33
+        "questionCount": 33,
+        "questionPdf": "https://askaide.in/papers/cbse-class-12-physics-question-paper-2026.pdf",
+        "markingPdf": "https://askaide.in/papers/cbse-class-12-physics-marking-scheme-2026.pdf"
       }
     },
     {
@@ -151,7 +169,13 @@
       "year": 2025,
       "exam": "main",
       "paper": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/PHYSICS.zip",
-      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Physics.zip"
+      "markingScheme": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Physics.zip",
+      "worked": {
+        "code": "55/1/1",
+        "questionCount": 33,
+        "questionPdf": "https://askaide.in/papers/cbse-class-12-physics-question-paper-2025.pdf",
+        "markingPdf": "https://askaide.in/papers/cbse-class-12-physics-marking-scheme-2025.pdf"
+      }
     },
     {
       "year": 2025,

@@ -218,7 +218,8 @@ def paper_table(subject, records):
         solution_link = ""
         if worked and "solution" in worked:
             route = paper_solution_slug(record)
-            solution_link = f'<br><a href="{subject}/{route}/">Worked set {escape(worked["code"])}</a>'
+            code = escape(worked["code"])
+            solution_link = f'<br><a href="{subject}/{route}/" aria-label="Worked set {code} for {description}">Worked set {code}</a>'
         rows.append(
             f'<tr><th scope="row">{year} {exam}</th>'
             f'<td><a href="{paper}" aria-label="Question papers for {description} (ZIP)">Papers (ZIP)</a>{solution_link}</td>'
@@ -265,9 +266,16 @@ def paper_solution_page(subject, record):
     code = escape(worked["code"])
     title = f'{record["year"]} {label} board paper'
     path = breadcrumbs([("Class 12", "../../../../"), ("Previous year papers", "../../"), (f"{label} {code}", None)])
-    paper_url = escape(record["paper"], quote=True)
-    scheme = record.get("markingScheme")
-    scheme_link = f'<a href="{escape(scheme, quote=True)}">Official marking schemes (ZIP)</a>' if scheme else ""
+    resources = (
+        ("Question paper for this set (PDF)", worked.get("questionPdf")),
+        ("Marking scheme for this set (PDF)", worked.get("markingPdf")),
+        ("All official papers (ZIP)", record["paper"]),
+        ("All official marking schemes (ZIP)", record.get("markingScheme")),
+    )
+    links = "".join(
+        f'<a href="{escape(url, quote=True)}">{label}</a>'
+        for label, url in resources if url
+    )
     return f"""
     {path}
     <article class="worked math-worked">
@@ -278,9 +286,7 @@ def paper_solution_page(subject, record):
         </section>
         <button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button>
       </div>
-      <div class="resource-links">
-        <a href="{paper_url}">Official papers (ZIP)</a>{scheme_link}
-      </div>
+      <nav class="resource-links" aria-label="Paper and marking scheme downloads">{links}</nav>
       {question_navigation(map(str, range(1, count + 1)))}
       {worked["solution"]}
       <p class="back-link"><a href="../../#{subject}">Back to {label} past papers</a></p>
