@@ -65,6 +65,8 @@ h2 { font-size: 1.28rem; letter-spacing: -.015em; margin: 0 0 .85rem; }
 .breadcrumbs { display: flex; flex-wrap: wrap; column-gap: .5rem; font-size: .9rem; color: var(--muted); margin-bottom: 1.25rem; }
 .resource-links { display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; margin-top: .9rem; }
 .directory { display: grid; grid-template-columns: minmax(0, 1fr) minmax(13rem, 17rem); gap: 2rem; align-items: start; }
+.subject-groups { display: grid; gap: 1.8rem; }
+.subject-groups section { scroll-margin-top: 1rem; }
 .related { border-left: 1px solid var(--line); padding-left: 1.45rem; }
 .related ul { list-style: none; padding: 0; margin: 0; }
 .related li { margin-bottom: .62rem; }
