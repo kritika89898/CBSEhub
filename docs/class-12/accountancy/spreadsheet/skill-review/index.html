@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Class 12 CBSE chapter resources and step-by-step worked solutions.">
+  <title>Spreadsheet · Skill Review | CBSE Study Hub</title>
+  <script src="../../../../assets/theme.js"></script>
+  <link rel="stylesheet" href="../../../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="wordmark" href="../../../../"><span class="book" aria-hidden="true"></span>CBSE Study Hub</a>
+      <button class="theme-control" type="button" hidden></button>
+    </div>
+  </header>
+  <nav class="subject-nav" aria-label="Class 12 subjects"><div class="wrap">
+    <a href="../../../../">Class 12</a><a href="../../../../class-12/mathematics/">Mathematics</a><a href="../../../../class-12/physics/">Physics</a><a href="../../../../class-12/chemistry/">Chemistry</a>
+  </div></nav>
+  <main id="main" class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../../../">Class 12</a><span aria-hidden="true">/</span><a href="../../">Accountancy</a><span aria-hidden="true">/</span><a href="../">Spreadsheet</a><span aria-hidden="true">/</span><span aria-current="page">Skill Review</span></nav>
+    <div class="reading-layout">
+      <aside class="reading-aside"><nav aria-label="In this chapter">
+        <h2>In this chapter</h2><a href="../">Chapter overview</a>
+        <a href="../multiple-choice-questions/">Multiple Choice Questions</a><a href="../review-questions/">Review Questions</a><a href="../skill-review/" aria-current="page">Skill Review</a>
+      </nav></aside>
+      <article class="worked">
+        <div class="exercise-heading"><section class="intro">
+          <p class="eyebrow">Spreadsheet</p><h1>Skill Review</h1>
+          <p class="lead">5 worked solutions · Class 12 Accountancy</p>
+        </section><button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button></div>
+        <p>The solutions follow the textbook’s question numbering.</p>
+        <nav class="question-nav" aria-label="Jump to question"><strong>Jump to question</strong><div><a href="#q1" aria-label="Question A">A</a><a href="#q2" aria-label="Question B">B</a><a href="#q3" aria-label="Question C">C</a><a href="#q4" aria-label="Question Sales worksheet">Sales worksheet</a><a href="#q5" aria-label="Question D">D</a></div></nav>
+        <section id="q1">
+<h2>Question 1. Average daily sales</h2>
+<p>Enter the seven figures in B2:B8. <code>=AVERAGE(B2:B8)</code> divides their total of ₹856.01 by 7 and gives <strong>₹122.29</strong> per day.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Counting days on a 360-day basis</h2>
+<p>Enter the current date in A2 using <code>=TODAY()</code> or the exercise’s <code>=NOW()</code>. Enter the next occurrence of the birthday in B2, including its year. Use <code>=DAYS360(A2,B2)</code> for the exercise’s 30-day-month convention. Subtract the dates for the actual calendar interval.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Building the weekly visit report</h2>
+<p>Use one row per visit, with Date, Day, Dealer, Address, Phone, Product, Response, Demand and Hours. Fill consecutive dates as a series and use <code>=TEXT(A2,"dddd")</code> for the day. Name the sheet Weekly Visit Report.</p><p>Build a pivot table with Month as filter, Product and Dealer as row fields and Sum of Hours as Values. Count visits with <code>COUNTA</code> on the dealer column and positive responses with <code>COUNTIF(G2:G100,"Positive")</code>. For distinct dealers, create a unique dealer list first.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Home-appliance sales and profit worksheet</h2>
+<p>Enter 30 dated mock sales rows with Customer, Product, Make, Quantity and Unit cost. Use permitted price bands for each category. Add Cost, Gross sales, Eligible discount and Net sales. Multiply quantity by cost, then apply the 17.25% markup to get gross sales. For a row whose customer/date combination meets the two-products rule, deduct 4.35% of gross sales. Allocate that discount proportionally across the eligible lines and avoid counting it twice.</p><p>Group by Product and Week or Month in a pivot table and sum Gross sales, Discount and Net sales. Profit is Net sales less Cost. For a ₹20,000 line before any discount, gross sales are ₹23,450; with the discount, net sales are ₹22,429.925 before currency rounding and profit is ₹2,429.925.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Tour revenue and expense comparison</h2>
+<p>Enter Revenue, Expense and Difference columns for each year and use Revenue minus Expense for each place. Set the numeric cells to currency format and use a red negative format. Apply high/low conditional formatting separately to revenue and expenses; centre the cells and apply the requested heading fonts.</p><div class="table-wrap"><table><caption>Revenue less expense, in ₹ lakh</caption><thead><tr><th scope="col">Place</th><th scope="col">2004</th><th scope="col">2005</th><th scope="col">2006</th><th scope="col">2007</th><th scope="col">2008</th></tr></thead><tbody><tr><th scope="row">Manali</th><td>68</td><td>111</td><td>12</td><td>−32</td><td>−88</td></tr><tr><th scope="row">Kashmir</th><td>111</td><td>68</td><td>−88</td><td>12</td><td>−32</td></tr><tr><th scope="row">Shillong</th><td>12</td><td>−32</td><td>68</td><td>111</td><td>223</td></tr><tr><th scope="row">Kerala</th><td>−32</td><td>−88</td><td>111</td><td>68</td><td>12</td></tr></tbody></table></div>
+</section>
+
+        <p class="edition">Exercise checked against the NCERT 2024–25 reprint.</p>
+        <p class="back-link"><a href="../">Back to Spreadsheet</a></p>
+      </article>
+    </div></main>
+  <footer class="site-footer"><div class="wrap">
+    <span>CBSE Study Hub</span>
+    <a href="https://ncert.nic.in/">Official NCERT website</a>
+    <a href="https://cbseacademic.nic.in/curriculum_2027.html">CBSE curriculum</a>
+  </div></footer>
+</body>
+</html>

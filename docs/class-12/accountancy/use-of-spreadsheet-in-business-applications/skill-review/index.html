@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Class 12 CBSE chapter resources and step-by-step worked solutions.">
+  <title>Use of Spreadsheet in Business Applications · Skill Review | CBSE Study Hub</title>
+  <script src="../../../../assets/theme.js"></script>
+  <link rel="stylesheet" href="../../../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="wordmark" href="../../../../"><span class="book" aria-hidden="true"></span>CBSE Study Hub</a>
+      <button class="theme-control" type="button" hidden></button>
+    </div>
+  </header>
+  <nav class="subject-nav" aria-label="Class 12 subjects"><div class="wrap">
+    <a href="../../../../">Class 12</a><a href="../../../../class-12/mathematics/">Mathematics</a><a href="../../../../class-12/physics/">Physics</a><a href="../../../../class-12/chemistry/">Chemistry</a>
+  </div></nav>
+  <main id="main" class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../../../">Class 12</a><span aria-hidden="true">/</span><a href="../../">Accountancy</a><span aria-hidden="true">/</span><a href="../">Use of Spreadsheet in Business Applications</a><span aria-hidden="true">/</span><span aria-current="page">Skill Review</span></nav>
+    <div class="reading-layout">
+      <aside class="reading-aside"><nav aria-label="In this chapter">
+        <h2>In this chapter</h2><a href="../">Chapter overview</a>
+        <a href="../multiple-choice-questions/">Multiple Choice Questions</a><a href="../review-questions/">Review Questions</a><a href="../skill-review/" aria-current="page">Skill Review</a>
+      </nav></aside>
+      <article class="worked">
+        <div class="exercise-heading"><section class="intro">
+          <p class="eyebrow">Use of Spreadsheet in Business Applications</p><h1>Skill Review</h1>
+          <p class="lead">7 worked solutions · Class 12 Accountancy</p>
+        </section><button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button></div>
+        <p>The solutions follow the textbook’s question numbering.</p>
+        <nav class="question-nav" aria-label="Jump to question"><strong>Jump to question</strong><div><a href="#q1" aria-label="Question 1">1</a><a href="#q2" aria-label="Question 2">2</a><a href="#q3" aria-label="Question 3">3</a><a href="#q4" aria-label="Question 4">4</a><a href="#q5" aria-label="Question 5">5</a><a href="#q6" aria-label="Question 6">6</a><a href="#q7" aria-label="Question 7">7</a></div></nav>
+        <section id="q1">
+<h2>Question 1. What goes wrong when payroll parameters move</h2>
+<p>When the formula is copied down, a relative reference advances one row. References to a common rate or threshold can then point to the next rate or a blank cell, giving inconsistent deductions and allowances. Keep the base pay reference relative and fix the policy cell. For example, copying <code>=E5*$F$3</code> down gives <code>=E6*$F$3</code>, while <code>=E5*F3</code> becomes <code>=E6*F4</code>.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Keeping the depreciation worksheet’s date fixed</h2>
+<p>The shared reference <code>$F$3</code> must stay fixed so every asset uses the same reporting position. When a formula containing <code>F3</code> in one asset row is copied down to the next, it points to <code>F4</code>; another copy points to <code>F5</code>. With the absolute reference both use <code>$F$3</code>. The displayed correct depreciation amounts for the two assets in Figure 3.8(b) are ₹231,882.75 and ₹19,433.37. A wrong reference may point to a blank, label or another date, so there is no single incorrect numeric result to assume.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Attendance for 25 students over ten months</h2>
+<p>Use one row per student per month, with enrolment ID, month, days held and days present. Monthly attendance is Present ÷ Held, formatted as a percentage. Summarise by student and month with a pivot table or <code>SUMIFS</code>. Overall attendance is total days present divided by total days held, so months with more teaching days receive their proper weight.</p><p>For a student present 18 of 20 days and 21 of 22 days in two months, the overall result is 39/42 = 92.86%.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. A timetable with use totals</h2>
+<p>Record each session’s date, start and finish times, subject, session type and teacher in a separate row. Use <code>COUNTIFS</code> by subject and type to total lectures, tutorials and practicals. Compute hours as <code>24*(Finish-Start)</code> for same-day sessions, and use <code>SUMIF</code> on the teacher field to total each teacher’s hours. Compare these totals against the allocations and flag any mismatch.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Checking two extra records for each worksheet</h2>
+<p>Copy the original formula pattern to the added rows. In a payroll sheet, enter two new employee salaries and compare deductions against manual calculations. In either depreciation layout, add two assets and check the amount against the chosen method. In a repayment schedule, add two periods and confirm opening balance minus principal equals closing balance. Use separate test inputs for each sheet, including one boundary case such as a partial first year.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Payroll with the specified percentages</h2>
+<p>Put Basic Salary in C, DA in D, HRA in E, PF in F, Gross in G, Tax in H and Net in I. In row 2, use <code>=C2*37.5%</code>, <code>=C2*22.5%</code>, <code>=C2*12%</code>, <code>=SUM(C2:E2)</code>, <code>=G2*20%</code> and <code>=G2-SUM(F2,H2)</code>. Copy down to row 51, then apply <code>SUM</code>, <code>AVERAGE</code>, <code>MAX</code> and <code>MIN</code> to I2:I51 for net salary.</p><p>For basic salary ₹20,000, DA is ₹7,500, HRA ₹4,500, PF ₹2,400, gross ₹32,000, tax ₹6,400 and net <strong>₹23,200</strong>.</p>
+</section>
+
+<section id="q7">
+<h2>Question 7. Solving for the loan period</h2>
+<p>Keep principal, periodic rate and target payment in separate cells. Put a trial period count in another cell and calculate <code>=-PMT(rate,trial_periods,principal)</code> assuming end-of-period payments. Use Goal Seek to set that formula to the target payment by varying the period count. For an equivalent direct calculation, use <code>=NPER(rate,-target_payment,principal)</code>.</p><p>If the result is fractional and the loan calls for whole periods, round up the payment count and compute the smaller final instalment in the schedule.</p>
+</section>
+
+        <p class="edition">Exercise checked against the NCERT 2026-27 reprint.</p>
+        <p class="back-link"><a href="../">Back to Use of Spreadsheet in Business Applications</a></p>
+      </article>
+    </div></main>
+  <footer class="site-footer"><div class="wrap">
+    <span>CBSE Study Hub</span>
+    <a href="https://ncert.nic.in/">Official NCERT website</a>
+    <a href="https://cbseacademic.nic.in/curriculum_2027.html">CBSE curriculum</a>
+  </div></footer>
+</body>
+</html>

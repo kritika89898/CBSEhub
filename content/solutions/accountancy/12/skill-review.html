@@ -1,0 +1,24 @@
+<section id="q1">
+<h2>Question 1. Average daily sales</h2>
+<p>Enter the seven figures in B2:B8. <code>=AVERAGE(B2:B8)</code> divides their total of ₹856.01 by 7 and gives <strong>₹122.29</strong> per day.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Counting days on a 360-day basis</h2>
+<p>Enter the current date in A2 using <code>=TODAY()</code> or the exercise’s <code>=NOW()</code>. Enter the next occurrence of the birthday in B2, including its year. Use <code>=DAYS360(A2,B2)</code> for the exercise’s 30-day-month convention. Subtract the dates for the actual calendar interval.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Building the weekly visit report</h2>
+<p>Use one row per visit, with Date, Day, Dealer, Address, Phone, Product, Response, Demand and Hours. Fill consecutive dates as a series and use <code>=TEXT(A2,"dddd")</code> for the day. Name the sheet Weekly Visit Report.</p><p>Build a pivot table with Month as filter, Product and Dealer as row fields and Sum of Hours as Values. Count visits with <code>COUNTA</code> on the dealer column and positive responses with <code>COUNTIF(G2:G100,"Positive")</code>. For distinct dealers, create a unique dealer list first.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Home-appliance sales and profit worksheet</h2>
+<p>Enter 30 dated mock sales rows with Customer, Product, Make, Quantity and Unit cost. Use permitted price bands for each category. Add Cost, Gross sales, Eligible discount and Net sales. Multiply quantity by cost, then apply the 17.25% markup to get gross sales. For a row whose customer/date combination meets the two-products rule, deduct 4.35% of gross sales. Allocate that discount proportionally across the eligible lines and avoid counting it twice.</p><p>Group by Product and Week or Month in a pivot table and sum Gross sales, Discount and Net sales. Profit is Net sales less Cost. For a ₹20,000 line before any discount, gross sales are ₹23,450; with the discount, net sales are ₹22,429.925 before currency rounding and profit is ₹2,429.925.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Tour revenue and expense comparison</h2>
+<p>Enter Revenue, Expense and Difference columns for each year and use Revenue minus Expense for each place. Set the numeric cells to currency format and use a red negative format. Apply high/low conditional formatting separately to revenue and expenses; centre the cells and apply the requested heading fonts.</p><div class="table-wrap"><table><caption>Revenue less expense, in ₹ lakh</caption><thead><tr><th scope="col">Place</th><th scope="col">2004</th><th scope="col">2005</th><th scope="col">2006</th><th scope="col">2007</th><th scope="col">2008</th></tr></thead><tbody><tr><th scope="row">Manali</th><td>68</td><td>111</td><td>12</td><td>−32</td><td>−88</td></tr><tr><th scope="row">Kashmir</th><td>111</td><td>68</td><td>−88</td><td>12</td><td>−32</td></tr><tr><th scope="row">Shillong</th><td>12</td><td>−32</td><td>68</td><td>111</td><td>223</td></tr><tr><th scope="row">Kerala</th><td>−32</td><td>−88</td><td>111</td><td>68</td><td>12</td></tr></tbody></table></div>
+</section>

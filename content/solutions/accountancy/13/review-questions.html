@@ -1,0 +1,39 @@
+<section id="q1">
+<h2>Question 1. Present value</h2>
+<p>PV is what future cash flows are worth now at a stated discount rate. For one amount, present value equals the future amount divided by the compound growth factor.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Future value</h2>
+<p>FV calculates what a lump sum or a series of payments grows to by a given date. Supply a rate per period, number of periods, and any regular payment or upfront investment.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. The DB function</h2>
+<code>DB(cost,salvage,life,period,[month])</code> returns fixed-declining-balance depreciation for one period, optionally allowing a short first year.
+</section>
+
+<section id="q4">
+<h2>Question 4. A two-year future value</h2>
+<p>Compound the investment twice at 10%. ₹1,000 × 1.10 × 1.10 = <strong>₹1,210</strong>. In Excel, use <code>=FV(10%,2,0,-1000)</code>.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Discounting ₹1,000 for three years</h2>
+<p>The exercise omits the discount rate. In general the present value is ₹1,000/(1 + r)³ for annual rate r. If the previous question’s 10% rate is carried forward, this is <strong>₹751.31</strong>, or <code>=PV(10%,3,0,-1000)</code>.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Straight line and written-down value</h2>
+<p>Straight-line depreciation is normally a constant annual amount using cost less salvage value divided by useful life. Written-down-value depreciation applies a rate to a declining opening book value, so the depreciation amount usually falls over time.</p>
+</section>
+
+<section id="q7">
+<h2>Question 7. Computing both depreciation methods</h2>
+<p>Use <code>SLN(cost,salvage,life)</code> for straight-line annual depreciation and <code>DB(cost,salvage,life,period,[month])</code> for fixed-declining-balance depreciation. For cost ₹50,000, salvage ₹5,000 and five years, the straight-line amount is ₹9,000 per full year.</p>
+</section>
+
+<section id="q8">
+<h2>Question 8. When a reference should move</h2>
+<p>Use a relative address for a row’s variable information, such as that employee’s basic salary. Use an absolute address for a shared rate or policy input, so copying the calculation keeps pointing to the same cell.</p>
+</section>

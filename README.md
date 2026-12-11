@@ -1,6 +1,6 @@
 # CBSE Study Hub
 
-A static Class 12 subject directory with official CBSE resources and original revision notes, worked exercises, and past-paper solutions for Mathematics, Physics, and Chemistry.
+A static Class 12 subject directory with official CBSE resources. Mathematics, Physics, Chemistry, Accountancy, Business Studies, and Economics have chapter notes and worked exercises. The past-paper archive includes worked Mathematics, Physics, and Chemistry papers.
 
 Run `python build.py` to regenerate the pages in `docs/`. Open `docs/index.html` through a static HTTP server so directory links and saved theme preferences work across pages.
 
@@ -8,7 +8,7 @@ GitHub Pages serves `/docs` on the `main` branch. Each chapter page links to the
 
 Each chapter in `content/class-12-*.json` lists its textbook exercise groups. A reviewed exercise lives in `content/solutions/<subject>/<chapter-number>/<exercise-id>.html`. Set its verified question count in the catalog before adding the fragment. The build checks that one page contains every answer in sequence and shows unpublished exercises as in preparation.
 
-Add subjects and their official syllabus, sample paper and marking scheme links in `content/class-12-subjects.json`. The directory and subject resource pages use those records.
+Add subjects and their official syllabus, sample paper and marking scheme links in `content/class-12-subjects.json`. Add a matching chapter catalog to publish chapter pages for a subject. A chapter may use `book` and `bookChapter` to group chapters by book and show the numbering printed in it.
 
 Chapter notes live in `content/notes/<subject>/<chapter-number>.html`. The paper archive reads `content/class-12-past-papers.json`. A worked paper uses a numbered HTML fragment in `content/paper-solutions/<subject>/<year>-<paper-code>.html`, with slashes in the paper code replaced by hyphens.
 

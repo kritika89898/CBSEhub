@@ -663,7 +663,23 @@
       "textbookPdf": "https://ncert.nic.in/textbook/pdf/leca101.pdf",
       "indexedReprint": "2026-27",
       "pathway": "Alternative Part B · Computerised Accounting",
-      "exercises": []
+      "exercises": [
+        {
+          "id": "multiple-choice-questions",
+          "title": "Multiple Choice Questions",
+          "questionCount": 12
+        },
+        {
+          "id": "review-questions",
+          "title": "Review Questions",
+          "questionCount": 12
+        },
+        {
+          "id": "skill-review",
+          "title": "Skill Review",
+          "questionCount": 2
+        }
+      ]
     },
     {
       "number": 12,
@@ -671,9 +687,35 @@
       "bookChapter": 2,
       "title": "Spreadsheet",
       "textbookPdf": "https://ncert.nic.in/textbook/pdf/leca102.pdf",
-      "indexedReprint": "2026-27",
+      "indexedReprint": "2024–25",
       "pathway": "Alternative Part B · Computerised Accounting",
-      "exercises": []
+      "exercises": [
+        {
+          "id": "multiple-choice-questions",
+          "title": "Multiple Choice Questions",
+          "questionCount": 15,
+          "solutionReprint": "2024–25"
+        },
+        {
+          "id": "review-questions",
+          "title": "Review Questions",
+          "questionCount": 19,
+          "solutionReprint": "2024–25"
+        },
+        {
+          "id": "skill-review",
+          "title": "Skill Review",
+          "questionCount": 5,
+          "questionIds": [
+            "A",
+            "B",
+            "C",
+            "Sales worksheet",
+            "D"
+          ],
+          "solutionReprint": "2024–25"
+        }
+      ]
     },
     {
       "number": 13,
@@ -683,7 +725,23 @@
       "textbookPdf": "https://ncert.nic.in/textbook/pdf/leca103.pdf",
       "indexedReprint": "2026-27",
       "pathway": "Alternative Part B · Computerised Accounting",
-      "exercises": []
+      "exercises": [
+        {
+          "id": "multiple-choice-questions",
+          "title": "Multiple Choice Questions",
+          "questionCount": 7
+        },
+        {
+          "id": "review-questions",
+          "title": "Review Questions",
+          "questionCount": 8
+        },
+        {
+          "id": "skill-review",
+          "title": "Skill Review",
+          "questionCount": 7
+        }
+      ]
     },
     {
       "number": 14,
@@ -693,7 +751,32 @@
       "textbookPdf": "https://ncert.nic.in/textbook/pdf/leca104.pdf",
       "indexedReprint": "2026-27",
       "pathway": "Alternative Part B · Computerised Accounting",
-      "exercises": []
+      "exercises": [
+        {
+          "id": "multiple-choice-questions",
+          "title": "Multiple Choice Questions",
+          "questionCount": 15
+        },
+        {
+          "id": "review-questions",
+          "title": "Review Questions",
+          "questionCount": 10
+        },
+        {
+          "id": "skill-review",
+          "title": "Skill Review",
+          "questionCount": 7,
+          "questionIds": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ]
+        }
+      ]
     }
   ]
 }
