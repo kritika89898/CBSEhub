@@ -1,0 +1,699 @@
+{
+  "chapterScope": "Part A is common. For Part B, choose Financial Statement Analysis or Computerised Accounting as prescribed by your school. Some NCERT questions in the debentures chapter cover redemption procedure beyond the CBSE 2026–27 theory scope.",
+  "chapters": [
+    {
+      "number": 1,
+      "book": "Part I · Partnership Accounts",
+      "bookChapter": 1,
+      "title": "Accounting for Partnership: Basic Concepts",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leac101.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "short-answer-questions",
+          "title": "Short Answer Questions",
+          "questionCount": 7,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ]
+        },
+        {
+          "id": "long-answer-questions",
+          "title": "Long Answer Questions",
+          "questionCount": 5,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "numerical-questions",
+          "title": "Numerical Questions",
+          "questionCount": 43,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "43"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "book": "Part I · Partnership Accounts",
+      "bookChapter": 2,
+      "title": "Reconstitution of a Partnership Firm – Admission of a Partner",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leac102.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "short-answer-questions",
+          "title": "Short Answer Questions",
+          "questionCount": 6,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "id": "long-answer-questions",
+          "title": "Long Answer Questions",
+          "questionCount": 8,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "id": "numerical-questions",
+          "title": "Numerical Questions",
+          "questionCount": 35,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "book": "Part I · Partnership Accounts",
+      "bookChapter": 3,
+      "title": "Reconstitution of a Partnership Firm – Retirement/Death of a Partner",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leac103.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "short-answer-questions",
+          "title": "Short Answer Questions",
+          "questionCount": 5,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "long-answer-questions",
+          "title": "Long Answer Questions",
+          "questionCount": 4,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "id": "numerical-questions",
+          "title": "Numerical Questions",
+          "questionCount": 14,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "book": "Part I · Partnership Accounts",
+      "bookChapter": 4,
+      "title": "Dissolution of Partnership Firm",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leac104.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "short-answer-questions",
+          "title": "Short Answer Questions",
+          "questionCount": 6,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "id": "long-answer-questions",
+          "title": "Long Answer Questions",
+          "questionCount": 4,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "id": "numerical-questions",
+          "title": "Numerical Questions",
+          "questionCount": 20,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "book": "Part II · Company Accounts and Analysis of Financial Statements",
+      "bookChapter": 1,
+      "title": "Accounting for Share Capital",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leac201.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "short-answer-questions",
+          "title": "Short Answer Questions",
+          "questionCount": 8,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "id": "long-answer-questions",
+          "title": "Long Answer Questions",
+          "questionCount": 10,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "id": "numerical-questions",
+          "title": "Numerical Questions",
+          "questionCount": 24,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "book": "Part II · Company Accounts and Analysis of Financial Statements",
+      "bookChapter": 2,
+      "title": "Issue and Redemption of Debentures",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leac202.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "short-answer-questions",
+          "title": "Short Answer Questions",
+          "questionCount": 17,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17"
+          ]
+        },
+        {
+          "id": "long-answer-questions",
+          "title": "Long Answer Questions",
+          "questionCount": 9,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "id": "numerical-questions",
+          "title": "Numerical Questions",
+          "questionCount": 23,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "book": "Part II · Company Accounts and Analysis of Financial Statements",
+      "bookChapter": 3,
+      "title": "Financial Statements of a Company",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leac203.pdf",
+      "indexedReprint": "2026-27",
+      "pathway": "Part B · Financial Statement Analysis",
+      "exercises": [
+        {
+          "id": "short-answer-questions",
+          "title": "Short Answer Questions",
+          "questionCount": 5,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "long-answer-questions",
+          "title": "Long Answer Questions",
+          "questionCount": 8,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "id": "numerical-questions",
+          "title": "Numerical Questions",
+          "questionCount": 7,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "book": "Part II · Company Accounts and Analysis of Financial Statements",
+      "bookChapter": 4,
+      "title": "Analysis of Financial Statements",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leac204.pdf",
+      "indexedReprint": "2026-27",
+      "pathway": "Part B · Financial Statement Analysis",
+      "exercises": [
+        {
+          "id": "short-answer-questions",
+          "title": "Short Answer Questions",
+          "questionCount": 6,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "id": "long-answer-questions",
+          "title": "Long Answer Questions",
+          "questionCount": 5,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "numerical-questions",
+          "title": "Numerical Questions",
+          "questionCount": 6,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "book": "Part II · Company Accounts and Analysis of Financial Statements",
+      "bookChapter": 5,
+      "title": "Accounting Ratios",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leac205.pdf",
+      "indexedReprint": "2026-27",
+      "pathway": "Part B · Financial Statement Analysis",
+      "exercises": [
+        {
+          "id": "short-answer-questions",
+          "title": "Short Answer Questions",
+          "questionCount": 5,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "long-answer-questions",
+          "title": "Long Answer Questions",
+          "questionCount": 4,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "id": "numerical-questions",
+          "title": "Numerical Questions",
+          "questionCount": 22,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "book": "Part II · Company Accounts and Analysis of Financial Statements",
+      "bookChapter": 6,
+      "title": "Cash Flow Statement",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leac206.pdf",
+      "indexedReprint": "2026-27",
+      "pathway": "Part B · Financial Statement Analysis",
+      "exercises": [
+        {
+          "id": "short-answer-questions",
+          "title": "Short Answer Questions",
+          "questionCount": 8,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "id": "long-answer-questions",
+          "title": "Long Answer Questions",
+          "questionCount": 4,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "id": "numerical-questions",
+          "title": "Numerical Questions",
+          "questionCount": 12,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "book": "Computerised Accounting System",
+      "bookChapter": 1,
+      "title": "Overview of Computerised Accounting System",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leca101.pdf",
+      "indexedReprint": "2026-27",
+      "pathway": "Alternative Part B · Computerised Accounting",
+      "exercises": []
+    },
+    {
+      "number": 12,
+      "book": "Computerised Accounting System",
+      "bookChapter": 2,
+      "title": "Spreadsheet",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leca102.pdf",
+      "indexedReprint": "2026-27",
+      "pathway": "Alternative Part B · Computerised Accounting",
+      "exercises": []
+    },
+    {
+      "number": 13,
+      "book": "Computerised Accounting System",
+      "bookChapter": 3,
+      "title": "Use of Spreadsheet in Business Applications",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leca103.pdf",
+      "indexedReprint": "2026-27",
+      "pathway": "Alternative Part B · Computerised Accounting",
+      "exercises": []
+    },
+    {
+      "number": 14,
+      "book": "Computerised Accounting System",
+      "bookChapter": 4,
+      "title": "Graphs and Charts for Business Data",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leca104.pdf",
+      "indexedReprint": "2026-27",
+      "pathway": "Alternative Part B · Computerised Accounting",
+      "exercises": []
+    }
+  ]
+}

@@ -1,0 +1,456 @@
+{
+  "chapters": [
+    {
+      "number": 1,
+      "book": "Introductory Macroeconomics",
+      "bookChapter": 1,
+      "title": "Introduction",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leec101.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 4,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "book": "Introductory Macroeconomics",
+      "bookChapter": 2,
+      "title": "National Income Accounting",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leec102.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 12,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "book": "Introductory Macroeconomics",
+      "bookChapter": 3,
+      "title": "Money and Banking",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leec103.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 11,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "book": "Introductory Macroeconomics",
+      "bookChapter": 4,
+      "title": "Determination of Income and Employment",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leec104.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 6,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "book": "Introductory Macroeconomics",
+      "bookChapter": 5,
+      "title": "Government Budget and the Economy",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leec105.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 15,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "book": "Introductory Macroeconomics",
+      "bookChapter": 6,
+      "title": "Open Economy Macroeconomics",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leec106.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 19,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "book": "Indian Economic Development",
+      "bookChapter": 1,
+      "title": "Indian Economy on the Eve of Independence",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/keec101.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 16,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "book": "Indian Economic Development",
+      "bookChapter": 2,
+      "title": "Indian Economy 1950–1990",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/keec102.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 19,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "book": "Indian Economic Development",
+      "bookChapter": 3,
+      "title": "Liberalisation, Privatisation and Globalisation: An Appraisal",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/keec103.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 16,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "book": "Indian Economic Development",
+      "bookChapter": 4,
+      "title": "Human Capital Formation in India",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/keec104.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 20,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "book": "Indian Economic Development",
+      "bookChapter": 5,
+      "title": "Rural Development",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/keec105.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 18,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "book": "Indian Economic Development",
+      "bookChapter": 6,
+      "title": "Employment: Growth, Informalisation and Other Issues",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/keec106.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 22,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "book": "Indian Economic Development",
+      "bookChapter": 7,
+      "title": "Environment and Sustainable Development",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/keec107.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 19,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "book": "Indian Economic Development",
+      "bookChapter": 8,
+      "title": "Comparative Development Experiences of India and Its Neighbours",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/keec108.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 17,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17"
+          ]
+        }
+      ]
+    }
+  ]
+}

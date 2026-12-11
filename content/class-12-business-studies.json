@@ -1,0 +1,418 @@
+{
+  "chapters": [
+    {
+      "number": 1,
+      "book": "Principles and Functions of Management",
+      "bookChapter": 1,
+      "title": "Nature and Significance of Management",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebs101.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 17,
+          "questionIds": [
+            "Very short 1",
+            "Very short 2",
+            "Very short 3",
+            "Very short 4",
+            "Very short 5",
+            "Short 1",
+            "Short 2",
+            "Short 3",
+            "Short 4",
+            "Short 5",
+            "Short 6",
+            "Long 1",
+            "Long 2",
+            "Long 3",
+            "Long 4",
+            "Long 5",
+            "Long 6"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "book": "Principles and Functions of Management",
+      "bookChapter": 2,
+      "title": "Principles of Management",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebs102.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 20,
+          "questionIds": [
+            "Very short 1",
+            "Very short 2",
+            "Very short 3",
+            "Very short 4",
+            "Very short 5",
+            "Very short 6",
+            "Short 1",
+            "Short 2",
+            "Short 3",
+            "Short 4",
+            "Short 5",
+            "Short 6",
+            "Long 1",
+            "Long 2 (Fayol)",
+            "Long 2 (Foremanship)",
+            "Long 3",
+            "Long 4",
+            "Long 5",
+            "Long 6",
+            "Long 7"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "book": "Principles and Functions of Management",
+      "bookChapter": 3,
+      "title": "Business Environment",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebs103.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 14,
+          "questionIds": [
+            "Very short 1",
+            "Very short 2",
+            "Very short 3",
+            "Very short 4",
+            "Very short 5",
+            "Short 1",
+            "Short 2",
+            "Short 3",
+            "Short 4",
+            "Long 1",
+            "Long 2",
+            "Long 3",
+            "Long 4",
+            "Long 5"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "book": "Principles and Functions of Management",
+      "bookChapter": 4,
+      "title": "Planning",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebs104.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 14,
+          "questionIds": [
+            "Very short 1",
+            "Very short 2",
+            "Very short 3",
+            "Very short 4",
+            "Very short 5",
+            "Short 1",
+            "Short 2",
+            "Short 3",
+            "Short 4",
+            "Short 5",
+            "Short 6",
+            "Long 1",
+            "Long 2",
+            "Long 3"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "book": "Principles and Functions of Management",
+      "bookChapter": 5,
+      "title": "Organising",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebs105.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 20,
+          "questionIds": [
+            "Very short 1",
+            "Very short 2",
+            "Very short 3",
+            "Very short 4",
+            "Very short 5",
+            "Short 1",
+            "Short 2",
+            "Short 3",
+            "Short 4",
+            "Short 5",
+            "Short 6",
+            "Short 7",
+            "Long 1",
+            "Long 2",
+            "Long 3",
+            "Long 4",
+            "Long 5",
+            "Long 6",
+            "Long 7",
+            "Long 8"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "book": "Principles and Functions of Management",
+      "bookChapter": 6,
+      "title": "Staffing",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebs106.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 18,
+          "questionIds": [
+            "Very short 1",
+            "Very short 2",
+            "Very short 3",
+            "Very short 4",
+            "Very short 5",
+            "Short 1",
+            "Short 2",
+            "Short 3",
+            "Short 4",
+            "Short 5",
+            "Short 6",
+            "Long 1",
+            "Long 2",
+            "Long 3",
+            "Long 4",
+            "Long 5",
+            "Long 6",
+            "Long 7"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "book": "Principles and Functions of Management",
+      "bookChapter": 7,
+      "title": "Directing",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebs107.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 14,
+          "questionIds": [
+            "Very short 1",
+            "Very short 2",
+            "Very short 3",
+            "Very short 4",
+            "Short 1",
+            "Short 2",
+            "Short 3",
+            "Short 4",
+            "Short 5",
+            "Short 6",
+            "Long 1",
+            "Long 2",
+            "Long 3",
+            "Long 4"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "book": "Principles and Functions of Management",
+      "bookChapter": 8,
+      "title": "Controlling",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebs108.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 15,
+          "questionIds": [
+            "Very short 1",
+            "Very short 2",
+            "Very short 3",
+            "Very short 4",
+            "Very short 5",
+            "Short 1",
+            "Short 2",
+            "Short 3",
+            "Short 4",
+            "Long 1",
+            "Long 2",
+            "Long 3",
+            "Long 4",
+            "Long 5",
+            "Long 6"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "book": "Business Finance and Marketing",
+      "bookChapter": 9,
+      "title": "Financial Management",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebs201.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 18,
+          "questionIds": [
+            "Very short 1",
+            "Very short 2",
+            "Very short 3",
+            "Very short 4",
+            "Very short 5",
+            "Short 1",
+            "Short 2",
+            "Short 3",
+            "Short 4",
+            "Short 5",
+            "Short 6",
+            "Short 7",
+            "Long 1",
+            "Long 2",
+            "Long 3",
+            "Long 4",
+            "Long 5",
+            "Long 6"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "book": "CBSE supplementary study material",
+      "bookChapter": 10,
+      "title": "Financial Markets",
+      "textbookPdf": "https://cbseacademic.nic.in/web_material/publication/BusinessStudiesXII_Chapter10_2023.pdf",
+      "resourceLabel": "CBSE Financial Markets study material (PDF)",
+      "exercises": [
+        {
+          "id": "cbse-exercise",
+          "title": "CBSE study-material exercise",
+          "questionCount": 17,
+          "questionIds": [
+            "Very short 1",
+            "Very short 2",
+            "Very short 3",
+            "Very short 4",
+            "Very short 5",
+            "Short 1",
+            "Short 2",
+            "Short 3",
+            "Short 4",
+            "Short 5",
+            "Short 6",
+            "Short 7",
+            "Long 1",
+            "Long 2",
+            "Long 3",
+            "Long 4",
+            "Long 5"
+          ]
+        }
+      ],
+      "chapterLabel": "Unit"
+    },
+    {
+      "number": 11,
+      "book": "Business Finance and Marketing",
+      "bookChapter": 10,
+      "title": "Marketing",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebs202.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 26,
+          "questionIds": [
+            "Very short 1",
+            "Very short 2",
+            "Very short 3",
+            "Very short 4",
+            "Very short 5",
+            "Very short 6",
+            "Short 1",
+            "Short 2",
+            "Short 3",
+            "Short 4",
+            "Short 5",
+            "Short 6",
+            "Short 7",
+            "Short 8",
+            "Short 9",
+            "Short 10",
+            "Short 11",
+            "Short 12",
+            "Long 1",
+            "Long 2",
+            "Long 3",
+            "Long 4",
+            "Long 5",
+            "Long 6",
+            "Long 7",
+            "Long 8"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "book": "Business Finance and Marketing",
+      "bookChapter": 11,
+      "title": "Consumer Protection",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebs203.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 16,
+          "questionIds": [
+            "Very short 1",
+            "Very short 2",
+            "Very short 3",
+            "Very short 4",
+            "Very short 5",
+            "Short 1",
+            "Short 2",
+            "Short 3",
+            "Short 4",
+            "Short 5",
+            "Long 1",
+            "Long 2",
+            "Long 3",
+            "Long 4",
+            "Long 5",
+            "Long 6"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<section>
+<h2>Build a model in cells</h2>
+<p>A workbook contains worksheets. Enter inputs in cells and calculations as formulas beginning with an equals sign. A range such as B2:B12 selects consecutive cells. Relative references move with copied formulas, absolute references such as $E$1 stay fixed, and mixed references lock either row or column.</p>
+</section>
+
+<section>
+<h2>Common functions</h2>
+<p>SUM totals amounts; AVERAGE finds the mean; COUNT counts numbers; IF chooses one output according to a condition. Sort a whole record range to keep values attached to their labels. Use filters to view only qualifying rows. Use validation to encourage valid input and formatting to communicate date, percentage or currency values without changing underlying numbers.</p>
+</section>
+
+<section>
+<h2>Worked example</h2>
+<p>For a price column B, quantity C and an assumed tax rate in F1, row 2 can use <code>=B2*C2*(1+$F$1)</code>. Copying to row 3 changes B2 and C2 to B3 and C3 while the rate remains fixed. To sum all calculated values from D2 through D12, enter <code>=SUM(D2:D12)</code>.</p>
+</section>
+
+<section>
+<h2>Common mistakes</h2>
+<p>Formatting text as currency does not convert it into a usable numeric amount. Anchor a shared rate before copying formulas. Avoid sorting just one column when each row belongs together.</p>
+</section>
