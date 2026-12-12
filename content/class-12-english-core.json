@@ -1,0 +1,774 @@
+{
+  "chapterScope": "2026–27 CBSE textbook coverage for Flamingo and Vistas.",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "The Last Lesson",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lefl101.pdf",
+      "book": "Flamingo · Prose",
+      "bookChapter": 1,
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "words-in-context",
+          "title": "Words in context",
+          "questionCount": 6
+        },
+        {
+          "id": "think-as-you-read-1",
+          "title": "Think as you read · First set",
+          "questionCount": 3
+        },
+        {
+          "id": "think-as-you-read-2",
+          "title": "Think as you read · Second set",
+          "questionCount": 2
+        },
+        {
+          "id": "understanding-the-text",
+          "title": "Understanding the text",
+          "questionCount": 2
+        },
+        {
+          "id": "talking-about-the-text",
+          "title": "Talking about the text",
+          "questionCount": 3
+        },
+        {
+          "id": "working-with-words",
+          "title": "Working with words",
+          "questionCount": 2
+        },
+        {
+          "id": "noticing-form",
+          "title": "Noticing form",
+          "questionCount": 1
+        },
+        {
+          "id": "writing",
+          "title": "Writing",
+          "questionCount": 3
+        },
+        {
+          "id": "things-to-do",
+          "title": "Things to do",
+          "questionCount": 2
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Lost Spring",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lefl102.pdf",
+      "book": "Flamingo · Prose",
+      "bookChapter": 2,
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "words-in-context",
+          "title": "Words in context",
+          "questionCount": 6
+        },
+        {
+          "id": "think-as-you-read-1",
+          "title": "Think as you read · Saheb",
+          "questionCount": 3
+        },
+        {
+          "id": "think-as-you-read-2",
+          "title": "Think as you read · Mukesh",
+          "questionCount": 3
+        },
+        {
+          "id": "understanding-the-text",
+          "title": "Understanding the text",
+          "questionCount": 3
+        },
+        {
+          "id": "talking-about-the-text",
+          "title": "Talking about the text",
+          "questionCount": 3
+        },
+        {
+          "id": "thinking-about-language",
+          "title": "Thinking about language",
+          "questionCount": 11
+        },
+        {
+          "id": "things-to-do",
+          "title": "Things to do",
+          "questionCount": 1
+        },
+        {
+          "id": "writing",
+          "title": "Writing · Interview report",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Deep Water",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lefl103.pdf",
+      "book": "Flamingo · Prose",
+      "bookChapter": 3,
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "words-in-context",
+          "title": "Words in context",
+          "questionCount": 8
+        },
+        {
+          "id": "think-as-you-read-1",
+          "title": "Think as you read · First set",
+          "questionCount": 3
+        },
+        {
+          "id": "think-as-you-read-2",
+          "title": "Think as you read · Second set",
+          "questionCount": 3
+        },
+        {
+          "id": "understanding-the-text",
+          "title": "Understanding the text",
+          "questionCount": 3
+        },
+        {
+          "id": "talking-about-the-text",
+          "title": "Talking about the text",
+          "questionCount": 2
+        },
+        {
+          "id": "thinking-about-language",
+          "title": "Thinking about language",
+          "questionCount": 1
+        },
+        {
+          "id": "writing",
+          "title": "Writing",
+          "questionCount": 2
+        },
+        {
+          "id": "things-to-do",
+          "title": "Things to do",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "The Rattrap",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lefl104.pdf",
+      "book": "Flamingo · Prose",
+      "bookChapter": 4,
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "words-in-context",
+          "title": "Words in context",
+          "questionCount": 9
+        },
+        {
+          "id": "think-as-you-read-1",
+          "title": "Think as you read · The crofter",
+          "questionCount": 6
+        },
+        {
+          "id": "think-as-you-read-2",
+          "title": "Think as you read · The forest and the ironworks",
+          "questionCount": 3
+        },
+        {
+          "id": "think-as-you-read-3",
+          "title": "Think as you read · At the manor",
+          "questionCount": 5
+        },
+        {
+          "id": "think-as-you-read-4",
+          "title": "Think as you read · The gift",
+          "questionCount": 2
+        },
+        {
+          "id": "understanding-the-text",
+          "title": "Understanding the text",
+          "questionCount": 6
+        },
+        {
+          "id": "talking-about-the-text",
+          "title": "Talking about the text",
+          "questionCount": 4
+        },
+        {
+          "id": "working-with-words",
+          "title": "Working with words",
+          "questionCount": 2
+        },
+        {
+          "id": "noticing-form",
+          "title": "Noticing form",
+          "questionCount": 1
+        },
+        {
+          "id": "thinking-about-language",
+          "title": "Thinking about language",
+          "questionCount": 3
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Indigo",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lefl105.pdf",
+      "book": "Flamingo · Prose",
+      "bookChapter": 5,
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "words-in-context",
+          "title": "Words in context",
+          "questionCount": 4
+        },
+        {
+          "id": "think-as-you-read-1",
+          "title": "Think as you read · Rajkumar Shukla",
+          "questionCount": 3
+        },
+        {
+          "id": "think-as-you-read-2",
+          "title": "Think as you read · The rent arrangements",
+          "questionCount": 2
+        },
+        {
+          "id": "think-as-you-read-3",
+          "title": "Think as you read · Civil disobedience",
+          "questionCount": 1
+        },
+        {
+          "id": "think-as-you-read-4",
+          "title": "Think as you read · Settlement and change",
+          "questionCount": 2
+        },
+        {
+          "id": "understanding-the-text",
+          "title": "Understanding the text",
+          "questionCount": 4
+        },
+        {
+          "id": "talking-about-the-text",
+          "title": "Talking about the text",
+          "questionCount": 2
+        },
+        {
+          "id": "working-with-words",
+          "title": "Working with words",
+          "questionCount": 2
+        },
+        {
+          "id": "thinking-about-language",
+          "title": "Thinking about language",
+          "questionCount": 2
+        },
+        {
+          "id": "things-to-do",
+          "title": "Things to do",
+          "questionCount": 4
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Poets and Pancakes",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lefl106.pdf",
+      "book": "Flamingo · Prose",
+      "bookChapter": 6,
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "words-in-context",
+          "title": "Words in context",
+          "questionCount": 7
+        },
+        {
+          "id": "think-as-you-read-1",
+          "title": "Think as you read · The make-up department",
+          "questionCount": 4
+        },
+        {
+          "id": "think-as-you-read-2",
+          "title": "Think as you read · Visitors to Gemini",
+          "questionCount": 6
+        },
+        {
+          "id": "think-as-you-read-3",
+          "title": "Think as you read · The English poet",
+          "questionCount": 3
+        },
+        {
+          "id": "understanding-the-text",
+          "title": "Understanding the text",
+          "questionCount": 4
+        },
+        {
+          "id": "talking-about-the-text",
+          "title": "Talking about the text",
+          "questionCount": 3
+        },
+        {
+          "id": "noticing-transitions",
+          "title": "Noticing transitions",
+          "questionCount": 1
+        },
+        {
+          "id": "writing",
+          "title": "Writing",
+          "questionCount": 1
+        },
+        {
+          "id": "things-to-do",
+          "title": "Things to do",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "The Interview",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lefl107.pdf",
+      "book": "Flamingo · Prose",
+      "bookChapter": 7,
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "think-as-you-read",
+          "title": "Think as you read",
+          "questionCount": 5
+        },
+        {
+          "id": "understanding-the-text",
+          "title": "Understanding the text",
+          "questionCount": 5
+        },
+        {
+          "id": "talking-about-the-text",
+          "title": "Talking about the text",
+          "questionCount": 3
+        },
+        {
+          "id": "noticing-discourse-linkers",
+          "title": "Noticing discourse linkers and signallers",
+          "questionCount": 2
+        },
+        {
+          "id": "writing",
+          "title": "Writing",
+          "questionCount": 1
+        },
+        {
+          "id": "things-to-do",
+          "title": "Things to do",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Going Places",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lefl108.pdf",
+      "book": "Flamingo · Prose",
+      "bookChapter": 8,
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "words-in-context",
+          "title": "Words in context",
+          "questionCount": 8
+        },
+        {
+          "id": "think-as-you-read-1",
+          "title": "Think as you read · After school",
+          "questionCount": 2
+        },
+        {
+          "id": "think-as-you-read-2",
+          "title": "Think as you read · The family hears the story",
+          "questionCount": 5
+        },
+        {
+          "id": "think-as-you-read-3",
+          "title": "Think as you read · Sophie waits",
+          "questionCount": 3
+        },
+        {
+          "id": "understanding-the-text",
+          "title": "Understanding the text",
+          "questionCount": 4
+        },
+        {
+          "id": "talking-about-the-text",
+          "title": "Talking about the text",
+          "questionCount": 2
+        },
+        {
+          "id": "working-with-words",
+          "title": "Working with words",
+          "questionCount": 5
+        },
+        {
+          "id": "noticing-form",
+          "title": "Noticing form",
+          "questionCount": 2
+        },
+        {
+          "id": "thinking-about-language",
+          "title": "Thinking about language",
+          "questionCount": 1
+        },
+        {
+          "id": "writing",
+          "title": "Writing",
+          "questionCount": 1
+        },
+        {
+          "id": "things-to-do",
+          "title": "Things to do",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "My Mother at Sixty-six",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lefl111.pdf",
+      "book": "Flamingo · Poetry",
+      "bookChapter": 1,
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "before-you-read",
+          "title": "Before you read",
+          "questionCount": 1
+        },
+        {
+          "id": "think-it-out",
+          "title": "Think it out",
+          "questionCount": 5
+        },
+        {
+          "id": "noticing-form",
+          "title": "Noticing form",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Keeping Quiet",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lefl112.pdf",
+      "book": "Flamingo · Poetry",
+      "bookChapter": 2,
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "before-you-read",
+          "title": "Before you read",
+          "questionCount": 1
+        },
+        {
+          "id": "think-it-out",
+          "title": "Think it out",
+          "questionCount": 4
+        },
+        {
+          "id": "try-this-out",
+          "title": "Try this out",
+          "questionCount": 1
+        },
+        {
+          "id": "noticing-form",
+          "title": "Noticing form",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "A Thing of Beauty",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lefl113.pdf",
+      "book": "Flamingo · Poetry",
+      "bookChapter": 3,
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "before-you-read",
+          "title": "Before you read",
+          "questionCount": 1
+        },
+        {
+          "id": "think-it-out",
+          "title": "Think it out",
+          "questionCount": 7
+        },
+        {
+          "id": "noticing-form",
+          "title": "Noticing form",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "A Roadside Stand",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lefl114.pdf",
+      "book": "Flamingo · Poetry",
+      "bookChapter": 4,
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "before-you-read",
+          "title": "Before you read",
+          "questionCount": 1
+        },
+        {
+          "id": "think-it-out",
+          "title": "Think it out",
+          "questionCount": 5
+        },
+        {
+          "id": "talk-about-it",
+          "title": "Talk about it",
+          "questionCount": 1
+        },
+        {
+          "id": "try-this-out",
+          "title": "Try this out",
+          "questionCount": 5
+        },
+        {
+          "id": "noticing-form",
+          "title": "Noticing form",
+          "questionCount": 2
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Aunt Jennifer’s Tigers",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lefl115.pdf",
+      "book": "Flamingo · Poetry",
+      "bookChapter": 5,
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "before-you-read",
+          "title": "Before you read",
+          "questionCount": 1
+        },
+        {
+          "id": "think-it-out",
+          "title": "Think it out",
+          "questionCount": 8
+        },
+        {
+          "id": "noticing-form",
+          "title": "Noticing form",
+          "questionCount": 2
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "title": "The Third Level",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/levt101.pdf",
+      "book": "Vistas",
+      "bookChapter": 1,
+      "exercises": [
+        {
+          "id": "before-you-read",
+          "title": "Before you read",
+          "questionCount": 1
+        },
+        {
+          "id": "read-and-find-out-1",
+          "title": "Read and find out · Part 1",
+          "questionCount": 1
+        },
+        {
+          "id": "read-and-find-out-2",
+          "title": "Read and find out · Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "reading-with-insight",
+          "title": "Reading with Insight",
+          "questionCount": 7
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "title": "The Tiger King",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/levt102.pdf",
+      "book": "Vistas",
+      "bookChapter": 2,
+      "exercises": [
+        {
+          "id": "before-you-read",
+          "title": "Before you read",
+          "questionCount": 1
+        },
+        {
+          "id": "read-and-find-out-1",
+          "title": "Read and find out · Part 1",
+          "questionCount": 1
+        },
+        {
+          "id": "read-and-find-out-2",
+          "title": "Read and find out · Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "read-and-find-out-3",
+          "title": "Read and find out · Part 3",
+          "questionCount": 1
+        },
+        {
+          "id": "read-and-find-out-4",
+          "title": "Read and find out · Part 4",
+          "questionCount": 1
+        },
+        {
+          "id": "read-and-find-out-5",
+          "title": "Read and find out · Part 5",
+          "questionCount": 1
+        },
+        {
+          "id": "reading-with-insight",
+          "title": "Reading with Insight",
+          "questionCount": 5
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "title": "Journey to the End of the Earth",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/levt103.pdf",
+      "book": "Vistas",
+      "bookChapter": 3,
+      "exercises": [
+        {
+          "id": "read-and-find-out-1",
+          "title": "Read and find out · Part 1",
+          "questionCount": 1
+        },
+        {
+          "id": "read-and-find-out-2",
+          "title": "Read and find out · Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "reading-with-insight",
+          "title": "Reading with Insight",
+          "questionCount": 4
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "title": "The Enemy",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/levt104.pdf",
+      "book": "Vistas",
+      "bookChapter": 4,
+      "exercises": [
+        {
+          "id": "before-you-read",
+          "title": "Before you read",
+          "questionCount": 1
+        },
+        {
+          "id": "read-and-find-out-1",
+          "title": "Read and find out · Part 1",
+          "questionCount": 1
+        },
+        {
+          "id": "read-and-find-out-2",
+          "title": "Read and find out · Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "read-and-find-out-3",
+          "title": "Read and find out · Part 3",
+          "questionCount": 1
+        },
+        {
+          "id": "read-and-find-out-4",
+          "title": "Read and find out · Part 4",
+          "questionCount": 1
+        },
+        {
+          "id": "read-and-find-out-5",
+          "title": "Read and find out · Part 5",
+          "questionCount": 1
+        },
+        {
+          "id": "read-and-find-out-6",
+          "title": "Read and find out · Part 6",
+          "questionCount": 1
+        },
+        {
+          "id": "reading-with-insight",
+          "title": "Reading with Insight",
+          "questionCount": 8
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "title": "On the Face of It",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/levt105.pdf",
+      "book": "Vistas",
+      "bookChapter": 5,
+      "exercises": [
+        {
+          "id": "before-you-read",
+          "title": "Before you read",
+          "questionCount": 1
+        },
+        {
+          "id": "read-and-find-out-1",
+          "title": "Read and find out · Part 1",
+          "questionCount": 1
+        },
+        {
+          "id": "read-and-find-out-2",
+          "title": "Read and find out · Part 2",
+          "questionCount": 1
+        },
+        {
+          "id": "reading-with-insight",
+          "title": "Reading with Insight",
+          "questionCount": 4
+        },
+        {
+          "id": "how-about",
+          "title": "How about…",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "title": "Memories of Childhood",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/levt106.pdf",
+      "book": "Vistas",
+      "bookChapter": 6,
+      "exercises": [
+        {
+          "id": "reading-with-insight",
+          "title": "Reading with Insight",
+          "questionCount": 3
+        }
+      ]
+    }
+  ]
+}

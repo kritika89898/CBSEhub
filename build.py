@@ -262,6 +262,7 @@ def chapter_page(subject, chapter):
 def notes_page(subject, chapter):
     label, title = LABELS[subject], chapter["title"]
     path = breadcrumbs([("Class 12", "../../../../"), (label, "../../"), (title, "../"), ("Revision notes", None)])
+    notes = reading_material(subject, chapter["notes"])
     return f"""
     {path}
     <article class="worked math-worked notes">
@@ -272,7 +273,7 @@ def notes_page(subject, chapter):
         </section>
         <button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button>
       </div>
-      {chapter["notes"]}
+      {notes}
       <p class="back-link"><a href="../">See textbook and exercise solutions</a></p>
     </article>"""
 
@@ -368,6 +369,10 @@ def paper_solution_page(subject, record):
     </article>"""
 
 
+def reading_material(subject, fragment):
+    return f'<div lang="hi">{fragment}</div>' if subject == "hindi-core" else fragment
+
+
 def exercise_page(subject, chapter, record):
     label, chapter_title, title = LABELS[subject], chapter["title"], record["title"]
     path = breadcrumbs([("Class 12", "../../../../"), (label, "../../"),
@@ -390,9 +395,9 @@ def exercise_page(subject, chapter, record):
         else f"The solutions follow the {question_source} question numbering."
     )
     source_link = ""
-    if chapter.get("resourceLabel") and chapter.get("textbookPdf"):
+    if chapter.get("textbookPdf") and (chapter.get("resourceLabel") or subject in {"english-core", "hindi-core"}):
         source_url = escape(chapter["textbookPdf"], quote=True)
-        source_label = escape(chapter["resourceLabel"])
+        source_label = escape(chapter.get("resourceLabel", "Official NCERT chapter PDF"))
         source_link = f' <a href="{source_url}">{source_label}</a>'
     return f"""
     {path}
@@ -408,7 +413,7 @@ def exercise_page(subject, chapter, record):
         </section><button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button></div>
         <p>{reference_note}{source_link}</p>
         {question_navigation(question_ids)}
-        {record["solution"]}
+        {reading_material(subject, record["solution"])}
         {edition_note}
         <p class="back-link"><a href="../">Back to {escape(chapter_title)}</a></p>
       </article>
@@ -421,8 +426,13 @@ for slug in SUBJECT_INDEX:
     if subject_file.is_file():
         catalog[slug] = json.loads(subject_file.read_text(encoding="utf-8"))
 for slug, subject in catalog.items():
+    chapter_slugs = set()
     for chapter in subject["chapters"]:
-        chapter["slug"] = slugify(chapter["title"])
+        route_slug = chapter.get("slug") or slugify(chapter["title"])
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", route_slug) or route_slug in chapter_slugs:
+            raise ValueError(f"Invalid or duplicate chapter route in {slug}: {route_slug!r}")
+        chapter_slugs.add(route_slug)
+        chapter["slug"] = route_slug
         notes_file = CONTENT / "notes" / slug / f'{chapter["number"]}.html'
         if notes_file.is_file():
             chapter["notes"] = notes_file.read_text(encoding="utf-8-sig")

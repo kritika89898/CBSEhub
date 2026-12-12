@@ -1,6 +1,6 @@
 # CBSE Study Hub
 
-A static Class 12 subject directory with official CBSE resources. Mathematics, Physics, Chemistry, Biology, Computer Science, Informatics Practices, Applied Mathematics, Accountancy, Business Studies, and Economics have chapter notes and worked exercises. The past-paper archive includes worked Mathematics, Physics, and Chemistry papers.
+A static Class 12 subject directory with official CBSE resources. Mathematics, Physics, Chemistry, Biology, Computer Science, Informatics Practices, Applied Mathematics, Accountancy, Business Studies, Economics, English Core, and Hindi Core have chapter notes and worked exercises. The past-paper archive includes worked Mathematics, Physics, and Chemistry papers.
 
 Run `python build.py` to regenerate the pages in `docs/`. Open `docs/index.html` through a static HTTP server so directory links and saved theme preferences work across pages.
 
