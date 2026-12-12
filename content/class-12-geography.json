@@ -1,0 +1,351 @@
+{
+  "chapterScope": "CBSE 2026–27. Includes the prescribed theory and practical chapters, with worked chapter exercises and selected map and project activities.",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Human Geography: Nature and Scope",
+      "book": "Fundamentals of Human Geography",
+      "bookChapter": 1,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy101.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "The World Population: Distribution, Density and Growth",
+      "book": "Fundamentals of Human Geography",
+      "bookChapter": 2,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy102.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 4
+        },
+        {
+          "id": "map-skill",
+          "title": "Map skill",
+          "questionCount": 1
+        },
+        {
+          "id": "project-activity",
+          "title": "Project and activity",
+          "questionCount": 2
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Human Development",
+      "book": "Fundamentals of Human Geography",
+      "bookChapter": 3,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy103.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        },
+        {
+          "id": "project-activity",
+          "title": "Project and activity",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Primary Activities",
+      "book": "Fundamentals of Human Geography",
+      "bookChapter": 4,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy104.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        },
+        {
+          "id": "project-activity",
+          "title": "Project and activity",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Secondary Activities",
+      "book": "Fundamentals of Human Geography",
+      "bookChapter": 5,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy105.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        },
+        {
+          "id": "project-activity",
+          "title": "Project and activity",
+          "questionCount": 3
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Tertiary and Quaternary Activities",
+      "book": "Fundamentals of Human Geography",
+      "bookChapter": 6,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy106.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        },
+        {
+          "id": "project-activity",
+          "title": "Project and activity",
+          "questionCount": 2
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Transport and Communication",
+      "book": "Fundamentals of Human Geography",
+      "bookChapter": 7,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy107.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "International Trade",
+      "book": "Fundamentals of Human Geography",
+      "bookChapter": 8,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy108.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Population: Distribution, Density, Growth and Composition",
+      "book": "India: People and Economy",
+      "bookChapter": 1,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy201.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Human Settlements",
+      "book": "India: People and Economy",
+      "bookChapter": 2,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy202.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Land Resources and Agriculture",
+      "book": "India: People and Economy",
+      "bookChapter": 3,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy203.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Water Resources",
+      "book": "India: People and Economy",
+      "bookChapter": 4,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy204.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Mineral and Energy Resources",
+      "book": "India: People and Economy",
+      "bookChapter": 5,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy205.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Planning and Sustainable Development in Indian Context",
+      "book": "India: People and Economy",
+      "bookChapter": 6,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy206.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        },
+        {
+          "id": "project",
+          "title": "Project",
+          "questionCount": 2
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "title": "Transport and Communication",
+      "book": "India: People and Economy",
+      "bookChapter": 7,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy207.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        },
+        {
+          "id": "project",
+          "title": "Project",
+          "questionCount": 1
+        }
+      ],
+      "slug": "india-transport-and-communication"
+    },
+    {
+      "number": 16,
+      "title": "International Trade",
+      "book": "India: People and Economy",
+      "bookChapter": 8,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy208.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        }
+      ],
+      "slug": "india-international-trade"
+    },
+    {
+      "number": 17,
+      "title": "Geographical Perspective on Selected Issues and Problems",
+      "book": "India: People and Economy",
+      "bookChapter": 9,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy209.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "title": "Data: Its Source and Compilation",
+      "book": "Practical Work in Geography · Part II",
+      "bookChapter": 1,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy301.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        },
+        {
+          "id": "activity",
+          "title": "Activity",
+          "questionCount": 2
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "title": "Data Processing",
+      "book": "Practical Work in Geography · Part II",
+      "bookChapter": 2,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy302.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        },
+        {
+          "id": "activity",
+          "title": "Activity",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "title": "Graphical Representation of Data",
+      "book": "Practical Work in Geography · Part II",
+      "bookChapter": 3,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy303.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 2
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "title": "Spatial Information Technology",
+      "book": "Practical Work in Geography · Part II",
+      "bookChapter": 4,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/legy304.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 3
+        }
+      ]
+    }
+  ]
+}

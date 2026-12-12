@@ -1,0 +1,270 @@
+{
+  "chapterScope": "CBSE 2026–27. Includes the prescribed chapters in both books, with worked chapter exercises and classroom activities.",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "The End of Bipolarity",
+      "book": "Contemporary World Politics",
+      "bookChapter": 1,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leps101.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 10
+        },
+        {
+          "id": "classroom-activity",
+          "title": "Let us do it together",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Contemporary Centres of Power",
+      "book": "Contemporary World Politics",
+      "bookChapter": 2,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leps102.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 14
+        },
+        {
+          "id": "classroom-activity",
+          "title": "Let us do it together",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Contemporary South Asia",
+      "book": "Contemporary World Politics",
+      "bookChapter": 3,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leps103.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 10
+        },
+        {
+          "id": "classroom-activity",
+          "title": "Let us do it together",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "International Organisations",
+      "book": "Contemporary World Politics",
+      "bookChapter": 4,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leps104.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 12
+        },
+        {
+          "id": "classroom-activity",
+          "title": "Let us do it together",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Security in the Contemporary World",
+      "book": "Contemporary World Politics",
+      "bookChapter": 5,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leps105.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 12
+        },
+        {
+          "id": "classroom-activity",
+          "title": "Let us do it together",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Environment and Natural Resources",
+      "book": "Contemporary World Politics",
+      "bookChapter": 6,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leps106.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 9
+        },
+        {
+          "id": "classroom-activity",
+          "title": "Let us do it together",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Globalisation",
+      "book": "Contemporary World Politics",
+      "bookChapter": 7,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leps107.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 11
+        },
+        {
+          "id": "classroom-activity",
+          "title": "Let us do it together",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Challenges of Nation-Building",
+      "book": "Politics in India Since Independence",
+      "bookChapter": 1,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leps201.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 10
+        },
+        {
+          "id": "classroom-activity",
+          "title": "Let us do it together",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Era of One-Party Dominance",
+      "book": "Politics in India Since Independence",
+      "bookChapter": 2,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leps202.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 5
+        },
+        {
+          "id": "classroom-activity",
+          "title": "Let us do it together",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Politics of Planned Development",
+      "book": "Politics in India Since Independence",
+      "bookChapter": 3,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leps203.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 7
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "India’s External Relations",
+      "book": "Politics in India Since Independence",
+      "bookChapter": 4,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leps204.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 10
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Challenges to and Restoration of the Congress System",
+      "book": "Politics in India Since Independence",
+      "bookChapter": 5,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leps205.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 10
+        },
+        {
+          "id": "classroom-activity",
+          "title": "Let us do it together",
+          "questionCount": 1
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "The Crisis of Democratic Order",
+      "book": "Politics in India Since Independence",
+      "bookChapter": 6,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leps206.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 10
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Regional Aspirations",
+      "book": "Politics in India Since Independence",
+      "bookChapter": 7,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leps207.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 10
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "title": "Recent Developments in Indian Politics",
+      "book": "Politics in India Since Independence",
+      "bookChapter": 8,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leps208.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 8
+        },
+        {
+          "id": "classroom-activity",
+          "title": "Let us do it together",
+          "questionCount": 1
+        }
+      ]
+    }
+  ]
+}

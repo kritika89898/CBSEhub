@@ -1,0 +1,163 @@
+{
+  "chapterScope": "CBSE 2026–27. Includes the two non-evaluative introductory and project guidance chapters.",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Introducing Indian Society",
+      "bookChapter": 1,
+      "book": "Indian Society",
+      "indexedReprint": "2026–27",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lesy101.pdf",
+      "exercises": []
+    },
+    {
+      "number": 2,
+      "title": "The Demographic Structure of Indian Society",
+      "bookChapter": 2,
+      "book": "Indian Society",
+      "indexedReprint": "2026–27",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lesy102.pdf",
+      "exercises": [
+        {
+          "id": "questions",
+          "title": "Chapter questions",
+          "questionCount": 6
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Social Institutions: Continuity and Change",
+      "bookChapter": 3,
+      "book": "Indian Society",
+      "indexedReprint": "2026–27",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lesy103.pdf",
+      "exercises": [
+        {
+          "id": "questions",
+          "title": "Chapter questions",
+          "questionCount": 10
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Patterns of Social Inequality and Exclusion",
+      "bookChapter": 5,
+      "book": "Indian Society",
+      "indexedReprint": "2026–27",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lesy105.pdf",
+      "exercises": [
+        {
+          "id": "questions",
+          "title": "Chapter questions",
+          "questionCount": 11
+        },
+        {
+          "id": "table-exercise",
+          "title": "Exercise for Tables 1 and 2",
+          "questionCount": 6
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "The Challenges of Cultural Diversity",
+      "bookChapter": 6,
+      "book": "Indian Society",
+      "indexedReprint": "2026–27",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lesy106.pdf",
+      "exercises": [
+        {
+          "id": "questions",
+          "title": "Chapter questions",
+          "questionCount": 10
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Suggestions for Project Work",
+      "bookChapter": 7,
+      "book": "Indian Society",
+      "indexedReprint": "2026–27",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lesy107.pdf",
+      "exercises": []
+    },
+    {
+      "number": 7,
+      "title": "Structural Change",
+      "bookChapter": 1,
+      "book": "Social Change and Development in India",
+      "indexedReprint": "2026–27",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lesy201.pdf",
+      "exercises": [
+        {
+          "id": "questions",
+          "title": "Chapter questions",
+          "questionCount": 4
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Cultural Change",
+      "bookChapter": 2,
+      "book": "Social Change and Development in India",
+      "indexedReprint": "2026–27",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lesy202.pdf",
+      "exercises": [
+        {
+          "id": "questions",
+          "title": "Chapter questions",
+          "questionCount": 3
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Change and Development in Rural Society",
+      "bookChapter": 4,
+      "book": "Social Change and Development in India",
+      "indexedReprint": "2026–27",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lesy204.pdf",
+      "exercises": [
+        {
+          "id": "questions",
+          "title": "Chapter questions",
+          "questionCount": 8
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Change and Development in Industrial Society",
+      "bookChapter": 5,
+      "book": "Social Change and Development in India",
+      "indexedReprint": "2026–27",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lesy205.pdf",
+      "exercises": [
+        {
+          "id": "questions",
+          "title": "Chapter questions",
+          "questionCount": 2
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Social Movements",
+      "bookChapter": 8,
+      "book": "Social Change and Development in India",
+      "indexedReprint": "2026–27",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lesy208.pdf",
+      "exercises": [
+        {
+          "id": "questions",
+          "title": "Chapter questions",
+          "questionCount": 5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+{
+  "chapterScope": "CBSE 2026–27. Includes the prescribed chapters in Parts I–III, with worked short answers, essays, map work and project options.",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Bricks, Beads and Bones",
+      "book": "Themes in Indian History · Part I",
+      "bookChapter": 1,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+      "exercises": [
+        {
+          "id": "short-answers",
+          "title": "Short answers",
+          "questionCount": 5,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "short-essays",
+          "title": "Short essays",
+          "questionCount": 4,
+          "questionIds": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "id": "map-work",
+          "title": "Map work",
+          "questionCount": 1,
+          "questionIds": [
+            "10"
+          ]
+        },
+        {
+          "id": "projects",
+          "title": "Project options",
+          "questionCount": 2,
+          "questionIds": [
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Kings, Farmers and Towns",
+      "book": "Themes in Indian History · Part I",
+      "bookChapter": 2,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+      "exercises": [
+        {
+          "id": "short-answers",
+          "title": "Short answers",
+          "questionCount": 5,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "short-essays",
+          "title": "Short essays",
+          "questionCount": 4,
+          "questionIds": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "id": "map-work",
+          "title": "Map work",
+          "questionCount": 1,
+          "questionIds": [
+            "10"
+          ]
+        },
+        {
+          "id": "projects",
+          "title": "Project options",
+          "questionCount": 2,
+          "questionIds": [
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Kinship, Caste and Class",
+      "book": "Themes in Indian History · Part I",
+      "bookChapter": 3,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lehs103.pdf",
+      "exercises": [
+        {
+          "id": "short-answers",
+          "title": "Short answers",
+          "questionCount": 5,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "short-essays",
+          "title": "Short essays",
+          "questionCount": 4,
+          "questionIds": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "id": "map-work",
+          "title": "Map work",
+          "questionCount": 1,
+          "questionIds": [
+            "10"
+          ]
+        },
+        {
+          "id": "projects",
+          "title": "Project options",
+          "questionCount": 2,
+          "questionIds": [
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Thinkers, Beliefs and Buildings",
+      "book": "Themes in Indian History · Part I",
+      "bookChapter": 4,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lehs104.pdf",
+      "exercises": [
+        {
+          "id": "short-answers",
+          "title": "Short answers",
+          "questionCount": 5,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "short-essays",
+          "title": "Short essays",
+          "questionCount": 4,
+          "questionIds": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "id": "map-work",
+          "title": "Map work",
+          "questionCount": 1,
+          "questionIds": [
+            "10"
+          ]
+        },
+        {
+          "id": "projects",
+          "title": "Project options",
+          "questionCount": 2,
+          "questionIds": [
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Through the Eyes of Travellers",
+      "book": "Themes in Indian History · Part II",
+      "bookChapter": 5,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lehs201.pdf",
+      "exercises": [
+        {
+          "id": "short-answers",
+          "title": "Short answers",
+          "questionCount": 5,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "short-essays",
+          "title": "Short essays",
+          "questionCount": 4,
+          "questionIds": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "id": "map-work",
+          "title": "Map work",
+          "questionCount": 1,
+          "questionIds": [
+            "10"
+          ]
+        },
+        {
+          "id": "projects",
+          "title": "Project options",
+          "questionCount": 2,
+          "questionIds": [
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Bhakti-Sufi Traditions",
+      "book": "Themes in Indian History · Part II",
+      "bookChapter": 6,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lehs202.pdf",
+      "exercises": [
+        {
+          "id": "short-answers",
+          "title": "Short answers",
+          "questionCount": 5,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "short-essays",
+          "title": "Short essays",
+          "questionCount": 4,
+          "questionIds": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "id": "map-work",
+          "title": "Map work",
+          "questionCount": 1,
+          "questionIds": [
+            "10"
+          ]
+        },
+        {
+          "id": "projects",
+          "title": "Project options",
+          "questionCount": 2,
+          "questionIds": [
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "An Imperial Capital: Vijayanagara",
+      "book": "Themes in Indian History · Part II",
+      "bookChapter": 7,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lehs203.pdf",
+      "exercises": [
+        {
+          "id": "short-answers",
+          "title": "Short answers",
+          "questionCount": 5,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "short-essays",
+          "title": "Short essays",
+          "questionCount": 4,
+          "questionIds": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "id": "map-work",
+          "title": "Map work",
+          "questionCount": 1,
+          "questionIds": [
+            "10"
+          ]
+        },
+        {
+          "id": "projects",
+          "title": "Project options",
+          "questionCount": 2,
+          "questionIds": [
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Peasants, Zamindars and the State",
+      "book": "Themes in Indian History · Part II",
+      "bookChapter": 8,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lehs204.pdf",
+      "exercises": [
+        {
+          "id": "short-answers",
+          "title": "Short answers",
+          "questionCount": 5,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "short-essays",
+          "title": "Short essays",
+          "questionCount": 4,
+          "questionIds": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "id": "map-work",
+          "title": "Map work",
+          "questionCount": 1,
+          "questionIds": [
+            "10"
+          ]
+        },
+        {
+          "id": "projects",
+          "title": "Project options",
+          "questionCount": 2,
+          "questionIds": [
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Colonialism and the Countryside",
+      "book": "Themes in Indian History · Part III",
+      "bookChapter": 9,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lehs301.pdf",
+      "exercises": [
+        {
+          "id": "short-answers",
+          "title": "Short answers",
+          "questionCount": 5,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "short-essays",
+          "title": "Short essays",
+          "questionCount": 4,
+          "questionIds": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "id": "map-work",
+          "title": "Map work",
+          "questionCount": 1,
+          "questionIds": [
+            "10"
+          ]
+        },
+        {
+          "id": "projects",
+          "title": "Project options",
+          "questionCount": 2,
+          "questionIds": [
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Rebels and the Raj",
+      "book": "Themes in Indian History · Part III",
+      "bookChapter": 10,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lehs302.pdf",
+      "exercises": [
+        {
+          "id": "short-answers",
+          "title": "Short answers",
+          "questionCount": 5,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "short-essays",
+          "title": "Short essays",
+          "questionCount": 4,
+          "questionIds": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "id": "map-work",
+          "title": "Map work",
+          "questionCount": 1,
+          "questionIds": [
+            "10"
+          ]
+        },
+        {
+          "id": "projects",
+          "title": "Project options",
+          "questionCount": 2,
+          "questionIds": [
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Mahatma Gandhi and the Nationalist Movement",
+      "book": "Themes in Indian History · Part III",
+      "bookChapter": 11,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
+      "exercises": [
+        {
+          "id": "short-answers",
+          "title": "Short answers",
+          "questionCount": 5,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "short-essays",
+          "title": "Short essays",
+          "questionCount": 4,
+          "questionIds": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "id": "map-work",
+          "title": "Map work",
+          "questionCount": 1,
+          "questionIds": [
+            "10"
+          ]
+        },
+        {
+          "id": "projects",
+          "title": "Project options",
+          "questionCount": 2,
+          "questionIds": [
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Framing the Constitution",
+      "book": "Themes in Indian History · Part III",
+      "bookChapter": 12,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lehs304.pdf",
+      "exercises": [
+        {
+          "id": "short-answers",
+          "title": "Short answers",
+          "questionCount": 4,
+          "questionIds": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "id": "short-essays",
+          "title": "Short essays",
+          "questionCount": 4,
+          "questionIds": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "id": "map-work",
+          "title": "Map work",
+          "questionCount": 1,
+          "questionIds": [
+            "9"
+          ]
+        },
+        {
+          "id": "projects",
+          "title": "Project options",
+          "questionCount": 2,
+          "questionIds": [
+            "10",
+            "11"
+          ]
+        }
+      ]
+    }
+  ]
+}

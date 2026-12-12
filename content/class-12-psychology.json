@@ -1,0 +1,131 @@
+{
+  "chapterScope": "CBSE 2026–27 textbook review questions and chapter-end project models.",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Variations in Psychological Attributes",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lepy101.pdf",
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "review-questions",
+          "title": "Review questions",
+          "questionCount": 12
+        },
+        {
+          "id": "project-ideas",
+          "title": "Project ideas",
+          "questionCount": 2
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Self and Personality",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lepy102.pdf",
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "review-questions",
+          "title": "Review questions",
+          "questionCount": 11
+        },
+        {
+          "id": "project-ideas",
+          "title": "Project ideas",
+          "questionCount": 2
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Meeting Life Challenges",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lepy103.pdf",
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "review-questions",
+          "title": "Review questions",
+          "questionCount": 12
+        },
+        {
+          "id": "project-ideas",
+          "title": "Project ideas",
+          "questionCount": 2
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Psychological Disorders",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lepy104.pdf",
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "review-questions",
+          "title": "Review questions",
+          "questionCount": 11
+        },
+        {
+          "id": "project-ideas",
+          "title": "Project ideas",
+          "questionCount": 3
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Therapeutic Approaches",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lepy105.pdf",
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "review-questions",
+          "title": "Review questions",
+          "questionCount": 9
+        },
+        {
+          "id": "project-ideas",
+          "title": "Project ideas",
+          "questionCount": 2
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Attitude and Social Cognition",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lepy106.pdf",
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "review-questions",
+          "title": "Review questions",
+          "questionCount": 7
+        },
+        {
+          "id": "project-ideas",
+          "title": "Project ideas",
+          "questionCount": 2
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Social Influence and Group Processes",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lepy107.pdf",
+      "indexedReprint": "2026–27",
+      "exercises": [
+        {
+          "id": "review-questions",
+          "title": "Review questions",
+          "questionCount": 5
+        },
+        {
+          "id": "project-ideas",
+          "title": "Project idea",
+          "questionCount": 1
+        }
+      ]
+    }
+  ]
+}

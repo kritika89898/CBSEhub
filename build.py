@@ -13,6 +13,10 @@ CONTENT = ROOT / "content"
 HEADER_SUBJECTS = ("mathematics", "physics", "chemistry")
 DIRECTORY = json.loads((CONTENT / "class-12-subjects.json").read_text(encoding="utf-8"))
 SUBJECT_INDEX = {subject["slug"]: subject for group in DIRECTORY for subject in group["subjects"]}
+TEXTBOOK_LINK_SUBJECTS = {
+    subject["slug"] for group in DIRECTORY if group["id"] in {"humanities", "languages"}
+    for subject in group["subjects"]
+}
 LABELS = {slug: subject["name"] for slug, subject in SUBJECT_INDEX.items()}
 MATH_CHAPTER = "class-12/mathematics/relations-and-functions/"
 PILOT = MATH_CHAPTER + "exercise-1-1/"
@@ -395,7 +399,7 @@ def exercise_page(subject, chapter, record):
         else f"The solutions follow the {question_source} question numbering."
     )
     source_link = ""
-    if chapter.get("textbookPdf") and (chapter.get("resourceLabel") or subject in {"english-core", "hindi-core"}):
+    if chapter.get("textbookPdf") and (chapter.get("resourceLabel") or subject in TEXTBOOK_LINK_SUBJECTS):
         source_url = escape(chapter["textbookPdf"], quote=True)
         source_label = escape(chapter.get("resourceLabel", "Official NCERT chapter PDF"))
         source_link = f' <a href="{source_url}">{source_label}</a>'
