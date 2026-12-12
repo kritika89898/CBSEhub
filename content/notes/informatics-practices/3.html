@@ -1,0 +1,21 @@
+<section>
+<h2>Combining and summarising tables</h2>
+<p>Use <code>concat</code> to stack or place tables side by side. Use <code>merge</code> when a key joins different rows. Use <code>groupby</code> and aggregate functions for group summaries. Use a pivot table when both row and column categories are useful.</p>
+</section>
+
+<section>
+<h2>Missing data and file exchange</h2>
+<code>isna</code> identifies missing entries. Use <code>dropna</code> or fill a column according to a justified rule. <code>read_csv</code> reads a CSV, and <code>to_csv(index=False)</code> writes one without row labels. Give missing values a consistent meaning before summarising.
+</section>
+
+<section>
+<h2>Worked example</h2>
+<pre><code>import pandas as pd
+sales = pd.DataFrame({"shop": ["A", "A", "B"], "units": [2, 5, 4]})
+print(sales.groupby("shop")["units"].sum())</code></pre><p>Shop A totals 7 units. Shop B totals 4. Grouping preserves the distinction between repeated transactions and summary rows.</p>
+</section>
+
+<section>
+<h2>Common mistakes</h2>
+<p>Check for duplicate keys before a join. A many-to-many merge can multiply rows. Sort or reindex explicitly when the output must follow a chosen order. Distinguish a missing value from a genuine zero.</p>
+</section>

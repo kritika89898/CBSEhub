@@ -1,0 +1,10 @@
+<h2>Key idea</h2>
+<p>Text files encode characters, binary files contain bytes, and CSV files encode tabular records. A relative path is resolved from the working directory. An absolute path identifies a location independently of it.</p>
+<h2>How it works</h2>
+<p><code>r</code> reads an existing file, <code>w</code> writes and truncates, <code>a</code> appends, and <code>+</code> adds update access. The <code>b</code> modifier selects binary mode. Use <code>with</code> so the file closes automatically.</p>
+<h2>Worked example</h2>
+<pre><code>with open("scores.csv", "r", encoding="utf-8", newline="") as file:
+    import csv
+    rows = list(csv.reader(file))</code></pre><p>For two CSV lines <code>name,score</code> and <code>Ana,86</code>, the result is <code>[['name', 'score'], ['Ana', '86']]</code>. Convert numeric fields explicitly when needed.</p>
+<h2>Check your understanding</h2>
+<p>Use <code>read</code> for contents, <code>readline</code> for one line and iteration for streaming. <code>seek</code> moves the file position while <code>tell</code> reports it. For classroom binary examples, load only your own trusted pickle data. The <code>csv</code> module handles quoted commas.</p>

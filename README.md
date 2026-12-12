@@ -1,10 +1,10 @@
 # CBSE Study Hub
 
-A static Class 12 subject directory with official CBSE resources. Mathematics, Physics, Chemistry, Accountancy, Business Studies, and Economics have chapter notes and worked exercises. The past-paper archive includes worked Mathematics, Physics, and Chemistry papers.
+A static Class 12 subject directory with official CBSE resources. Mathematics, Physics, Chemistry, Biology, Computer Science, Informatics Practices, Applied Mathematics, Accountancy, Business Studies, and Economics have chapter notes and worked exercises. The past-paper archive includes worked Mathematics, Physics, and Chemistry papers.
 
 Run `python build.py` to regenerate the pages in `docs/`. Open `docs/index.html` through a static HTTP server so directory links and saved theme preferences work across pages.
 
-GitHub Pages serves `/docs` on the `main` branch. Each chapter page links to the official NCERT PDF. Worked solutions and diagrams are original.
+GitHub Pages serves `/docs` on the `main` branch. Each chapter page links to its official NCERT chapter or CBSE study material. Worked solutions and diagrams are original.
 
 Each chapter in `content/class-12-*.json` lists its textbook exercise groups. A reviewed exercise lives in `content/solutions/<subject>/<chapter-number>/<exercise-id>.html`. Set its verified question count in the catalog before adding the fragment. The build checks that one page contains every answer in sequence and shows unpublished exercises as in preparation.
 

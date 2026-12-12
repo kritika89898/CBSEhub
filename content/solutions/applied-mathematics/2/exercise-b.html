@@ -1,0 +1,75 @@
+<p>These worked answers follow the question order in the official CBSE Student Support Material. See the <a href="https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/Chapter2_Algebra.pdf">handbook PDF</a> for the printed questions.</p>
+<section id="q1">
+<h2>Question 1. Complete the matrix order table</h2>
+<p>Addition and subtraction require the same order. Multiplication (m × n)(n × p) produces an m × p matrix. For the sixth printed row, a 1 × 2 product with a 3 × 2 second factor requires a first factor of order 1 × 3.</p><table><thead><tr><th scope="col">A</th><th scope="col">B</th><th scope="col">A ± B</th><th scope="col">AB</th></tr></thead><tbody><tr><td>2 × 2</td><td>2 × 2</td><td>2 × 2</td><td>2 × 2</td></tr><tr><td>2 × 3</td><td>3 × 2</td><td>Undefined</td><td>2 × 2</td></tr><tr><td>3 × 4</td><td>4 × 1</td><td>Undefined</td><td>3 × 1</td></tr><tr><td>3 × 3</td><td>3 × 3</td><td>3 × 3</td><td>3 × 3</td></tr><tr><td>2 × 3</td><td>2 × 3</td><td>2 × 3</td><td>Undefined</td></tr><tr><td>1 × 3</td><td>3 × 2</td><td>Undefined</td><td>1 × 2</td></tr><tr><td>2 × 3</td><td>2 × 3</td><td>2 × 3</td><td>Undefined</td></tr><tr><td>1 × 3</td><td>3 × 2</td><td>Undefined</td><td>1 × 2</td></tr></tbody></table>
+</section>
+
+<section id="q2">
+<h2>Question 2. Check commutativity and associativity</h2>
+<ol type="i"><li><p>Multiply rows by columns. In AB the top-left entry is 6(1) + (−5)(−2) = 16. In BA it is 1(6) + (−3)(−7) = 27, which already shows AB ≠ BA.</p><figure><figcaption>AB</figcaption><pre>⎡  16  −38 ⎤
+⎣ −15   37 ⎦</pre></figure><figure><figcaption>BA</figcaption><pre>⎡  27  −17 ⎤
+⎣ −40   26 ⎦</pre></figure></li><li><p>Compute BC first for A(BC), then use the AB above for (AB)C. Both orders of grouping give the same entries.</p><figure><figcaption>BC</figcaption><pre>⎡ −11   4 ⎤
+⎣  16  −6 ⎦</pre></figure><figure><figcaption>A(BC) = (AB)C</figcaption><pre>⎡ −146   54 ⎤
+⎣  141  −52 ⎦</pre></figure></li></ol>
+</section>
+
+<section id="q3">
+<h2>Question 3. Verify multiplication by the identity</h2>
+<p>Right-multiplying by the identity selects each original column in order. Left-multiplying selects each original row in order. For example, the second column of AI comes from multiplying each row of A by the column (0, 1, 0), which reproduces the second column of A.</p><figure><figcaption>AI = IA = A</figcaption><pre>⎡  1   3  4 ⎤
+⎢ −2   1  2 ⎥
+⎣  3  −2  1 ⎦</pre></figure>
+</section>
+
+<section id="q4">
+<h2>Question 4. Verify the transpose relationships</h2>
+<ol type="i"><li><p>Add corresponding entries and interchange rows and columns. Adding the two transposes yields the same result.</p><figure><figcaption>(A + B)ᵀ = Aᵀ + Bᵀ</figcaption><pre>⎡  3  −3 ⎤
+⎣ −7   7 ⎦</pre></figure></li><li><p>For the product, transpose AB and compare it with the reverse-order product BᵀAᵀ. Both give the matrix shown.</p><figure><figcaption>(AB)ᵀ = BᵀAᵀ</figcaption><pre>⎡   5  −8 ⎤
+⎣ −13  20 ⎦</pre></figure></li></ol>
+</section>
+
+<section id="q5">
+<h2>Question 5. Perform the five matrix calculations</h2>
+<ol type="i"><li><p>Row-by-column multiplication gives A² with rows (71, −50) and (−70, 51). Subtract 6A entry by entry.</p><figure><figcaption>A² − 6A</figcaption><pre>⎡  35  −20 ⎤
+⎣ −28   27 ⎦</pre></figure></li><li><p>Multiplying the middle matrix by the right-hand column gives (0, −1, −1)ᵀ. Its dot product with (2, 1, 3) is <strong>−4</strong>, the sole entry of the 1 × 1 result.</p></li><li><p>Move A to the left and the left-hand matrix to the right. For instance the first entry is 9 − 1 = 8.</p><figure><figcaption>A</figcaption><pre>⎡  8  −3   5 ⎤
+⎣ −2  −3  −6 ⎦</pre></figure></li><li><p>Equality gives p − q = −1 and 2p − q = 0. Subtracting gives p = 1, so q = 2. Then 2p + r = 5 gives r = 3, and 3r + s = 13 gives s = 4.</p></li><li><p>Scale by 3 and 2 before subtraction. The top row is (6 − 2, −3 − 8).</p><figure><figcaption>3P − 2Q</figcaption><pre>⎡  4  −11 ⎤
+⎣ −5   −1 ⎦</pre></figure></li></ol>
+</section>
+
+<section id="q6">
+<h2>Question 6. Isolate the unknown matrix</h2>
+<p>Rearranging gives C = (2B − 3A)/4. Its first entry is (4 − 24)/4 = −5. Apply the same calculation to the five remaining entries.</p><figure><figcaption>Matrix C</figcaption><pre>⎡    −5   −1 ⎤
+⎢    −1  5/2 ⎥
+⎣ −19/4   −4 ⎦</pre></figure>
+</section>
+
+<section id="q7">
+<h2>Question 7. Compute the linear combination and products</h2>
+<ol type="i"><li><p>Use each printed pair of entries, for example 2(2) − 3(−4) = 16 in row 2 column 1.</p><figure><figcaption>2A − 3B</figcaption><pre>⎡ −4  −8   12 ⎤
+⎢ 16   0   20 ⎥
+⎣ −6   5  −11 ⎦</pre></figure></li><li><p>In AB the first row gives (6, 0, 0). The other two rows supply the remaining diagonal sixes.</p><figure><figcaption>AB</figcaption><pre>⎡ 6  0  0 ⎤
+⎢ 0  6  0 ⎥
+⎣ 0  0  6 ⎦</pre></figure></li><li><p>Multiplying in the other order gives BA = 6I as well.</p></li><li><p>The two products agree, so AB − BA is the <strong>3 × 3 zero matrix</strong>.</p></li></ol>
+</section>
+
+<section id="q8">
+<h2>Question 8. Verify the matrix polynomial</h2>
+<p>Compute A² using row-by-column multiplication, then multiply it by A. Calculate 23A + 40I by scaling A and adding 40 to each diagonal entry.</p><figure><figcaption>A²</figcaption><pre>⎡ 19   4   8 ⎤
+⎢  1  12   8 ⎥
+⎣ 14   6  15 ⎦</pre></figure><figure><figcaption>A³ = 23A + 40I</figcaption><pre>⎡ 63  46  69 ⎤
+⎢ 69  −6  23 ⎥
+⎣ 92  46  63 ⎦</pre></figure><p>Subtracting leaves the 3 × 3 zero matrix.</p>
+</section>
+
+<section id="q9">
+<h2>Question 9. Combine the two months of book sales</h2>
+<p>Use booksellers A and B as rows and Mathematics and Applied Mathematics as columns. Each entry of the sum reports two months of sales for one bookseller and one subject.</p><figure><figcaption>March</figcaption><pre>⎡ 250  400 ⎤
+⎣ 230  425 ⎦</pre></figure><figure><figcaption>April</figcaption><pre>⎡ 550  300 ⎤
+⎣ 270  450 ⎦</pre></figure><figure><figcaption>March plus April</figcaption><pre>⎡ 800  700 ⎤
+⎣ 500  875 ⎦</pre></figure><p>The two booksellers sold 1,500 and 1,375 books, respectively, across both subjects and both months.</p>
+</section>
+
+<section id="q10">
+<h2>Question 10. Find each shopkeeper’s income</h2>
+<p>Rows of the sales matrix are shops P and Q. Columns count pens and notebooks. Multiply by the price column (12, 27)ᵀ to add the amounts earned from each product.</p><figure><figcaption>Sales matrix</figcaption><pre>⎡ 5  7 ⎤
+⎣ 6  4 ⎦</pre></figure><p>Shopkeeper P received 5(12) + 7(27) = <strong>₹249</strong>. Shopkeeper Q received 6(12) + 4(27) = <strong>₹180</strong>.</p>
+</section>

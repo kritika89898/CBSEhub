@@ -1,0 +1,112 @@
+<section id="q1">
+<h2>Question 1. Tracing linear search for four keys</h2>
+<p>Visit each index from left to right. The final index in a successful trace matches the key. All earlier comparisons are unequal.</p><pre><code>Key    Index: value comparisons in order
+8      0:1, 1:-2, 2:32, 3:8 → found at 3
+1      0:1 → found at 0
+99     0:1, 1:-2, 2:32, 3:8, 4:17, 5:19, 6:42,
+       7:13, 8:0, 9:44 → absent
+44     0:1, 1:-2, 2:32, 3:8, 4:17, 5:19, 6:42,
+       7:13, 8:0, 9:44 → found at 9</code></pre>
+</section>
+
+<section id="q2">
+<h2>Question 2. Duplicate matches</h2>
+<p>The first <code>8</code> occurs at index <strong>3</strong>, the fourth position. The algorithm exits on the first match. A second <code>8</code> at index 8 does not appear in that result.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Linear search in a mixed list</h2>
+<pre><code>def linear_search(values, key):
+    for index, value in enumerate(values):
+        if value == key:
+            return index, index + 1
+    return -1, len(values)
+
+values = list(map(int, input('Ten integers: ').split()))
+if len(values) != 10:
+    raise ValueError('Enter exactly ten integers.')
+for trial in range(3):
+    key = int(input('Search for: '))
+    index, comparisons = linear_search(values, key)
+    print('Index ' + str(index) if index != -1 else 'Absent')
+    print('Comparisons:', comparisons)</code></pre><p>For <code>-8 4 -3 9 2 -6 11 7 -1 0</code>, searching for <code>-8</code>, <code>9</code>, and <code>12</code> gives <strong>index 0, index 3 and absent</strong> respectively.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Binary search in a sorted list</h2>
+<pre><code>def binary_search(values, key):
+    low, high = 0, len(values) - 1
+    comparisons = 0
+    while low &lt;= high:
+        middle = (low + high) // 2
+        comparisons += 1
+        if values[middle] == key:
+            return middle, comparisons
+        if values[middle] &lt; key:
+            low = middle + 1
+        else:
+            high = middle - 1
+    return -1, comparisons
+
+values = list(map(int, input('Ten integers: ').split()))
+if len(values) != 10:
+    raise ValueError('Enter exactly ten integers.')
+values.sort()
+print('Sorted:', values)
+for trial in range(3):
+    key = int(input('Search for: '))
+    index, comparisons = binary_search(values, key)
+    print('Sorted index ' + str(index) if index != -1 else 'Absent')
+    print('Iterations:', comparisons)</code></pre><p>For the preceding sample input the sorted list is <code>[-8, -6, -3, -1, 0, 2, 4, 7, 9, 11]</code>. The same three searches return <strong>index 0, index 8 and absent</strong>.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Search results before and after sorting numbers</h2>
+<p>Use <code>ordered = sorted(values)</code> to preserve the original list. Run both search functions above. Each pair below is zero-based index and number of comparisons or iterations.</p><pre><code>Key  Linear original   Linear sorted   Binary sorted
+ 1       (-1, 24)         (-1, 24)          (-1, 4)
+ 5       (12, 13)          (0, 1)            (0, 4)
+55       (22, 23)         (11, 12)          (11, 1)
+99       (20, 21)         (23, 24)          (23, 5)</code></pre>
+</section>
+
+<section id="q6">
+<h2>Question 6. Searching the word list</h2>
+<pre><code>def compare_searches(words):
+    ordered = sorted(words)
+    for key in ['Amazing', 'Perfect', 'Great', 'Wondrous']:
+        print(key, linear_search(words, key),
+              linear_search(ordered, key), binary_search(ordered, key))</code></pre><p>Call <code>compare_searches()</code> with the textbook list after defining the functions in Questions 3 and 4. The three pairs on each line are original linear, sorted linear and sorted binary results.</p><pre><code>Amazing  (15, 16)  ( 0,  1)  ( 0, 4)
+Perfect  ( 0,  1)  ( 7,  8)  ( 7, 1)
+Great    (-1, 16)  (-1, 16)  (-1, 4)
+Wondrous ( 2,  3)  (15, 16)  (15, 5)</code></pre>
+</section>
+
+<section id="q7">
+<h2>Question 7. A midpoint in a billion records</h2>
+<p>With <code>2³⁰</code> records, the first binary-search midpoint using floor division is at zero-based index <code>2²⁹ − 1</code>. It is tested on the first iteration. Linear search tests <strong>536,870,912</strong> records before finding that same row. For an even list there are two central rows. This count uses the lower one selected by the algorithm.</p>
+</section>
+
+<section id="q8">
+<h2>Question 8. Hashing multiples of 11</h2>
+<p>All keys hash to 0 under <code>value % 11</code>. With linear probing, fill slots 0–7 in insertion order. Slots 8–10 remain empty.</p><pre><code>Index:  0   1    2   3   4    5   6   7   8  9  10
+Key:   44  121  55  33  110  77  22  66  —  —   —</code></pre><p>11 and 88 probe to the first empty slot at 8 and are absent. 44 is found at slot 0 and 121 at slot 1.</p>
+</section>
+
+<section id="q9">
+<h2>Question 9. Country-to-capital hash table</h2>
+<pre><code>pairs = {'India': 'New Delhi', 'UK': 'London', 'France': 'Paris',
+         'Switzerland': 'Berne', 'Australia': 'Canberra', 'Cuba': 'Havana'}
+keys = [None] * 11
+capitals = [None] * 11
+for country, capital in pairs.items():
+    index = len(country) - 1
+    keys[index] = country
+    capitals[index] = capital
+
+for query in ('India', 'France', 'USA'):
+    index = len(query) - 1
+    if 0 &lt;= index &lt; len(keys) and keys[index] == query:
+        print(query, capitals[index])
+    else:
+        print(query, 'absent')</code></pre><p>The country names shown have different lengths. The results are <strong>New Delhi</strong> at slot 4, <strong>Paris</strong> at slot 5, and <strong>absent</strong> at slot 2 for USA. With same-length names, this simple design needs a collision policy.</p>
+</section>

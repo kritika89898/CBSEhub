@@ -1,0 +1,173 @@
+{
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Sexual Reproduction in Flowering Plants",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebo101.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 18
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Human Reproduction",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebo102.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 21
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Reproductive Health",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebo103.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 12
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Principles of Inheritance and Variation",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebo104.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 16
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Molecular Basis of Inheritance",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebo105.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 14
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Evolution",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebo106.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 10
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Human Health and Disease",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebo107.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 17
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Microbes in Human Welfare",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebo108.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 15
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Biotechnology: Principles and Processes",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebo109.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 12
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Biotechnology and its Applications",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebo110.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 13
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Organisms and Populations",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebo111.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 10
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Ecosystem",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebo112.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 11
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Biodiversity and Conservation",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lebo113.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 10
+        }
+      ]
+    }
+  ]
+}

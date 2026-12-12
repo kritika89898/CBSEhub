@@ -1,0 +1,104 @@
+<section id="q1">
+<h2>Question 1. Install the MySQL driver</h2>
+<pre><code>python -m pip install pymysql</code></pre>
+</section>
+
+<section id="q2">
+<h2>Question 2. Pivot compared with pivot table</h2>
+<p>Use <code>pivot</code> when each row-label and column-label pair identifies one value. If any pair repeats, use <code>pivot_table</code> with a suitable aggregation, such as a sum for sales totals.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. SQLAlchemy</h2>
+<p>SQLAlchemy is a Python toolkit for database connections and SQL. A SQLAlchemy engine lets pandas read from or write to a supported database through its driver.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Sort by several columns</h2>
+<p>Pass multiple columns in priority order, with one direction per column. Here, score breaks ties within each degree group.</p><pre><code>df.sort_values(['Degree', 'Score'], ascending=[True, False])</code></pre>
+</section>
+
+<section id="q5">
+<h2>Question 5. Missing data</h2>
+<p>A missing value represents an observation that is unavailable. Find such entries with <code>isna()</code>. Depending on why they are missing, retain them, remove the affected rows or columns, or impute a justified value. Zero is a measurement and should only fill a blank when the blank actually means zero.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Median, variance and standard deviation</h2>
+<p>Sort the values and take the middle value, or the mean of the middle pair, to obtain the median. For 2, 4 and 6, the mean and median are both 4. Squared deviations are 4, 0 and 4, giving sample variance 8 ÷ 2 = 4 and sample standard deviation √4 = 2. Pandas <code>var()</code> and <code>std()</code> use the sample denominator by default.</p>
+</section>
+
+<section id="q7">
+<h2>Question 7. Mode</h2>
+<p>The mode is a value with the highest frequency. For 3, 5, 5 and 8 it is 5. Use <code>series.mode()</code>, which can return multiple values when frequencies tie.</p>
+</section>
+
+<section id="q8">
+<h2>Question 8. Aggregation</h2>
+<p>Aggregation reduces a collection of rows to a summary, such as a group count, mean, minimum or total. Choose a summary that answers the question and confirm how it treats missing values.</p>
+</section>
+
+<section id="q9">
+<h2>Question 9. Group and aggregate</h2>
+<p>This command splits the data by <code>Degree</code> and returns the highest score in each group. You can use the resulting summary to compare groups directly.</p><pre><code>df.groupby('Degree')['Score'].max()</code></pre>
+</section>
+
+<section id="q10">
+<h2>Question 10. Read a table into Pandas</h2>
+<p>Install the database driver and SQLAlchemy, set <code>CLASSROOM_DB_URL</code> to a connection URL for your practice database, and pass an open connection with a read-only query.</p><pre><code>import os
+import pandas as pd
+from sqlalchemy import create_engine, text
+
+engine = create_engine(os.environ['CLASSROOM_DB_URL'])
+with engine.connect() as connection:
+    df = pd.read_sql_query(text('SELECT * FROM Product'), connection)</code></pre>
+</section>
+
+<section id="q11">
+<h2>Question 11. Reshape data</h2>
+<p>Reshaping changes how records are arranged for analysis. For repeated observations with Year, Region and Revenue columns, <code>df.pivot_table(index='Year', columns='Region', values='Revenue', aggfunc='sum')</code> makes one row per year and one revenue column per region.</p>
+</section>
+
+<section id="q12">
+<h2>Question 12. Estimation</h2>
+<p>Estimation uses available observations to approximate a quantity that cannot be fully measured. A sample’s average travel time can estimate the class average. Uncertainty depends on how many students were sampled and how representative their answers were.</p>
+</section>
+
+<section id="q13">
+<h2>Question 13. Work with Product data</h2>
+<p>Use Q10’s engine. The printed rows give a maximum LG TV price of ₹15,000, total rupee prices of ₹51,000, total USD prices of 2,900 and a Sony USD median of 750. If you repeat the analysis on the expanded data, the quantities can change.</p><pre><code># (a) Create the original DataFrame.
+product = pd.DataFrame([
+    ('TV', 'LG', 12000, 700),
+    ('TV', 'VIDEOCON', 10000, 650),
+    ('TV', 'LG', 15000, 800),
+    ('AC', 'SONY', 14000, 750),
+], columns=['Item', 'Company', 'Rupees', 'USD'])
+
+# (b) Append an illustrative row.
+row = pd.DataFrame([('AC', 'LG', 20000, 950)], columns=product.columns)
+updated = pd.concat([product, row], ignore_index=True)
+
+# (c)–(e) Summaries for the supplied data.
+print(product.loc[product['Item'].eq('TV') &amp; product['Company'].eq('LG'), 'Rupees'].max())
+print(product[['Rupees', 'USD']].sum())
+print(product.loc[product['Company'].eq('SONY'), 'USD'].median())
+
+# (f)–(g) Write the two frames to separate practice tables.
+product.sort_values('Rupees').to_sql('exercise_product_sorted', engine, index=False)
+updated.to_sql('exercise_product_updated', engine, index=False)</code></pre>
+</section>
+
+<section id="q14">
+<h2>Question 14. Group student marks</h2>
+<p>Before filling values, the degree maxima are BCA 78, MBA 98 and M.Tech 80. Fill the numeric score column with 76 and keep the missing degree as a missing category label. There are three MBA rows. After filling, both 76 and 78 are modes for BCA because each appears once.</p><pre><code>students = pd.DataFrame({
+    'Name': ['Aparna', 'Pankaj', 'Ram', 'Ramesh', 'Naveen', 'Krrishnav', 'Bhawna'],
+    'Degree': ['MBA', 'BCA', 'M.Tech', 'MBA', None, 'BCA', 'MBA'],
+    'Score': [90, None, 80, 98, 97, 78, 89],
+})
+print(students.groupby('Degree')['Score'].max())
+students['Score'] = students['Score'].fillna(76)
+students = students.set_index('Name')
+print(students.groupby(['Name', 'Degree'], dropna=False)['Score'].mean())
+print(students['Degree'].eq('MBA').sum())
+print(students.loc[students['Degree'].eq('BCA'), 'Score'].mode())</code></pre>
+</section>

@@ -1,0 +1,22 @@
+<section>
+<h2>Series and DataFrames</h2>
+<p>A Series has one value axis and an index. A DataFrame has both row and column labels. Build a Series from a list, array or dictionary. Build a DataFrame from equal-length column lists or a collection of records.</p>
+</section>
+
+<section>
+<h2>Selecting and updating</h2>
+<code>loc</code> uses labels and <code>iloc</code> uses zero-based positions. A label slice usually includes the right endpoint, while a position slice stops before it. Use one explicit <code>loc</code> operation to update selected entries.
+</section>
+
+<section>
+<h2>Worked example</h2>
+<pre><code>import pandas as pd
+marks = pd.DataFrame({"IP": [78, 91, 86]}, index=["A", "B", "C"])
+print(marks.loc[marks["IP"] &gt;= 85, "IP"])
+marks.loc["A", "IP"] += 2</code></pre><p>The filter returns B = 91 and C = 86. The next line changes only A’s value to 80.</p>
+</section>
+
+<section>
+<h2>What to check first</h2>
+<code>shape</code> gives the row and column counts, <code>size</code> their product, and <code>dtypes</code> the type of each column. Series arithmetic aligns by index label, so mismatched labels can produce missing results.
+</section>

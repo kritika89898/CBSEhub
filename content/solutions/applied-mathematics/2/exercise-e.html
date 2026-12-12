@@ -1,0 +1,24 @@
+<p>Handbook enrichment. This exercise applies matrices to the two-sector Leontief model. Let A be the matrix of input coefficients, D the final-demand vector and X the gross-output vector. Then (I − A)X = D. For the nonnegative two-sector input matrices here, the viability test requires a positive determinant and positive diagonal entries for I − A. See the <a href="https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/Chapter2_Algebra.pdf">handbook PDF</a> for the printed questions.</p>
+<section id="q1">
+<h2>Question 1. Test viability and calculate the two outputs</h2>
+<p>Divide the first transaction column by the first sector’s total output (10) and the second by the second sector’s total (20). The coefficient matrix is A.</p><figure><figcaption>Coefficient matrix A</figcaption><pre>⎡  1/5  1/4 ⎤
+⎣ 3/10  1/5 ⎦</pre></figure><p>The diagonal of I − A is (4/5, 4/5). Its determinant is 16/25 − 3/40 = <strong>113/200</strong>, so both viability conditions hold. The printed answer key’s fraction 109/200 differs from this subtraction.</p><p>For final demand (8, 12)ᵀ, multiply that vector by adj(I − A) and divide by 113/200. The outputs are <strong>(1,880/113, 2,400/113)ᵀ</strong>, about 16.64 and 21.24 units. Substituting gives 8 and 12 units after interindustry use.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Test the food and agricultural model</h2>
+<p>Column 1 must be divided by total food output 40, so its second entry is 30/40 = 3/4. Column 2 is divided by total agricultural output 60.</p><figure><figcaption>Coefficient matrix A</figcaption><pre>⎡ 1/2  1/6 ⎤
+⎣ 3/4  1/3 ⎦</pre></figure><p>The diagonal of I − A is (1/2, 2/3), and its determinant is 1/3 − 1/8 = <strong>5/24</strong>. With the printed transaction data the model is viable. The answer key divides the 30 in the first column by 60 and consequently tests a different matrix.</p><p>For demand (80, 120)ᵀ, solving (I − A)X = (80, 120)ᵀ gives <strong>352 units of food and 576 units of agricultural output</strong>. The checks are ½(352) − ⅙(576) = 80 and −¾(352) + ⅔(576) = 120.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Check whether this two-sector model is viable</h2>
+<p>The outputs 40 and 30 are the denominators of the first and second columns, respectively.</p><figure><figcaption>Coefficient matrix A</figcaption><pre>⎡ 3/10  2/3 ⎤
+⎣  3/8  2/3 ⎦</pre></figure><p>The diagonal of I − A is positive, but its determinant is (7/10)(1/3) − (2/3)(3/8) = 7/30 − 1/4 = <strong>−1/60</strong>. The system is therefore <strong>not viable</strong>. In fact, setting demand to (8, 8)ᵀ gives negative outputs (−480, −516)ᵀ, which are infeasible.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Calculate the required output for the viable system</h2>
+<p>Use the printed gross outputs 30 and 21 as the column denominators.</p><figure><figcaption>Coefficient matrix A</figcaption><pre>⎡ 1/6  1/3 ⎤
+⎣ 1/5  2/3 ⎦</pre></figure><p>The diagonal of I − A is (5/6, 1/3). The determinant is 5/18 − 1/15 = <strong>19/90</strong>, so the system is viable.</p><p>Use the swapped diagonal entries (1/3, 5/6) in adj(I − A). Multiplication by (8, 12)ᵀ and division by 19/90 gives <strong>(600/19, 1,044/19)ᵀ</strong>, about 31.58 and 54.95 units.</p>
+</section>

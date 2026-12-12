@@ -1,0 +1,33 @@
+<section id="q1">
+<h2>Question 1. Define the project question</h2>
+<p>For a school library project, ask which book categories accounted for the most loans during a fixed term. Decide whether renewals count before collecting data and use that rule for all categories.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Build a data dictionary</h2>
+<p>Each row represents one loan. Record a unique loan ID, loan date and book category. Check for duplicates and missing categories. The analysis can use anonymous loan records.</p><pre><code>loan_id,loan_date,category
+101,2026-07-08,Fiction
+102,2026-07-09,Science
+103,2026-07-10,Fiction</code></pre>
+</section>
+
+<section id="q3">
+<h2>Question 3. Summarise and plot</h2>
+<p>Count one row per loan, then plot one bar per category. The example data produce Fiction = 2 and Science = 1.</p><pre><code>import pandas as pd
+import matplotlib.pyplot as plt
+
+loans = pd.read_csv('loans.csv', parse_dates=['loan_date'])
+loans = loans.drop_duplicates(subset='loan_id')
+counts = loans['category'].fillna('Unclassified').value_counts()
+counts.plot.bar(rot=0)
+plt.title('Library loans by category')
+plt.xlabel('Book category')
+plt.ylabel('Number of loans')
+plt.tight_layout()
+plt.show()</code></pre>
+</section>
+
+<section id="q4">
+<h2>Question 4. Interpret and document</h2>
+<p>Report the date range, total loans, and counts by category. In the sample, Fiction is two of three loans. Record the cleaning rules, source, and limitations so another student can reproduce the result.</p>
+</section>

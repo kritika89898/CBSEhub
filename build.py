@@ -382,8 +382,18 @@ def exercise_page(subject, chapter, record):
     )
     reprint = record.get("solutionReprint") or chapter.get("indexedReprint")
     edition_note = f'<p class="edition">Exercise checked against the NCERT {escape(reprint)} reprint.</p>' if reprint else ""
-    reading_class = "worked math-worked" if subject == "mathematics" else "worked"
+    reading_class = "worked math-worked" if subject in {"mathematics", "applied-mathematics"} else "worked"
     question_source = "source material’s" if chapter.get("resourceLabel") else "textbook’s"
+    reference_note = (
+        "This original practice exercise accompanies the chapter."
+        if record.get("originalPractice")
+        else f"The solutions follow the {question_source} question numbering."
+    )
+    source_link = ""
+    if chapter.get("resourceLabel") and chapter.get("textbookPdf"):
+        source_url = escape(chapter["textbookPdf"], quote=True)
+        source_label = escape(chapter["resourceLabel"])
+        source_link = f' <a href="{source_url}">{source_label}</a>'
     return f"""
     {path}
     <div class="reading-layout">
@@ -396,7 +406,7 @@ def exercise_page(subject, chapter, record):
           <p class="eyebrow">{escape(chapter_title)}</p><h1>{escape(title)}</h1>
           <p class="lead">{count} worked solutions · Class 12 {label}</p>
         </section><button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button></div>
-        <p>The solutions follow the {question_source} question numbering.</p>
+        <p>{reference_note}{source_link}</p>
         {question_navigation(question_ids)}
         {record["solution"]}
         {edition_note}

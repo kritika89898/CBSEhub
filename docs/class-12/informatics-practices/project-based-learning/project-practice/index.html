@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Class 12 CBSE chapter resources and step-by-step worked solutions.">
+  <title>Project Based Learning · Worked project practice | CBSE Study Hub</title>
+  <script src="../../../../assets/theme.js"></script>
+  <link rel="stylesheet" href="../../../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="wordmark" href="../../../../"><span class="book" aria-hidden="true"></span>CBSE Study Hub</a>
+      <button class="theme-control" type="button" hidden></button>
+    </div>
+  </header>
+  <nav class="subject-nav" aria-label="Class 12 subjects"><div class="wrap">
+    <a href="../../../../">Class 12</a><a href="../../../../class-12/mathematics/">Mathematics</a><a href="../../../../class-12/physics/">Physics</a><a href="../../../../class-12/chemistry/">Chemistry</a>
+  </div></nav>
+  <main id="main" class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../../../">Class 12</a><span aria-hidden="true">/</span><a href="../../">Informatics Practices</a><span aria-hidden="true">/</span><a href="../">Project Based Learning</a><span aria-hidden="true">/</span><span aria-current="page">Worked project practice</span></nav>
+    <div class="reading-layout">
+      <aside class="reading-aside"><nav aria-label="In this chapter">
+        <h2>In this chapter</h2><a href="../">Chapter overview</a>
+        <a href="../project-practice/" aria-current="page">Worked project practice</a>
+      </nav></aside>
+      <article class="worked">
+        <div class="exercise-heading"><section class="intro">
+          <p class="eyebrow">Project Based Learning</p><h1>Worked project practice</h1>
+          <p class="lead">4 worked solutions · Class 12 Informatics Practices</p>
+        </section><button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button></div>
+        <p>This original practice exercise accompanies the chapter.</p>
+        <nav class="question-nav" aria-label="Jump to question"><strong>Jump to question</strong><div><a href="#q1" aria-label="Question 1">1</a><a href="#q2" aria-label="Question 2">2</a><a href="#q3" aria-label="Question 3">3</a><a href="#q4" aria-label="Question 4">4</a></div></nav>
+        <section id="q1">
+<h2>Question 1. Define the project question</h2>
+<p>For a school library project, ask which book categories accounted for the most loans during a fixed term. Decide whether renewals count before collecting data and use that rule for all categories.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Build a data dictionary</h2>
+<p>Each row represents one loan. Record a unique loan ID, loan date and book category. Check for duplicates and missing categories. The analysis can use anonymous loan records.</p><pre><code>loan_id,loan_date,category
+101,2026-07-08,Fiction
+102,2026-07-09,Science
+103,2026-07-10,Fiction</code></pre>
+</section>
+
+<section id="q3">
+<h2>Question 3. Summarise and plot</h2>
+<p>Count one row per loan, then plot one bar per category. The example data produce Fiction = 2 and Science = 1.</p><pre><code>import pandas as pd
+import matplotlib.pyplot as plt
+
+loans = pd.read_csv('loans.csv', parse_dates=['loan_date'])
+loans = loans.drop_duplicates(subset='loan_id')
+counts = loans['category'].fillna('Unclassified').value_counts()
+counts.plot.bar(rot=0)
+plt.title('Library loans by category')
+plt.xlabel('Book category')
+plt.ylabel('Number of loans')
+plt.tight_layout()
+plt.show()</code></pre>
+</section>
+
+<section id="q4">
+<h2>Question 4. Interpret and document</h2>
+<p>Report the date range, total loans, and counts by category. In the sample, Fiction is two of three loans. Record the cleaning rules, source, and limitations so another student can reproduce the result.</p>
+</section>
+
+        
+        <p class="back-link"><a href="../">Back to Project Based Learning</a></p>
+      </article>
+    </div></main>
+  <footer class="site-footer"><div class="wrap">
+    <span>CBSE Study Hub</span>
+    <a href="https://ncert.nic.in/">Official NCERT website</a>
+    <a href="https://cbseacademic.nic.in/curriculum_2027.html">CBSE curriculum</a>
+  </div></footer>
+</body>
+</html>

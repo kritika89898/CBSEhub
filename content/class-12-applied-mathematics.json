@@ -1,0 +1,289 @@
+{
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Numbers, Quantification and Numerical Applications",
+      "textbookPdf": "https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/chapter1_Numbers_Quantification_XII.pdf",
+      "resourceLabel": "CBSE student support material (PDF)",
+      "exercises": [
+        {
+          "id": "exercise-1",
+          "title": "Exercise 1 · Modulo Arithmetic and Congruence",
+          "questionCount": 10
+        },
+        {
+          "id": "exercise-3",
+          "title": "Exercise 3 · Alligation and Mixture",
+          "questionCount": 8
+        },
+        {
+          "id": "exercise-4",
+          "title": "Exercise 4 · Boats and Streams",
+          "questionCount": 7
+        },
+        {
+          "id": "exercise-5",
+          "title": "Exercise 5 · Pipes and Cisterns",
+          "questionCount": 7
+        },
+        {
+          "id": "exercise-6",
+          "title": "Exercise 6 · Races and Games",
+          "questionCount": 7
+        },
+        {
+          "id": "exercise-9",
+          "title": "Exercise 9 · Numerical Inequalities",
+          "questionCount": 10
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Algebra",
+      "textbookPdf": "https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/Chapter2_Algebra.pdf",
+      "resourceLabel": "CBSE student support material (PDF)",
+      "exercises": [
+        {
+          "id": "exercise-a",
+          "title": "Exercise A",
+          "questionCount": 7
+        },
+        {
+          "id": "exercise-b",
+          "title": "Exercise B",
+          "questionCount": 10
+        },
+        {
+          "id": "exercise-c",
+          "title": "Exercise C",
+          "questionCount": 7
+        },
+        {
+          "id": "exercise-d",
+          "title": "Exercise D",
+          "questionCount": 4
+        },
+        {
+          "id": "exercise-e",
+          "title": "Exercise E · Input-output modeling",
+          "questionCount": 4
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Differentiation and Its Applications",
+      "textbookPdf": "https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/Chapter3a_Differentiation_Applications.pdf",
+      "resourceLabel": "CBSE student support material (PDF)",
+      "exercises": [
+        {
+          "id": "3-1",
+          "title": "Exercise 3.1",
+          "questionCount": 8
+        },
+        {
+          "id": "3-2",
+          "title": "Exercise 3.2",
+          "questionCount": 10
+        },
+        {
+          "id": "3-3",
+          "title": "Exercise 3.3",
+          "questionCount": 10
+        },
+        {
+          "id": "3-4",
+          "title": "Exercise 3.4",
+          "questionCount": 8
+        },
+        {
+          "id": "3-5",
+          "title": "Exercise 3.5",
+          "questionCount": 8
+        },
+        {
+          "id": "case-studies",
+          "title": "Case-based questions",
+          "questionCount": 2
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Integration and Its Applications",
+      "textbookPdf": "https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/Chapter3b_Integration_Applications.pdf",
+      "resourceLabel": "CBSE student support material (PDF)",
+      "exercises": [
+        {
+          "id": "3-1",
+          "title": "Exercise 3.1",
+          "questionCount": 6
+        },
+        {
+          "id": "3-2",
+          "title": "Exercise 3.2",
+          "questionCount": 3
+        },
+        {
+          "id": "3-3",
+          "title": "Exercise 3.3",
+          "questionCount": 2
+        },
+        {
+          "id": "3-4",
+          "title": "Exercise 3.4",
+          "questionCount": 10
+        },
+        {
+          "id": "3-5",
+          "title": "Exercise 3.5",
+          "questionCount": 2
+        },
+        {
+          "id": "3-6",
+          "title": "Exercise 3.6",
+          "questionCount": 7
+        },
+        {
+          "id": "case-study",
+          "title": "Case-based exercise",
+          "questionCount": 5
+        },
+        {
+          "id": "miscellaneous",
+          "title": "Miscellaneous Exercise",
+          "questionCount": 4
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Differential Equations and Modeling",
+      "textbookPdf": "https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/Chapter3c_DifferentialEquations_Modeling.pdf",
+      "resourceLabel": "CBSE student support material (PDF)",
+      "exercises": [
+        {
+          "id": "exercise-1",
+          "title": "Exercise 1 · Order and Degree",
+          "questionCount": 5
+        },
+        {
+          "id": "exercise-2",
+          "title": "Exercise 2 · Verifying Solutions",
+          "questionCount": 7
+        },
+        {
+          "id": "exercise-3",
+          "title": "Exercise 3 · Forming Differential Equations",
+          "questionCount": 6
+        },
+        {
+          "id": "exercise-4",
+          "title": "Exercise 4 · Separation of Variables",
+          "questionCount": 8
+        },
+        {
+          "id": "exercise-5",
+          "title": "Exercise 5 · Exponential Models (handbook supplement)",
+          "questionCount": 11
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Probability Distributions",
+      "textbookPdf": "https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/Chapter4_Probability_Distributions.pdf",
+      "resourceLabel": "CBSE student support material (PDF)",
+      "exercises": [
+        {
+          "id": "check-your-progress",
+          "title": "Check Your Progress",
+          "questionCount": 24
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Inferential Statistics",
+      "textbookPdf": "https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/chapter5_Inferential_Statistics.pdf",
+      "resourceLabel": "CBSE student support material (PDF)",
+      "exercises": [
+        {
+          "id": "5-1",
+          "title": "Exercise 5.1",
+          "questionCount": 7
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Time-Based Data",
+      "textbookPdf": "https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/Chapter6_IndexNumbers_Time-based_data.pdf",
+      "resourceLabel": "CBSE student support material (PDF)",
+      "exercises": [
+        {
+          "id": "practice-exercise",
+          "title": "Practice Exercise · Time-Based Data and index numbers",
+          "questionCount": 13
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Financial Mathematics",
+      "textbookPdf": "https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/Chapter7_Financial_Mathematics.pdf",
+      "resourceLabel": "CBSE student support material (PDF)",
+      "exercises": [
+        {
+          "id": "7-1",
+          "title": "Exercise 7.1",
+          "questionCount": 9
+        },
+        {
+          "id": "7-2",
+          "title": "Exercise 7.2",
+          "questionCount": 6
+        },
+        {
+          "id": "7-3",
+          "title": "Exercise 7.3",
+          "questionCount": 5
+        },
+        {
+          "id": "7-4",
+          "title": "Exercise 7.4 · Interest-Rate Conversion (handbook supplement)",
+          "questionCount": 5
+        },
+        {
+          "id": "7-5",
+          "title": "Exercise 7.5",
+          "questionCount": 5
+        },
+        {
+          "id": "7-6",
+          "title": "Exercise 7.6 · Handbook supplement",
+          "questionCount": 5
+        },
+        {
+          "id": "7-7",
+          "title": "Exercise 7.7",
+          "questionCount": 8
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Linear Programming",
+      "textbookPdf": "https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/chapter8_Linear_Programming_Problems.pdf",
+      "resourceLabel": "CBSE student support material (PDF)",
+      "exercises": [
+        {
+          "id": "check-your-progress",
+          "title": "Check Your Progress",
+          "questionCount": 9
+        }
+      ]
+    }
+  ]
+}

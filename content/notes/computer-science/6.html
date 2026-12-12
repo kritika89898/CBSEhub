@@ -1,0 +1,8 @@
+<h2>Key idea</h2>
+<p>Linear search examines values one by one. Binary search requires a sorted sequence and compares the target with the midpoint before discarding half of the remaining candidates.</p>
+<h2>How it works</h2>
+<p>With inclusive bounds, continue while <code>lo &lt;= hi</code>. If the midpoint value is smaller, set <code>lo = mid + 1</code>; otherwise, after ruling out equality, set <code>hi = mid - 1</code>.</p>
+<h2>Worked example</h2>
+<p>Searching for 22 in <code>[6, 13, 22, 31, 40]</code> finds index 2 on the first comparison. Searching for 13 first eliminates the right half, then compares 6 and 13.</p>
+<h2>Check your understanding</h2>
+<p>Binary search is logarithmic on a sorted, indexable sequence. If values repeat, a basic search may return any matching occurrence. This chapter is NCERT enrichment beyond the board theory syllabus.</p>

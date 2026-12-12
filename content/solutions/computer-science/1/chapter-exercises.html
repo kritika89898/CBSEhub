@@ -1,0 +1,76 @@
+<section id="q1">
+<h2>Question 1. Syntax and exceptions</h2>
+<p>A syntax rule violation raises <code>SyntaxError</code> when Python parses or compiles the affected code. Correctly formed code can still fail during execution. For example, <code>10 / 0</code> has valid syntax but raises <code>ZeroDivisionError</code>. Both exception classes derive from <code>Exception</code>.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Recognising exception classes</h2>
+<ol type="a"><li><code>ImportError</code>: <code>from math import missing</code> attempts an unavailable import.</li><li><code>IOError</code>: opening a file that does not exist for reading raises <code>FileNotFoundError</code>, a subclass of <code>OSError</code>. In Python 3, <code>IOError</code> is an alias of <code>OSError</code>.</li><li><code>NameError</code>: <code>print(tally)</code> fails when <code>tally</code> was never defined.</li><li><code>ZeroDivisionError</code>: <code>9 / 0</code> has no arithmetic result.</li></ol>
+</section>
+
+<section id="q3">
+<h2>Question 3. Raising an exception</h2>
+<p><code>raise</code> signals an exceptional condition explicitly. With input <code>12</code> and <code>3</code>, the program prints <code>4.0</code>. A zero divisor triggers the stated exception.</p><pre><code>first = float(input('First number: '))
+second = float(input('Second number: '))
+if second == 0:
+    raise ZeroDivisionError('Enter a nonzero divisor.')
+print(first / second)</code></pre>
+</section>
+
+<section id="q4">
+<h2>Question 4. Testing the divisor with assert</h2>
+<p>Check the invariant before dividing. With assertions active the inputs <code>6</code> and <code>0</code> raise <code>AssertionError</code>. Assertions may be disabled under Python's optimization mode. Keep the explicit check from Question 3 when validating real user input.</p><pre><code>first = float(input('First number: '))
+second = float(input('Second number: '))
+assert second != 0, 'Divisor must be nonzero.'
+print(first / second)</code></pre>
+</section>
+
+<section id="q5">
+<h2>Question 5. Handling, throwing and catching</h2>
+<ol type="a"><li>Handling an exception means arranging a response when execution encounters an error condition.</li><li>Throwing, called raising in Python, creates or propagates an exception that interrupts the ordinary sequence.</li><li>Catching means control enters a matching <code>except</code> block, where the program can report or recover from the error.</li></ol>
+</section>
+
+<section id="q6">
+<h2>Question 6. Following try and except</h2>
+<p>Python executes the <code>try</code> suite first. For input such as <code>four</code>, <code>int()</code> raises <code>ValueError</code> and control jumps to the handler. For <code>4</code>, it prints <code>8</code> and skips the handler.</p><pre><code>try:
+    number = int(input('Number: '))
+    print(number * 2)
+except ValueError:
+    print('Enter an integer.')</code></pre>
+</section>
+
+<section id="q7">
+<h2>Question 7. Completing the handlers</h2>
+<p>The blanks in order are <code>ValueError</code>, <code>ZeroDivisionError</code>, and <code>finally</code>. Integer conversion can fail before division. Only a successful <code>try</code> runs <code>else</code>. The completion message belongs inside <code>finally</code>.</p>
+</section>
+
+<section id="q8">
+<h2>Question 8. Argument count and math domain</h2>
+<p>A wrong argument count raises <code>TypeError</code>. A valid call to <code>sqrt()</code> with a negative real argument raises <code>ValueError</code>. Test the two conditions separately so you can observe both handlers.</p><pre><code>from math import sqrt
+
+try:
+    sqrt(9, 3)
+except TypeError:
+    print('sqrt accepts one argument.')
+
+try:
+    sqrt(-9)
+except ValueError:
+    print('A real square root needs nonnegative input.')</code></pre>
+</section>
+
+<section id="q9">
+<h2>Question 9. Guaranteed cleanup</h2>
+<p>The <code>finally</code> suite runs when normal control leaves the <code>try</code> statement, including successful execution and exception propagation. Here it reports the end of each run, including invalid input.</p><pre><code>try:
+    a = int(input('Numerator: '))
+    b = int(input('Denominator: '))
+    result = a / b
+except ValueError:
+    print('Use integers.')
+except ZeroDivisionError:
+    print('Divisor must be nonzero.')
+else:
+    print(result)
+finally:
+    print('Finished.')</code></pre>
+</section>

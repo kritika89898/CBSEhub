@@ -1,0 +1,11 @@
+<h2>Key idea</h2>
+<p>A queue follows first in, first out. Enqueue adds at the rear, and dequeue removes at the front. A deque allows both operations at either end.</p>
+<h2>How it works</h2>
+<p><code>append</code> and <code>popleft</code> on <code>collections.deque</code> express an efficient queue. The textbook can instead illustrate the queue with a list. Removing its first element shifts the remaining elements.</p>
+<h2>Worked example</h2>
+<pre><code>from collections import deque
+work = deque(["A", "B"])
+work.append("C")
+print(work.popleft(), list(work))  # A ['B', 'C']</code></pre>
+<h2>Check your understanding</h2>
+<p>Think of a print queue: the earliest submitted job goes first. This chapter is NCERT enrichment beyond the 2026–27 board theory syllabus.</p>

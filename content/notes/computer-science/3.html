@@ -1,0 +1,11 @@
+<h2>Key idea</h2>
+<p>A stack follows last in, first out. A new item is pushed onto the top, and a pop removes the current top. Peeking reads the top without removing it.</p>
+<h2>How it works</h2>
+<p>For a Python list, <code>append</code> pushes and <code>pop()</code> removes the last item. A pop on an empty stack is underflow. Overflow is relevant to an explicitly fixed capacity.</p>
+<h2>Worked example</h2>
+<pre><code>s = []
+s.append("A")
+s.append("B")
+print(s.pop(), s[-1])  # B A</code></pre><p>The most recently pushed item, B, is removed first. The earlier item A remains at the top.</p>
+<h2>Check your understanding</h2>
+<p>Balanced delimiters and undo histories are common applications. For textbook postfix evaluation, pop the right operand first and the left operand second. The 2026–27 theory syllabus specifically lists push and pop using a Python list.</p>

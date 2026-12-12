@@ -1,0 +1,19 @@
+<section id="q1">
+<h2>Question 1. Evaluate the indefinite integrals</h2>
+<ol type="i"><li>Set u = x². The integral is (1/2) ∫ ue<sup>u</sup> du = (1/2)(x² − 1)e<sup>x²</sup> + C.</li><li>For x &gt; 0, factor x⁴ under the fourth root to write the integrand as x⁻⁴(1 − x⁻³)<sup>1/4</sup>. With u = 1 − x⁻³, dx/x⁴ = du/3, so the result is (4/15)(1 − x⁻³)<sup>5/4</sup> + C. On the real branch x &lt; 0, factor using |x| to obtain the negative of this primitive.</li><li>Divide to get x + 10x/(x⁴ − 9). For the remaining term set u = x² and split 5/(u² − 9). The answer is x²/2 + (5/6) ln|(x² − 3)/(x² + 3)| + C.</li><li>Use u = 2<sup>x</sup> and integrate 1/[ln 2 · √(u² − 1)]. The result is ln(u + √(u² − 1))/ln 2 + C, with u = 2<sup>x</sup>.</li><li>Set u = e<sup>−x</sup>. Integrate −u/(1 + u)² to obtain −ln(1 + u) − 1/(1 + u) + C. Replace u by e<sup>−x</sup>.</li><li>Split as ln x + x ln x and use integration by parts on each term. The result is (x + x²/2) ln x − x − x²/4 + C.</li></ol>
+</section>
+
+<section id="q2">
+<h2>Question 2. Evaluate the definite integrals</h2>
+<ol type="i"><li>Divide into x + 1 − 1/x + 2/(x − 1). Evaluate the primitive from 2 to 3 to obtain 7/2 + 3 ln 2 − ln 3.</li><li>Let u = x⁻² − 1. The integrand becomes −(1/2)u<sup>1/3</sup> du, with bounds 8 and 0. The result is (3/8) × 8<sup>4/3</sup> = 6.</li><li>Write ln(1/x − 1) = ln(1 − x) − ln x over (0, 1). Both integrals converge and are equal by x ↦ 1 − x, so the difference is 0.</li><li>Set u = 2 − x. Expand (2 − u)²√u and integrate from 0 to 2. Evaluating (8/3)u<sup>3/2</sup> − (8/5)u<sup>5/2</sup> + (2/7)u<sup>7/2</sup> gives 128√2/105.</li><li>Since x³ is odd, the values of the integrand at x and −x sum to 1. Integrating over the symmetric interval gives 1.</li><li>The integrand vanishes for x ≥ 0. For −1 ≤ x ≤ 0 it is √(−2x). With u = −x the integral becomes √2 ∫ from 0 to 1 of √u du = 2√2/3.</li></ol>
+</section>
+
+<section id="q3">
+<h2>Question 3. Prove the exponential antiderivative</h2>
+<p>Expand the fraction as (a/b)<sup>x</sup> + (b/a)<sup>x</sup> + 2. For positive a ≠ b, integrate each exponential. Since ln(b/a) = −ln(a/b), the result is [(a/b)<sup>x</sup> − (b/a)<sup>x</sup>]/(ln a − ln b) + 2x + C. If a = b, the integrand is the constant 4.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Recover demand, supply and both surpluses</h2>
+<p>Price at zero quantity is 12 on the demand line and 5 on the supply line. Both meet at (30, 8). This gives <strong>p<sub>D</sub> = 12 − 2x/15 and p<sub>S</sub> = 5 + x/10</strong>. The consumer surplus is the triangle of height 12 − 8 and width 30, or <strong>₹60</strong>. The producer surplus has height 8 − 5 and width 30, giving <strong>₹45</strong>.</p>
+</section>

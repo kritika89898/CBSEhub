@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Class 12 CBSE chapter resources and step-by-step worked solutions.">
+  <title>Integration and Its Applications · Miscellaneous Exercise | CBSE Study Hub</title>
+  <script src="../../../../assets/theme.js"></script>
+  <link rel="stylesheet" href="../../../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="wordmark" href="../../../../"><span class="book" aria-hidden="true"></span>CBSE Study Hub</a>
+      <button class="theme-control" type="button" hidden></button>
+    </div>
+  </header>
+  <nav class="subject-nav" aria-label="Class 12 subjects"><div class="wrap">
+    <a href="../../../../">Class 12</a><a href="../../../../class-12/mathematics/">Mathematics</a><a href="../../../../class-12/physics/">Physics</a><a href="../../../../class-12/chemistry/">Chemistry</a>
+  </div></nav>
+  <main id="main" class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../../../">Class 12</a><span aria-hidden="true">/</span><a href="../../">Applied Mathematics</a><span aria-hidden="true">/</span><a href="../">Integration and Its Applications</a><span aria-hidden="true">/</span><span aria-current="page">Miscellaneous Exercise</span></nav>
+    <div class="reading-layout">
+      <aside class="reading-aside"><nav aria-label="In this chapter">
+        <h2>In this chapter</h2><a href="../">Chapter overview</a>
+        <a href="../3-1/">Exercise 3.1</a><a href="../3-2/">Exercise 3.2</a><a href="../3-3/">Exercise 3.3</a><a href="../3-4/">Exercise 3.4</a><a href="../3-5/">Exercise 3.5</a><a href="../3-6/">Exercise 3.6</a><a href="../case-study/">Case-based exercise</a><a href="../miscellaneous/" aria-current="page">Miscellaneous Exercise</a>
+      </nav></aside>
+      <article class="worked math-worked">
+        <div class="exercise-heading"><section class="intro">
+          <p class="eyebrow">Integration and Its Applications</p><h1>Miscellaneous Exercise</h1>
+          <p class="lead">4 worked solutions · Class 12 Applied Mathematics</p>
+        </section><button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button></div>
+        <p>The solutions follow the source material’s question numbering. <a href="https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/Chapter3b_Integration_Applications.pdf">CBSE student support material (PDF)</a></p>
+        <nav class="question-nav" aria-label="Jump to question"><strong>Jump to question</strong><div><a href="#q1" aria-label="Question 1">1</a><a href="#q2" aria-label="Question 2">2</a><a href="#q3" aria-label="Question 3">3</a><a href="#q4" aria-label="Question 4">4</a></div></nav>
+        <section id="q1">
+<h2>Question 1. Evaluate the indefinite integrals</h2>
+<ol type="i"><li>Set u = x². The integral is (1/2) ∫ ue<sup>u</sup> du = (1/2)(x² − 1)e<sup>x²</sup> + C.</li><li>For x &gt; 0, factor x⁴ under the fourth root to write the integrand as x⁻⁴(1 − x⁻³)<sup>1/4</sup>. With u = 1 − x⁻³, dx/x⁴ = du/3, so the result is (4/15)(1 − x⁻³)<sup>5/4</sup> + C. On the real branch x &lt; 0, factor using |x| to obtain the negative of this primitive.</li><li>Divide to get x + 10x/(x⁴ − 9). For the remaining term set u = x² and split 5/(u² − 9). The answer is x²/2 + (5/6) ln|(x² − 3)/(x² + 3)| + C.</li><li>Use u = 2<sup>x</sup> and integrate 1/[ln 2 · √(u² − 1)]. The result is ln(u + √(u² − 1))/ln 2 + C, with u = 2<sup>x</sup>.</li><li>Set u = e<sup>−x</sup>. Integrate −u/(1 + u)² to obtain −ln(1 + u) − 1/(1 + u) + C. Replace u by e<sup>−x</sup>.</li><li>Split as ln x + x ln x and use integration by parts on each term. The result is (x + x²/2) ln x − x − x²/4 + C.</li></ol>
+</section>
+
+<section id="q2">
+<h2>Question 2. Evaluate the definite integrals</h2>
+<ol type="i"><li>Divide into x + 1 − 1/x + 2/(x − 1). Evaluate the primitive from 2 to 3 to obtain 7/2 + 3 ln 2 − ln 3.</li><li>Let u = x⁻² − 1. The integrand becomes −(1/2)u<sup>1/3</sup> du, with bounds 8 and 0. The result is (3/8) × 8<sup>4/3</sup> = 6.</li><li>Write ln(1/x − 1) = ln(1 − x) − ln x over (0, 1). Both integrals converge and are equal by x ↦ 1 − x, so the difference is 0.</li><li>Set u = 2 − x. Expand (2 − u)²√u and integrate from 0 to 2. Evaluating (8/3)u<sup>3/2</sup> − (8/5)u<sup>5/2</sup> + (2/7)u<sup>7/2</sup> gives 128√2/105.</li><li>Since x³ is odd, the values of the integrand at x and −x sum to 1. Integrating over the symmetric interval gives 1.</li><li>The integrand vanishes for x ≥ 0. For −1 ≤ x ≤ 0 it is √(−2x). With u = −x the integral becomes √2 ∫ from 0 to 1 of √u du = 2√2/3.</li></ol>
+</section>
+
+<section id="q3">
+<h2>Question 3. Prove the exponential antiderivative</h2>
+<p>Expand the fraction as (a/b)<sup>x</sup> + (b/a)<sup>x</sup> + 2. For positive a ≠ b, integrate each exponential. Since ln(b/a) = −ln(a/b), the result is [(a/b)<sup>x</sup> − (b/a)<sup>x</sup>]/(ln a − ln b) + 2x + C. If a = b, the integrand is the constant 4.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Recover demand, supply and both surpluses</h2>
+<p>Price at zero quantity is 12 on the demand line and 5 on the supply line. Both meet at (30, 8). This gives <strong>p<sub>D</sub> = 12 − 2x/15 and p<sub>S</sub> = 5 + x/10</strong>. The consumer surplus is the triangle of height 12 − 8 and width 30, or <strong>₹60</strong>. The producer surplus has height 8 − 5 and width 30, giving <strong>₹45</strong>.</p>
+</section>
+
+        
+        <p class="back-link"><a href="../">Back to Integration and Its Applications</a></p>
+      </article>
+    </div></main>
+  <footer class="site-footer"><div class="wrap">
+    <span>CBSE Study Hub</span>
+    <a href="https://ncert.nic.in/">Official NCERT website</a>
+    <a href="https://cbseacademic.nic.in/curriculum_2027.html">CBSE curriculum</a>
+  </div></footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<section id="q1">
+<h2>Question 1. Integrate by partial fractions</h2>
+<ol type="i"><li>Use −1/[2(x + 2)] + 3/[2(x + 4)]. Integration gives −(1/2) ln|x + 2| + (3/2) ln|x + 4| + C.</li><li>Let u = x². The remaining fraction is (1/2)[1/(u + 1) − 1/(u + 2)]. Hence the answer is (1/2) ln[(x² + 1)/(x² + 2)] + C.</li><li>Multiply numerator and denominator by e<sup>−2x</sup>. The result integrates to (1/2) ln|1 − e<sup>−2x</sup>| + C, because the inner derivative is 2e<sup>−2x</sup>.</li><li>Take u = ln x, which cancels the dx/x factor. Then 1/[(u − 1)(u − 2)] = 1/(u − 2) − 1/(u − 1). Integrate to obtain ln|ln x − 2| − ln|ln x − 1| + C.</li><li>Split into 1/[2(x − 2)] + 1/(x − 2)² − 1/[2(x + 2)]. The integral is (1/2) ln|(x − 2)/(x + 2)| − 1/(x − 2) + C.</li><li>With u = e<sup>−x</sup>, the transformed integrand is −u/(1 + u). Its integral is −u + ln(1 + u) + C, so substitute back u = e<sup>−x</sup>.</li><li>Factor the denominator as (x − 1)(x + 1)(x + 2). The coefficients are 3/2, 1/2 and −2, so the result is (3/2) ln|x − 1| + (1/2) ln|x + 1| − 2 ln|x + 2| + C.</li><li>The split is 2/[9(x − 1)] + 1/[3(x − 1)²] − 2/[9(x + 2)]. Hence the answer is (2/9) ln|(x − 1)/(x + 2)| − 1/[3(x − 1)] + C.</li><li>Write the integrand as −1/x + x³/(x⁴ − 1). Integrate the second term with u = x⁴ − 1 to obtain −ln|x| + (1/4) ln|x⁴ − 1| + C.</li><li>For nonzero n, write the integrand as 1/x − x<sup>n−1</sup>/(1 + x<sup>n</sup>). The result is ln|x| − (1/n) ln|1 + x<sup>n</sup>| + C on the domain of the expression. If n = 0, it is (1/2) ln|x| + C.</li><li>Decompose as 1/x + 1/(1 − 2x). The integral is ln|x| − (1/2) ln|1 − 2x| + C.</li></ol>
+</section>
+
+<section id="q2">
+<h2>Question 2. Verify the total-revenue expression</h2>
+<p>Write the given marginal revenue as 5 + 6/(x + 3)². An antiderivative is 5x − 6/(x + 3) + K. Revenue is zero at zero sales, which gives K = 2. Combining the rational terms yields <strong>R(x) = 5x + 2x/(x + 3)</strong>.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Find revenue and demand</h2>
+<p>Integrating gives R(x) = −ab/(x + b) − cx + K. For b ≠ 0, impose R(0) = 0 to obtain K = a. Thus <strong>R(x) = ax/(x + b) − cx</strong>. Since revenue equals unit price times quantity, the inverse demand is <strong>p(x) = a/(x + b) − c</strong> for x &gt; 0.</p>
+</section>

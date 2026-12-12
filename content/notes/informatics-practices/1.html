@@ -1,0 +1,24 @@
+<section>
+<h2>Querying and filtering</h2>
+<p>Use <code>SELECT</code> for output columns, <code>FROM</code> for source tables, and <code>WHERE</code> for row conditions. <code>ORDER BY</code> controls presentation. SQL returns an unspecified order unless you ask for one. Group rows with <code>GROUP BY</code> and filter the groups with <code>HAVING</code>.</p>
+</section>
+
+<section>
+<h2>Functions and joins</h2>
+<p>The CBSE course uses MySQL syntax. <code>ROUND</code> and <code>MOD</code> handle numbers. <code>LEFT</code>, <code>RIGHT</code>, <code>SUBSTR</code>, <code>INSTR</code> and <code>TRIM</code> handle text. <code>YEAR</code>, <code>MONTHNAME</code> and <code>DAYNAME</code> extract date parts. Connect related tables with a join condition on their matching key columns.</p>
+</section>
+
+<section>
+<h2>Worked example</h2>
+<pre><code>SELECT team, COUNT(*) AS members, AVG(score) AS mean_score
+FROM results
+WHERE status = 'Published'
+GROUP BY team
+HAVING COUNT(*) &gt;= 2
+ORDER BY mean_score DESC;</code></pre><p>The query removes unpublished rows first, then calculates statistics for each team and keeps groups of at least two.</p>
+</section>
+
+<section>
+<h2>Common mistakes</h2>
+<p>Use <code>IS NULL</code> to test for missing SQL values. <code>COUNT(*)</code> counts rows, while <code>COUNT(column)</code> ignores NULLs in that column. A missing join condition can multiply row counts.</p>
+</section>

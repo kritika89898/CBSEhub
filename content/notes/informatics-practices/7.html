@@ -1,0 +1,22 @@
+<section>
+<h2>Planning a project</h2>
+<p>Start with one answerable question and choose a dataset you can use lawfully. Record its source, dates, units, licence and limitations. Keep an original copy and document each cleaning step.</p>
+</section>
+
+<section>
+<h2>Worked example</h2>
+<pre><code>import pandas as pd
+logs = pd.DataFrame({"month": ["Jan", "Jan", "Feb"], "loans": [3, 5, 6]})
+monthly = logs.groupby("month", sort=False)["loans"].sum()
+monthly.plot(kind="bar", ylabel="Loans", title="Library loans")</code></pre><p>The sample totals are January 8 and February 6. This small dataset demonstrates the workflow, but it cannot establish a long-term trend.</p>
+</section>
+
+<section>
+<h2>Checks before publishing</h2>
+<p>Validate column types and totals, test for duplicates and missing values, label units, check permissions and avoid exposing personal information. Explain what the results show and where the data are too limited for a conclusion.</p>
+</section>
+
+<section>
+<h2>Avoiding double counting</h2>
+<p>When a file contains a Total row and the regional or demographic rows that make it up, select a single level before aggregating. Adding the Total to its own components inflates the result.</p>
+</section>

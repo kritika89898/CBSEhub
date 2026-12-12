@@ -1,0 +1,210 @@
+{
+  "chapterScope": "The 2026–27 CBSE theory syllabus covers Python, networking and databases. Queue, sorting, searching and understanding data are included as NCERT enrichment. The final study unit covers Python functions and database connectivity from the CBSE syllabus.",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Exception Handling in Python",
+      "book": "NCERT Computer Science",
+      "bookChapter": 1,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lecs101.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 9
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "File Handling in Python",
+      "book": "NCERT Computer Science",
+      "bookChapter": 2,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lecs102.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 10
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Stack",
+      "book": "NCERT Computer Science",
+      "bookChapter": 3,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lecs103.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 7
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Queue",
+      "book": "NCERT Computer Science",
+      "bookChapter": 4,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lecs104.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 8
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Sorting",
+      "book": "NCERT Computer Science",
+      "bookChapter": 5,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lecs105.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 6
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Searching",
+      "book": "NCERT Computer Science",
+      "bookChapter": 6,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lecs106.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 9
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Understanding Data",
+      "book": "NCERT Computer Science",
+      "bookChapter": 7,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lecs107.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 9
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Database Concepts",
+      "book": "NCERT Computer Science",
+      "bookChapter": 8,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lecs108.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 13
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Structured Query Language (SQL)",
+      "book": "NCERT Computer Science",
+      "bookChapter": 9,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lecs109.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 8
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Computer Networks",
+      "book": "NCERT Computer Science",
+      "bookChapter": 10,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lecs110.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 16
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Data Communication",
+      "book": "NCERT Computer Science",
+      "bookChapter": 11,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lecs111.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 13
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Security Aspects",
+      "book": "NCERT Computer Science",
+      "bookChapter": 12,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lecs112.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 17
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Project Based Learning",
+      "book": "NCERT Computer Science",
+      "bookChapter": 13,
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/lecs113.pdf",
+      "indexedReprint": "2026-27",
+      "exercises": []
+    },
+    {
+      "number": 14,
+      "title": "Python Functions and SQL Connectivity",
+      "book": "CBSE syllabus supplement",
+      "bookChapter": 1,
+      "textbookPdf": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Computer_Science_SecP2_2026-27.pdf",
+      "resourceLabel": "Official CBSE Computer Science syllabus (PDF)",
+      "exercises": [
+        {
+          "id": "practice-exercise",
+          "title": "Original practice exercise",
+          "questionCount": 8,
+          "originalPractice": true
+        }
+      ]
+    }
+  ]
+}

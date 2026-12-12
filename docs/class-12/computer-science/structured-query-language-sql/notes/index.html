@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Class 12 CBSE chapter resources and step-by-step worked solutions.">
+  <title>Structured Query Language (SQL) revision notes | CBSE Study Hub</title>
+  <script src="../../../../assets/theme.js"></script>
+  <link rel="stylesheet" href="../../../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="wordmark" href="../../../../"><span class="book" aria-hidden="true"></span>CBSE Study Hub</a>
+      <button class="theme-control" type="button" hidden></button>
+    </div>
+  </header>
+  <nav class="subject-nav" aria-label="Class 12 subjects"><div class="wrap">
+    <a href="../../../../">Class 12</a><a href="../../../../class-12/mathematics/">Mathematics</a><a href="../../../../class-12/physics/">Physics</a><a href="../../../../class-12/chemistry/">Chemistry</a>
+  </div></nav>
+  <main id="main" class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../../../">Class 12</a><span aria-hidden="true">/</span><a href="../../">Computer Science</a><span aria-hidden="true">/</span><a href="../">Structured Query Language (SQL)</a><span aria-hidden="true">/</span><span aria-current="page">Revision notes</span></nav>
+    <article class="worked math-worked notes">
+      <div class="exercise-heading">
+        <section class="intro">
+          <h1>Structured Query Language (SQL) revision notes</h1>
+          <p class="lead">Chapter 9 · NCERT Computer Science</p>
+        </section>
+        <button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button>
+      </div>
+      <h2>Key idea</h2>
+<p>DDL defines or changes the schema. Data-changing statements insert, update and delete rows. A <code>SELECT</code> query retrieves data. Use constraints such as <code>PRIMARY KEY</code>, <code>UNIQUE</code> and <code>NOT NULL</code> to enforce rules.</p>
+<h2>How it works</h2>
+<p><code>WHERE</code> filters rows before grouping and <code>HAVING</code> filters groups. Join tables using explicit matching columns. Use <code>IS NULL</code> for missing values; <code>COUNT(column)</code> ignores NULLs while <code>COUNT(*)</code> counts matched rows.</p>
+<h2>Worked example</h2>
+<pre><code>SELECT club, COUNT(*) AS members
+FROM Student
+WHERE active = 1
+GROUP BY club
+HAVING COUNT(*) &gt;= 2
+ORDER BY members DESC;</code></pre><p>The query reports only clubs with at least two active registrations.</p>
+<h2>Check your understanding</h2>
+<p>Without <code>ORDER BY</code>, row order is unspecified. Write a narrow <code>WHERE</code> clause before updating or deleting rows. With Python and MySQL, bind query parameters rather than assembling SQL from user input.</p>
+
+      <p class="back-link"><a href="../">See textbook and exercise solutions</a></p>
+    </article></main>
+  <footer class="site-footer"><div class="wrap">
+    <span>CBSE Study Hub</span>
+    <a href="https://ncert.nic.in/">Official NCERT website</a>
+    <a href="https://cbseacademic.nic.in/curriculum_2027.html">CBSE curriculum</a>
+  </div></footer>
+</body>
+</html>

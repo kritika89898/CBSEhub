@@ -1,0 +1,8 @@
+<h2>Time series and its components</h2>
+<p>A time series records the same variable at successive dates. The secular trend is overall long-run direction. Seasonal movements recur within a year, cycles occur over longer spans, and irregular variations reflect unusual short-lived effects.</p>
+<h2>Finding a trend</h2>
+<p>A moving average smooths short-run movements. For an odd window, assign its mean to the middle observation. An even window falls between observation dates, so average neighboring moving averages to center it.</p>
+<p>For the least-squares trend <math xmlns="http://www.w3.org/1998/Math/MathML"><mover><mi>Y</mi><mo>^</mo></mover><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>x</mi></math>, center the time coding so Σ<em>x</em> = 0. Then <em>a</em> = Σ<em>Y</em>/<em>n</em> and <em>b</em> = Σ<em>xY</em>/Σ<em>x</em>². Keep the time code consistent when making a forecast.</p>
+<h2>Worked revision example</h2>
+<p>Annual observations 8, 10 and 15 have centered codes −1, 0 and 1. The fitted intercept is 11 and the slope is (15 − 8)/2 = 3.5 per year. The fitted values at those dates are 7.5, 11 and 14.5.</p>
+<p>The linked handbook also contains index numbers. The current Time-Based Data syllabus focuses on time series and trend estimation.</p>

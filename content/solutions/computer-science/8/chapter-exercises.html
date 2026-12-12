@@ -1,0 +1,64 @@
+<section id="q1">
+<h2>Question 1. Relational terminology</h2>
+<ol type="a"><li>A table, called a relation in the relational model.</li><li>A data dictionary or system catalogue, which stores metadata.</li><li>A candidate key, if minimal. One candidate key may be selected as the primary key.</li><li><code>NULL</code>.</li><li>An alternate key.</li><li>A relational database management system, or RDBMS.</li></ol>
+</section>
+
+<section id="q2">
+<h2>Question 2. Optional foreign keys</h2>
+<p>An optional relationship can be represented by <code>NULL</code> in a foreign-key column, unless that column is also declared <code>NOT NULL</code>. For example, <code>Student.ClubID</code> can be <code>NULL</code> for a student without a club. An ID entered for an enrolled student must match an existing club.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Distinguishing the concepts</h2>
+<ol type="a"><li>The schema describes structure and constraints. The state is the actual contents at a particular time.</li><li>A primary key uniquely identifies rows and cannot be null. A foreign key refers to a key in a referenced table and can repeat.</li><li>Degree is the number of attributes. Cardinality is the number of tuples.</li></ol>
+</section>
+
+<section id="q4">
+<h2>Question 4. Reducing repeated data</h2>
+<p>Store each independent fact in its own relation. For example, keep one club row with its name and use the club ID in student rows. A club name change now affects one row. Foreign keys maintain valid references between the tables.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. How a relational DBMS helps</h2>
+<p>A DBMS can enforce keys and data types, centralize shared facts, provide ad hoc queries with joins, control authorised access, coordinate simultaneous changes and support backup and recovery. Flat files require application code and cross-file coordination to match these capabilities.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Validating sports preferences</h2>
+<ol type="a"><li>The rule requires a preference from every student. Declare <code>Preference NOT NULL</code>, so 24 needs an actual choice.</li><li>Roll 17 violates the rule of one row per student. Declare <code>Roll_no</code> the primary key to reject the second row.</li><li>A row for Kabaddi without a student has a null key and cannot be accepted. Keep the activity in an activities table if the school wants to list it as available.</li></ol>
+</section>
+
+<section id="q7">
+<h2>Question 7. Comparing two relation states</h2>
+<p>The states are equivalent after aligning the attributes by name. Each roll number has the same sport in both sections. The relational model treats the rows as a set, and the display order of named columns carries no meaning.</p>
+</section>
+
+<section id="q8">
+<h2>Question 8. Designing the canteen database</h2>
+<ol type="a"><li><code>ITEM(ItemID INT PRIMARY KEY, ItemName VARCHAR(80) UNIQUE NOT NULL, UnitPrice DECIMAL(8,2) NOT NULL)</code> stores the current price once per distinct item.</li><li><code>BILL(BillNo INT PRIMARY KEY)</code> identifies one order. <code>BILL_LINE(BillNo INT, ItemID INT, Qty INT NOT NULL, PRIMARY KEY (BillNo, ItemID))</code> stores one line per item per bill. Add foreign keys from <code>BillNo</code> and <code>ItemID</code> to <code>BILL</code> and <code>ITEM</code>, and require <code>Qty &gt; 0</code>. A historical unit price can be stored on each bill line if billed amounts must survive later price changes.</li><li>Store calories per item in <code>ITEM</code>. Multiply that value by the line quantity to obtain its total calories.</li></ol>
+</section>
+
+<section id="q9">
+<h2>Question 9. Employee and dependent relations</h2>
+<ol type="a"><li><code>EmployeeID</code> and <code>AadharNumber</code> are candidate keys when each is assigned uniquely and present for every employee.</li><li>Join <code>EMPLOYEE.EmployeeID</code> to the foreign key <code>DEPENDENT.EmployeeID</code>. Filter on the employee ID to get that employee's dependent rows.</li><li>The degrees are 5 and 3 respectively.</li></ol>
+</section>
+
+<section id="q10">
+<h2>Question 10. Checking uniform and cost rows</h2>
+<ol type="a"><li>(i) Accept. The code 7 is new, the name is present, and colour can be null. (ii) Reject the repeated primary key 4. (iii) Reject the null item name.</li><li>(i) Reject price 0 because it fails the positive-price check. (ii) The shown composite key and price restrictions alone would permit the row. In a linked schema with <code>COST.UCode</code> referencing <code>UNIFORM.UCode</code>, it is rejected because uniform 9 does not exist. The foreign key is needed to enforce that rule.</li></ol>
+</section>
+
+<section id="q11">
+<h2>Question 11. Movie and auditorium keys</h2>
+<ol type="a"><li>Yes. <code>Movie_ID</code> is the natural choice among the listed attributes for uniquely coded movies.</li><li>Yes for the given model, which represents one row per auditorium. A separate screening relation is appropriate when recording multiple show times per auditorium.</li><li><code>AUDI.Movie_ID</code> is a foreign key referencing <code>MOVIE.Movie_ID</code>. Multiple auditoriums may therefore show the same movie.</li></ol>
+</section>
+
+<section id="q12">
+<h2>Question 12. Student project keys</h2>
+<ol type="a"><li>Use <code>Registration_ID</code> for <code>STUDENT</code> and <code>ProjectNo</code> for <code>PROJECT</code>. Use <code>(Registration_ID, ProjectNo)</code> for an assignment relation that allows several projects per student. If each student can receive only one assignment, <code>Registration_ID</code> alone is a minimal key there.</li><li>The two assignment fields reference the matching keys in <code>STUDENT</code> and <code>PROJECT</code>.</li><li><code>RollNo</code> is an alternate key if the school guarantees school-wide uniqueness and requires a value. The displayed rows satisfy that assumption.</li><li>With the alternate-key uniqueness rule, a duplicate cannot be inserted. Registration ID as primary key alone does not enforce roll number uniqueness.</li></ol>
+</section>
+
+<section id="q13">
+<h2>Question 13. Validating student project inserts</h2>
+<ol type="a"><li>A missing roll number is rejected if <code>RollNo</code> is the required alternate key.</li><li>A missing primary key <code>Registration_ID</code> is rejected.</li><li>A missing submission date can be accepted if the date field allows nulls. The question lists no date requirement.</li><li>The assignment is rejected because the registration ID and project number do not have corresponding parent rows.</li></ol>
+</section>

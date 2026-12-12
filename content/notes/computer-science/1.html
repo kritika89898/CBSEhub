@@ -1,0 +1,14 @@
+<h2>Key idea</h2>
+<p>An exception interrupts normal control flow. A syntax error prevents Python from parsing the affected code, while an exception such as <code>ValueError</code> occurs as valid code runs.</p>
+<h2>How it works</h2>
+<p>Place the operation that may fail inside <code>try</code>. Use a specific <code>except</code> clause for each expected exception. An optional <code>else</code> runs after a successful try block. <code>finally</code> normally runs whether the operation succeeds, fails or returns.</p>
+<h2>Worked example</h2>
+<pre><code>try:
+    n = int("12")
+    print(48 // n)
+except (ValueError, ZeroDivisionError) as error:
+    print(type(error).__name__)
+finally:
+    print("Finished")</code></pre><p>The output is <code>4</code> followed by <code>Finished</code>. Changing <code>"12"</code> to <code>"0"</code> prints <code>ZeroDivisionError</code> followed by <code>Finished</code>.</p>
+<h2>Check your understanding</h2>
+<p>Avoid a broad handler that conceals unrelated errors. Use <code>raise</code> to report invalid input programmatically. Use assertions for debugging invariants because optimized Python can disable them.</p>

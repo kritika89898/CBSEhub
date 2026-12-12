@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Class 12 CBSE chapter resources and step-by-step worked solutions.">
+  <title>Algebra · Exercise D | CBSE Study Hub</title>
+  <script src="../../../../assets/theme.js"></script>
+  <link rel="stylesheet" href="../../../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="wordmark" href="../../../../"><span class="book" aria-hidden="true"></span>CBSE Study Hub</a>
+      <button class="theme-control" type="button" hidden></button>
+    </div>
+  </header>
+  <nav class="subject-nav" aria-label="Class 12 subjects"><div class="wrap">
+    <a href="../../../../">Class 12</a><a href="../../../../class-12/mathematics/">Mathematics</a><a href="../../../../class-12/physics/">Physics</a><a href="../../../../class-12/chemistry/">Chemistry</a>
+  </div></nav>
+  <main id="main" class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../../../">Class 12</a><span aria-hidden="true">/</span><a href="../../">Applied Mathematics</a><span aria-hidden="true">/</span><a href="../">Algebra</a><span aria-hidden="true">/</span><span aria-current="page">Exercise D</span></nav>
+    <div class="reading-layout">
+      <aside class="reading-aside"><nav aria-label="In this chapter">
+        <h2>In this chapter</h2><a href="../">Chapter overview</a>
+        <a href="../exercise-a/">Exercise A</a><a href="../exercise-b/">Exercise B</a><a href="../exercise-c/">Exercise C</a><a href="../exercise-d/" aria-current="page">Exercise D</a><a href="../exercise-e/">Exercise E · Input-output modeling</a>
+      </nav></aside>
+      <article class="worked math-worked">
+        <div class="exercise-heading"><section class="intro">
+          <p class="eyebrow">Algebra</p><h1>Exercise D</h1>
+          <p class="lead">4 worked solutions · Class 12 Applied Mathematics</p>
+        </section><button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button></div>
+        <p>The solutions follow the source material’s question numbering. <a href="https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/Chapter2_Algebra.pdf">CBSE student support material (PDF)</a></p>
+        <nav class="question-nav" aria-label="Jump to question"><strong>Jump to question</strong><div><a href="#q1" aria-label="Question 1">1</a><a href="#q2" aria-label="Question 2">2</a><a href="#q3" aria-label="Question 3">3</a><a href="#q4" aria-label="Question 4">4</a></div></nav>
+        <p>These worked answers follow the question order in the official CBSE Student Support Material. Elementary transformations and row reduction are included as handbook enrichment alongside the matrix method and Cramer’s rule. See the <a href="https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/Chapter2_Algebra.pdf">handbook PDF</a> for the printed questions.</p>
+<section id="q1">
+<h2>Question 1. Find four inverses by elementary row operations</h2>
+<p>Attach an identity matrix to the right of each given A, giving [A | I]. Apply each listed operation across the full row. When the left block is the identity, the right block is A<sup>−1</sup>. Operations below are applied in the listed order.</p><ol type="i"><li><p>Use R₂ ← R₂ + ⅗R₁ and R₂ ← (5/7)R₂. Then use R₁ ← R₁ + R₂ and R₁ ← −R₁/5.</p><figure><figcaption>Inverse</figcaption><pre>⎡ −2/7  −1/7 ⎤
+⎣  3/7   5/7 ⎦</pre></figure></li><li><p>Use R₂ ← R₂ + (5/3)R₁ and R₂ ← 3R₂. Then use R₁ ← R₁ + R₂ and R₁ ← −R₁/3.</p><figure><figcaption>Inverse</figcaption><pre>⎡ −2  −1 ⎤
+⎣  5   3 ⎦</pre></figure></li><li><p>Use R₂ ← R₂ − 2R₁ and R₃ ← R₃ − R₁. Swap R₂ and R₃ and halve the new R₂. Then use R₃ ← R₃ − 3R₂ and R₃ ← −R₃/5. Finally use R₁ ← R₁ + R₂ − R₃.</p><figure><figcaption>Inverse</figcaption><pre>⎡  2/5   1/5   1/5 ⎤
+⎢ −1/2     0   1/2 ⎥
+⎣ 1/10  −1/5  3/10 ⎦</pre></figure></li><li><p>Swap R₁ and R₃. Use R₂ ← R₂ − 4R₁ and R₃ ← R₃ − 3R₁. Swap R₂ and R₃, negate R₂, then use R₃ ← R₃ + 3R₂ and R₃ ← R₃/5. Clear above the pivots with R₂ ← R₂ − 2R₃ and R₁ ← R₁ − R₂ − R₃.</p><figure><figcaption>Inverse</figcaption><pre>⎡  2/5   1/5  −1 ⎤
+⎢  1/5  −2/5   1 ⎥
+⎣ −3/5   1/5   1 ⎦</pre></figure></li></ol>
+</section>
+
+<section id="q2">
+<h2>Question 2. Find two inverses by the adjugate method</h2>
+<p>Compute A<sup>−1</sup> = adj(A)/det(A). Form adj(A) by transposing the cofactor matrix.</p><ol type="i"><li><p>The determinant is 4(2) − (−1)(3) = 11. Swap diagonal entries and reverse off-diagonal signs to form the adjugate.</p><figure><figcaption>Inverse</figcaption><pre>⎡  2/11  1/11 ⎤
+⎣ −3/11  4/11 ⎦</pre></figure></li><li><p>Expanding along row 1 gives 2(4) + 22 + 4(−8) = −2. Transpose the signed minors to obtain the adjugate below, then multiply every entry by −½.</p><figure><figcaption>Adjugate</figcaption><pre>⎡   4  −1  −2 ⎤
+⎢ −22   2  12 ⎥
+⎣  −8   1   4 ⎦</pre></figure><figure><figcaption>Inverse</figcaption><pre>⎡ −2   1/2   1 ⎤
+⎢ 11    −1  −6 ⎥
+⎣  4  −1/2  −2 ⎦</pre></figure></li></ol>
+</section>
+
+<section id="q3">
+<h2>Question 3. Solve each system by the matrix method and row reduction</h2>
+<p>For the matrix method, write AX = b. The product adj(A)b divided by det(A) gives X. For the row reduction method, work on [A | b] and apply the row operations to the right-hand side too.</p><ol type="a"><li><p><strong>Matrix method.</strong> det(A) = 19 and adj(A)b = (19, 38)ᵀ, giving (1, 2).</p><p><strong>Row reduction.</strong> R₂ ← R₂ − (3/2)R₁ gives (19/2)y = 19, so y = 2. The top row then gives x = 1.</p></li><li><p><strong>Matrix method.</strong> det(A) = −12 and adj(A)b = (−36, 24)ᵀ, giving (3, −2).</p><p><strong>Row reduction.</strong> R₂ ← R₂ − 5R₁ gives −12y = 24. Then x = 1 − y = 3.</p></li><li><p><strong>Matrix method.</strong> det(A) = 47 and adj(A)b = (47, −47)ᵀ, giving (1, −1).</p><p><strong>Row reduction.</strong> R₂ ← R₂ − (3/5)R₁ gives (47/5)y = −47/5. Then 5x − 4(−1) = 9, so x = 1.</p></li><li><p><strong>Matrix method.</strong> det(A) = −1 and adj(A)b = (0, −5, −3)ᵀ, giving (0, 5, 3).</p><p><strong>Row reduction.</strong> R₃ ← R₃ − 3R₁ gives y − 2z = −1. Subtracting twice this new row from row 2 gives z = 3. Substitution gives y = 5 and x = 0.</p></li><li><p><strong>Matrix method.</strong> det(A) = −1 and adj(A)b = (−1, −22, −13)ᵀ. Thus <strong>(x, y, z) = (1, 22, 13)</strong> for the equation constants as printed.</p><p><strong>Row reduction.</strong> Swap rows 1 and 3. Subtract 3R₁ from R₂ and 2R₁ from R₃, producing −y + 2z = 4 and −5y + 9z = 7. Next R₃ ← R₃ − 5R₂ gives −z = −13. Substitution gives y = 22 and x = 1. The answer key’s (1, 2, 3) gives 11 on the left side of the first printed equation, whose right side is 1.</p></li></ol>
+</section>
+
+<section id="q4">
+<h2>Question 4. Solve or classify using Cramer’s rule</h2>
+<p>Let Δ = det(A). Let Δ<sub>x</sub>, Δ<sub>y</sub> and, where applicable, Δ<sub>z</sub> be the determinants formed by replacing the respective column of A with b. If Δ is nonzero each variable equals its numerator divided by Δ. If Δ = 0, inspect the remaining row equations instead of dividing.</p><ol type="i"><li>Δ = 19, (Δ<sub>x</sub>, Δ<sub>y</sub>) = (19, 38), so <strong>(x, y) = (1, 2)</strong>.</li><li>Δ = −12, numerators (−36, 24), so <strong>(3, −2)</strong>.</li><li>Δ = 47, numerators (47, −47), so <strong>(1, −1)</strong>.</li><li>All three determinants are zero, and the second equation is three times the first. There are <strong>infinitely many solutions</strong>, (4 + 3t, t) for real t.</li><li>Δ = 0, numerators (−11, −22). Adding twice the first equation to the second yields 0 = 11, so there is <strong>no solution</strong>.</li><li>Δ = −1, numerators (0, −5, −3), giving <strong>(0, 5, 3)</strong>.</li><li>Δ = −1, numerators (−1, −22, −13), giving <strong>(1, 22, 13)</strong> with the printed constants. This is the same system as Question 3(e).</li><li>Δ and all three numerators are zero. The third equation is the sum of the first two. Subtracting the first from the second gives −4x − 5z = 0. With z = 4t this gives x = −5t and y = t, so <strong>(−5t, t, 4t)</strong> gives infinitely many solutions.</li><li>Δ = 0 with numerators (22, 2, 14). The third left-hand side is the sum of the first two, but its right-hand side is 3 instead of 1. There is <strong>no solution</strong>.</li></ol>
+</section>
+
+        
+        <p class="back-link"><a href="../">Back to Algebra</a></p>
+      </article>
+    </div></main>
+  <footer class="site-footer"><div class="wrap">
+    <span>CBSE Study Hub</span>
+    <a href="https://ncert.nic.in/">Official NCERT website</a>
+    <a href="https://cbseacademic.nic.in/curriculum_2027.html">CBSE curriculum</a>
+  </div></footer>
+</body>
+</html>

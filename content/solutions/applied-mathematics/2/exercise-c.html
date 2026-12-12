@@ -1,0 +1,51 @@
+<p>These worked answers follow the question order in the official CBSE Student Support Material. See the <a href="https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/Chapter2_Algebra.pdf">handbook PDF</a> for the printed questions.</p>
+<section id="q1">
+<h2>Question 1. Evaluate the five determinants</h2>
+<ol type="i"><li>4(−3) − (−2)(6) = <strong>0</strong>.</li><li>7(−7) − 1(4) = <strong>−53</strong>.</li><li>3(8) − 1(−1) = <strong>25</strong>.</li><li>Expand along the top row: −3(42 − 48) + (30 − 16) + 2(−30 + 14) = 18 + 14 − 32 = <strong>0</strong>.</li><li>Expand along the top row: 1(0 + 9) − 2(0 − 6) + 1(−3 − 0) = 9 + 12 − 3 = <strong>18</strong>.</li></ol>
+</section>
+
+<section id="q2">
+<h2>Question 2. Find the area of the triangle</h2>
+<p>Subtract the first point (−2, −3) from each of the other two points. The side vectors are (1, −5) and (5, 5). Half the absolute value of their determinant is ½ |1(5) − (−5)(5)| = ½(30) = <strong>15 square units</strong>.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Find the collinear value</h2>
+<p>Use (−4, 5) as the starting point. The vectors to (k, 7) and (1, −5) are (k + 4, 2) and (5, −10). Collinearity requires determinant zero, so −10(k + 4) − 2(5) = 0. Therefore <strong>k = −5</strong>.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Split each matrix into symmetric and skew-symmetric parts</h2>
+<p>For each square matrix A, use S = (A + Aᵀ)/2 and K = (A − Aᵀ)/2. The sum is A, with Sᵀ = S and Kᵀ = −K.</p><ol type="i"><li><figure><figcaption>Symmetric part</figcaption><pre>⎡ 3  0 ⎤
+⎣ 0  8 ⎦</pre></figure><figure><figcaption>Skew-symmetric part</figcaption><pre>⎡  0  1 ⎤
+⎣ −1  0 ⎦</pre></figure></li><li><figure><figcaption>Symmetric part</figcaption><pre>⎡   −4  −3/2  9/2 ⎤
+⎢ −3/2     1    0 ⎥
+⎣  9/2     0   −1 ⎦</pre></figure><figure><figcaption>Skew-symmetric part</figcaption><pre>⎡     0  11/2  −1/2 ⎤
+⎢ −11/2     0     3 ⎥
+⎣   1/2    −3     0 ⎦</pre></figure></li><li><figure><figcaption>Symmetric part</figcaption><pre>⎡  −2  9/2  7/2 ⎤
+⎢ 9/2    2   −1 ⎥
+⎣ 7/2   −1   −2 ⎦</pre></figure><figure><figcaption>Skew-symmetric part</figcaption><pre>⎡   0  −9/2  −5/2 ⎤
+⎢ 9/2     0    −2 ⎥
+⎣ 5/2     2     0 ⎦</pre></figure></li></ol>
+</section>
+
+<section id="q5">
+<h2>Question 5. Evaluate using determinant properties</h2>
+<ol type="i"><li>Every row sums to zero. Add columns 2 and 3 to column 1 to obtain a zero column, so the determinant is <strong>0</strong>.</li><li>Rows 1 and 2 add to (x + y + z) times row 3. Subtract that multiple of row 3 from their sum to obtain a zero row. The determinant is <strong>0</strong>.</li><li>The handbook prints the determinant from part (ii) again. The same row dependence makes its value <strong>0</strong>.</li><li>Write the columns as C₁, C₂ and C₃. The given values satisfy 39C₁ − 2C₂ = 45C₃ (for example, 39 × 265 − 2 × 240 = 45 × 219 in the first row). Since one column is a linear combination of the others, the determinant is <strong>0</strong>.</li><li>The middle row equals row 1 plus twice row 3. Replace it by row 2 − row 1 − 2 row 3 to obtain a zero row, giving determinant <strong>0</strong>.</li></ol>
+</section>
+
+<section id="q6">
+<h2>Question 6. Prove the five determinant identities</h2>
+<ol type="i"><li>Factor a, b, c from the three rows and then from the three columns. The overall factor is a²b²c². The remaining matrix has −1 on the diagonal and 1 elsewhere. Add row 1 to rows 2 and 3 to obtain rows (0, 0, 2) and (0, 2, 0), leaving determinant 4. The original value is <strong>4a²b²c²</strong>.</li><li>Subtract row 1 from rows 2 and 3. The resulting triangular determinant has diagonal entries 1, x, y, giving <strong>xy</strong>.</li><li>Subtract row 1 from rows 2 and 3, then expand in column 1. The resulting 2 × 2 determinant factors as (b − a)(c − a) × [(c + a) − (b + a)]. This equals <strong>(a − b)(b − c)(c − a)</strong>.</li><li>Let s = α + β + γ. Add row 1 to row 3 to make the bottom row (s, s, s). Factor out s and cyclically move the bottom row to the top, which is two swaps and preserves the sign. Applying the determinant from (iii) to the transpose gives <strong>s(α − β)(β − γ)(γ − α)</strong>.</li><li>First do C₂ ← C₂ − pC₁, making column 2 equal to (1, 3, 6)ᵀ. Next do C₃ ← C₃ − qC₁ − pC₂ using the new C₂. Column 3 becomes (1, 1, 1)ᵀ. Subtract row 1 from rows 2 and 3. Expansion along column 3 now gives 1 × 5 − 2 × 2 = <strong>1</strong>.</li></ol>
+</section>
+
+<section id="q7">
+<h2>Question 7. Find the three adjugates</h2>
+<p>The adjugate is the transpose of the cofactor matrix. In order 2, swap the diagonal entries and negate the off-diagonal entries.</p><ol type="i"><li><figure><figcaption>Adjugate of the first matrix</figcaption><pre>⎡ 5  −1 ⎤
+⎣ 3   2 ⎦</pre></figure></li><li><figure><figcaption>Adjugate of the second matrix</figcaption><pre>⎡ 51  −11 ⎤
+⎣  0  −52 ⎦</pre></figure></li><li><p>The first cofactor is 3(2) − 4(1) = 2. The second cofactor in the top row is −[2(2) − 4(0)] = −4. Compute the rest the same way and transpose.</p><figure><figcaption>Cofactor matrix</figcaption><pre>⎡  2  −4   2 ⎤
+⎢  2   2  −1 ⎥
+⎣ −4  −4   5 ⎦</pre></figure><figure><figcaption>Adjugate of the third matrix</figcaption><pre>⎡  2   2  −4 ⎤
+⎢ −4   2  −4 ⎥
+⎣  2  −1   5 ⎦</pre></figure></li></ol>
+</section>

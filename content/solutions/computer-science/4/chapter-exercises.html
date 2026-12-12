@@ -1,0 +1,84 @@
+<section id="q1">
+<h2>Question 1. Queue and deque vocabulary</h2>
+<ol type="a"><li>Queue.</li><li>First in, first out.</li><li>Enqueue and dequeue.</li><li>Front.</li><li>A, S, D, F.</li><li>Deque.</li><li>Front, rear, rear, front, then either end (one item remains).</li></ol>
+</section>
+
+<section id="q2">
+<h2>Question 2. Comparing a queue and a stack</h2>
+<p>A standard queue inserts at its rear and removes from its front, preserving arrival order. A stack uses one end for both operations, so the newest entry comes out first.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. How FIFO determines order</h2>
+<p>If <code>A</code>, <code>B</code> and <code>C</code> join in that sequence, the first removal gives <code>A</code>. The other entries still appear in arrival order, so the next removal gives <code>B</code>.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Menu for a shuttlecock box</h2>
+<pre><code>from collections import deque
+
+box = deque()
+while True:
+    choice = input('1 Add, 2 Remove, 3 Show, 0 Quit: ')
+    if choice == '1':
+        box.append(input('Shuttlecock label: '))
+    elif choice == '2':
+        if box:
+            print('Removed:', box.popleft())
+        else:
+            print('Box is empty.')
+    elif choice == '3':
+        print('Front to rear:', list(box))
+    elif choice == '0':
+        break</code></pre><p>Add A then B. The first removal gives A and leaves B in the box.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Operations supported by a deque</h2>
+<p>A queue gives one insertion end and one removal end. A deque allows insertion and removal at both front and rear. It can be used as an ordinary queue by using only rear insertion and front removal.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Tracing the queue</h2>
+<pre><code>Operation     Result      Queue (front first)
+enqueue 34       —        [34]
+enqueue 54       —        [34, 54]
+dequeue         34        [54]
+enqueue 12       —        [54, 12]
+dequeue         54        [12]
+enqueue 61       —        [12, 61]
+peek            12        [12, 61]
+dequeue         12        [61]
+dequeue         61        []
+dequeue       underflow   []
+dequeue       underflow   []
+enqueue 1        —        [1]</code></pre>
+</section>
+
+<section id="q7">
+<h2>Question 7. Tracing the deque</h2>
+<pre><code>Operation           Result      Deque (front first)
+peek                empty       []
+insertFront 12       —          [12]
+insertRear 67        —          [12, 67]
+deleteFront          12         [67]
+insertRear 43        —          [67, 43]
+deleteRear           43         [67]
+deleteFront          67         []
+deleteRear          underflow   []</code></pre>
+</section>
+
+<section id="q8">
+<h2>Question 8. Palindrome test using a deque</h2>
+<pre><code>from collections import deque
+
+def is_palindrome(text):
+    letters = deque(text)
+    while len(letters) &gt; 1:
+        if letters.popleft() != letters.pop():
+            return False
+    return True
+
+print(is_palindrome('level'))  # True
+print(is_palindrome('lever'))  # False</code></pre><p>The test compares outside characters in pairs. It treats case and spaces exactly as entered.</p>
+</section>

@@ -1,0 +1,28 @@
+<section>
+<h2>Choosing a plot</h2>
+<p>Use a line plot for an ordered trend, bars for categories, and a histogram for the distribution of numeric values. Histogram bins represent intervals. Label the axes and units and use a meaningful title.</p>
+</section>
+
+<section>
+<h2>Worked example</h2>
+<pre><code>import matplotlib.pyplot as plt
+months = ["Jan", "Feb", "Mar"]
+plt.bar(months, [12, 18, 15], label="Units")
+plt.title("Monthly sales")
+plt.xlabel("Month")
+plt.ylabel("Units sold")
+plt.legend()
+plt.tight_layout()
+plt.savefig("sales.png", dpi=150)
+plt.show()</code></pre><p>February is the tallest bar. The graph is saved with its labels before the interactive display closes.</p>
+</section>
+
+<section>
+<h2>Subplots and DataFrames</h2>
+<code>fig, ax = plt.subplots()</code> lets you customise an individual axes object. Pandas can also draw a plot directly with <code>df.plot(kind="bar")</code>. Check which columns become data series and which labels appear along the horizontal axis.
+</section>
+
+<section>
+<h2>Common mistakes</h2>
+<p>Do not use arbitrary bin widths without checking whether they hide structure. Keep comparisons on a common scale and include a legend if several series overlap.</p>
+</section>

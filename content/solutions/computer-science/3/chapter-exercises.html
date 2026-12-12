@@ -1,0 +1,79 @@
+<section id="q1">
+<h2>Question 1. Checking the stack statements</h2>
+<ol type="a"><li><strong>True.</strong> The entries form a linear sequence.</li><li><strong>False.</strong> A stack follows last in, first out.</li><li><strong>False.</strong> Removing from an empty stack causes underflow. Pushing onto a fixed-capacity full stack can cause overflow.</li><li><strong>True.</strong> In postfix notation, an operator appears after its operands.</li></ol>
+</section>
+
+<section id="q2">
+<h2>Question 2. Tracing pop and append</h2>
+<ol type="a"><li>Appending 40 makes it the top entry. The next two pops return 40 and 30, so the displayed total is <strong>70</strong>.</li><li>The characters leave the stack in the order M, A, T. Concatenation produces <strong>MAT</strong>.</li></ol>
+</section>
+
+<section id="q3">
+<h2>Question 3. Reversing a string</h2>
+<pre><code>def reversed_with_stack(text):
+    stack = list(text)
+    result = []
+    while stack:
+        result.append(stack.pop())
+    return ''.join(result)
+
+print(reversed_with_stack('class'))  # ssalc</code></pre><p>Each call to <code>pop()</code> removes the last remaining letter.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Matching parentheses</h2>
+<p>Scan left to right and ignore non-parenthesis characters. Here the first opening parenthesis stays on the stack until the product has been read.</p><pre><code>Parenthesis read    Stack after operation
+(                   (
+(                   ((
+)                   (
+(                   ((
+)                   (
+)                   empty</code></pre><p>Every closing parenthesis finds a matching opening parenthesis, and the ending stack is empty.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Evaluating two postfix expressions</h2>
+<pre><code>Token:  A     B      +    C      *
+Stack: [3]  [3,5]  [8]  [8,1]  [8]
+
+Token:  A     B      *     C       /      D       *
+Stack: [3]  [3,5]  [15]  [15,1]  [15]  [15,4]  [60]</code></pre><p>At a binary operator, the first popped value is the right operand. Thus the division computes <code>15 / 1</code>, then multiplication gives <strong>60</strong>.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Converting infix expressions</h2>
+<pre><code>Expression (a)    A    +    B    -     C      *      D      flush
+Output            A    A    AB   AB+   AB+C   AB+C   AB+CD  AB+CD*-
+Operator stack    []   [+]  [+]  [-]   [-]    [-,*]  [-,*]  []
+
+Expression (b)
+Token    Output    Operator stack
+A        A         []
+*        A         [*]
+(        A         [*,(]
+(        A         [*,(,(]
+C        AC        [*,(,(]
++        AC        [*,(,(,+]
+D        ACD       [*,(,(,+]
+)        ACD+      [*,(]
+/        ACD+      [*,(,/]
+E        ACD+E     [*,(,/]
+)        ACD+E/    [*]
+flush    ACD+E/*   []</code></pre><p>Closing parentheses remove the matching opening marker without adding it to the output. Equal-precedence addition and subtraction are processed left to right.</p>
+</section>
+
+<section id="q7">
+<h2>Question 7. Keeping odd integers and finding the largest</h2>
+<pre><code>numbers = list(map(int, input('Enter integers separated by spaces: ').split()))
+stack = [value for value in numbers if value % 2 != 0]
+print('Stack from bottom to top:', stack)
+largest = None
+while stack:
+    value = stack.pop()
+    if largest is None or value &gt; largest:
+        largest = value
+if largest is None:
+    print('No odd values.')
+else:
+    print('Largest odd value:', largest)</code></pre><p>For <code>-5 8 -3 0</code>, the stack is <code>[-5, -3]</code> and the largest odd value is <strong>−3</strong>.</p>
+</section>

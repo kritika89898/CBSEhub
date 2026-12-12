@@ -95,6 +95,7 @@ tbody tr:hover { background: var(--soft); }
 .question-nav a { min-width: 2rem; text-align: center; padding: .28rem .16rem; }
 .worked table { margin-block: .8rem 1.15rem; }
 .worked td, .worked th { overflow-wrap: anywhere; }
+.worked pre { overflow-x: auto; padding: .75rem 1rem; background: var(--soft); border: 1px solid var(--line); }
 .table-wrap { overflow-x: auto; }
 .math-worked section[id^="q"] { margin-top: 1.9rem; padding-top: 1.35rem; }
 .math-worked math { font-size: 1.08em; }

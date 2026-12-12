@@ -1,0 +1,85 @@
+<section id="q1">
+<h2>Question 1. Comparing file types and methods</h2>
+<ol type="a"><li>A text stream decodes or encodes characters using an encoding. A binary stream reads or writes raw bytes.</li><li><code>readline()</code> returns the next line or an empty string at EOF in text mode. <code>readlines()</code> returns a list of the remaining lines.</li><li><code>write(s)</code> writes one string. <code>writelines(iterable)</code> writes each string from an iterable. Supply newline characters where line breaks are required.</li></ol>
+</section>
+
+<section id="q2">
+<h2>Question 2. Signatures and purpose</h2>
+<ol type="a"><li><code>open(path, mode, encoding='utf-8')</code> opens a text stream. Omit <code>encoding</code> in binary mode.</li><li><code>stream.read(size=-1)</code> reads up to <code>size</code> characters or bytes. The default reads through EOF.</li><li><code>stream.seek(offset, whence=0)</code> repositions the stream. Binary streams support byte offsets relative to allowed origins. Text streams normally seek to zero or positions returned by <code>tell()</code>.</li><li><code>pickle.dump(obj, stream)</code> serializes a Python object to an open binary writable stream.</li></ol>
+</section>
+
+<section id="q3">
+<h2>Question 3. Selecting open modes</h2>
+<pre><code>text = open('example.txt', 'r+', encoding='utf-8')
+binary = open('bfile.dat', 'wb')
+append = open('try.txt', 'a+', encoding='utf-8')
+read_binary = open('btry.dat', 'rb')
+for stream in (text, binary, append, read_binary):
+    stream.close()</code></pre><p><code>r+</code> requires the text file to exist and preserves it when opening. <code>wb</code> truncates or creates a binary file. In <code>a+</code>, each write goes to the end. Seek to the beginning before reading existing content.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Closing streams</h2>
+<p>Closing a stream flushes buffered writes and releases the file descriptor. Leaving it open can delay writes, hold system resources and eventually exhaust the available descriptors. An error need not appear immediately. Use a <code>with</code> statement so the stream closes as control leaves the block.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Reading a prefix or the entire stream</h2>
+<p>The first form reads up to ten characters from the current position and leaves the handle open until it is explicitly closed. The second reads the remainder from the start of the freshly opened file, stores the complete string in <code>x</code> and closes the handle at block exit.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Appending the supplied lines</h2>
+<p>With <code>stream</code> already opened in append mode, place the three supplied strings in <code>lines</code>. Write a newline after each string so each becomes a separate record. If the existing file already contains text, ensure its last line ends with a newline before appending.</p><pre><code>lines = [first_line, second_line, third_line]
+stream.writelines(line + '\n' for line in lines)</code></pre>
+</section>
+
+<section id="q7">
+<h2>Question 7. Reading an appended file</h2>
+<pre><code>with open('hello.txt', 'r', encoding='utf-8') as stream:
+    for line in stream:
+        print(line, end='')</code></pre><p><code>print</code> preserves each line's existing newline here. Using <code>w</code> in the earlier writing step truncates existing content on opening. With <code>a</code>, the earlier content is retained and the new lines are added at the end.</p>
+</section>
+
+<section id="q8">
+<h2>Question 8. Finding uppercase starts</h2>
+<pre><code>with open('sentences.txt', 'w', encoding='utf-8') as stream:
+    while True:
+        sentence = input('Sentence: ')
+        if sentence == 'END':
+            break
+        stream.write(sentence + '\n')
+
+with open('sentences.txt', 'r', encoding='utf-8') as stream:
+    for line in stream:
+        if line[:1].isupper():
+            print(line, end='')</code></pre><p>With inputs <code>Morning</code>, <code>quiet</code>, and <code>END</code>, only <code>Morning</code> prints. An empty line is safe because slicing an empty string returns an empty string.</p>
+</section>
+
+<section id="q9">
+<h2>Question 9. Serialization and pickling</h2>
+<p>Serialization converts an object into storable bytes. Python's <code>pickle.dump()</code> writes that representation to a binary stream. Deserialization with <code>pickle.load()</code> reconstructs the object. For example, a stored list <code>[2, 5]</code> loads back as a list of two integers. Read only files you created or trust.</p>
+</section>
+
+<section id="q10">
+<h2>Question 10. Saving and displaying inventory records</h2>
+<pre><code>import pickle
+
+count = int(input('Number of records: '))
+with open('inventory.dat', 'wb') as stream:
+    for index in range(count):
+        item_no = int(input('Item number: '))
+        name = input('Item name: ')
+        qty = int(input('Quantity: '))
+        price = float(input('Price per item: '))
+        pickle.dump((item_no, name, qty, price), stream)
+
+with open('inventory.dat', 'rb') as stream:
+    for index in range(count):
+        item_no, name, qty, price = pickle.load(stream)
+        print('Item No:', item_no)
+        print('Item Name:', name)
+        print('Quantity:', qty)
+        print(f'Price per item: {price:.2f}')
+        print(f'Amount: {qty * price:.2f}')</code></pre><p>A quantity of <code>3</code> at <code>12.50</code> per item gives <strong>37.50</strong>.</p>
+</section>

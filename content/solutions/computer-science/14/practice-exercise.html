@@ -1,0 +1,87 @@
+<section id="q1">
+<h2>Question 1. Default and positional arguments</h2>
+<p><strong>Practice.</strong> Write a function that turns a unit price and an optional quantity into an order cost. Evaluate an order of one and an order of four at ₹25 each.</p><pre><code>def order_cost(price, quantity=1):
+    return price * quantity
+
+print(order_cost(25))
+print(order_cost(25, 4))</code></pre><p>The calls print 25 and 100. The first uses the default for the second parameter.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Returning two related values</h2>
+<p><strong>Practice.</strong> Return both the smallest and largest number from a nonempty list, then display the results for [8, 4, 9].</p><pre><code>def limits(values):
+    return min(values), max(values)
+
+low, high = limits([8, 4, 9])
+print(low, high)</code></pre><p>Python returns a tuple, and unpacking assigns the two values to separate names. The output is <code>4 9</code>.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Local and global variables</h2>
+<p><strong>Practice.</strong> Trace the two output lines.</p><pre><code>total = 10
+
+def subtotal():
+    total = 3
+    return total + 4
+
+print(subtotal())
+print(total)</code></pre><p>The lines show 7 and 10. The assignment inside the function creates a local name, which does not change the global name.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Using a standard-library function</h2>
+<p><strong>Practice.</strong> Compare a built-in, a standard-library function and a user-defined function through a square-area example.</p><pre><code>from math import sqrt
+
+def side_length(area):
+    return sqrt(area)
+
+print(round(side_length(10), 2))</code></pre><p><code>round</code> is built in, <code>sqrt</code> is imported and <code>side_length</code> is user-defined. The output is 3.16.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Creating a local practice relation</h2>
+<p><strong>Practice.</strong> In your classroom MySQL database, define a Book table that identifies each book by number and requires a title. Insert one example row.</p><pre><code>CREATE TABLE Book (
+    BookID INT PRIMARY KEY,
+    Title VARCHAR(100) NOT NULL
+);
+INSERT INTO Book (BookID, Title)
+VALUES (7, 'A Seed Grows');</code></pre><p>The primary key prevents duplicate <code>BookID</code> values, and the title cannot be NULL.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Reading a selected record from Python</h2>
+<p><strong>Practice.</strong> Use an existing classroom database connection to find the title of book number 7.</p><pre><code>cursor = connection.cursor()
+cursor.execute("SELECT Title FROM Book WHERE BookID = %s", (7,))
+row = cursor.fetchone()
+print(row[0] if row else "Book not found")
+cursor.close()</code></pre><p>With the row inserted in Question 5, the output is <code>A Seed Grows</code>. The second argument is a tuple with one element.</p>
+</section>
+
+<section id="q7">
+<h2>Question 7. Updating a record and keeping the change</h2>
+<p><strong>Practice.</strong> Correct the example title to <em>A Seed Grows Slowly</em>. Limit the change to book number 7.</p><pre><code>cursor = connection.cursor()
+cursor.execute(
+    "UPDATE Book SET Title = %s WHERE BookID = %s",
+    ("A Seed Grows Slowly", 7),
+)
+connection.commit()
+print(cursor.rowcount)
+cursor.close()</code></pre><p>With the existing title and row, the affected-row count is 1. The filter protects other records, and commit makes the transaction durable.</p>
+</section>
+
+<section id="q8">
+<h2>Question 8. Rolling back a failed update</h2>
+<p><strong>Practice.</strong> Attempt two title changes in one transaction. Keep both changes if they succeed and roll back if either statement raises a database error.</p><pre><code>from mysql.connector import Error
+
+cursor = connection.cursor()
+try:
+    sql = "UPDATE Book SET Title = %s WHERE BookID = %s"
+    cursor.execute(sql, ("Title One", 7))
+    cursor.execute(sql, ("Title Two", 8))
+    connection.commit()
+except Error:
+    connection.rollback()
+    raise
+finally:
+    cursor.close()</code></pre><p>Use a transactional table such as InnoDB and leave autocommit disabled for this demonstration. An update that affects zero rows is not itself a database exception, so check the affected-row count separately if both IDs must exist.</p>
+</section>

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Class 12 CBSE chapter resources and step-by-step worked solutions.">
+  <title>Plotting Data using Matplotlib · Chapter exercises | CBSE Study Hub</title>
+  <script src="../../../../assets/theme.js"></script>
+  <link rel="stylesheet" href="../../../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="wordmark" href="../../../../"><span class="book" aria-hidden="true"></span>CBSE Study Hub</a>
+      <button class="theme-control" type="button" hidden></button>
+    </div>
+  </header>
+  <nav class="subject-nav" aria-label="Class 12 subjects"><div class="wrap">
+    <a href="../../../../">Class 12</a><a href="../../../../class-12/mathematics/">Mathematics</a><a href="../../../../class-12/physics/">Physics</a><a href="../../../../class-12/chemistry/">Chemistry</a>
+  </div></nav>
+  <main id="main" class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../../../">Class 12</a><span aria-hidden="true">/</span><a href="../../">Informatics Practices</a><span aria-hidden="true">/</span><a href="../">Plotting Data using Matplotlib</a><span aria-hidden="true">/</span><span aria-current="page">Chapter exercises</span></nav>
+    <div class="reading-layout">
+      <aside class="reading-aside"><nav aria-label="In this chapter">
+        <h2>In this chapter</h2><a href="../">Chapter overview</a>
+        <a href="../chapter-exercises/" aria-current="page">Chapter exercises</a>
+      </nav></aside>
+      <article class="worked">
+        <div class="exercise-heading"><section class="intro">
+          <p class="eyebrow">Plotting Data using Matplotlib</p><h1>Chapter exercises</h1>
+          <p class="lead">16 worked solutions · Class 12 Informatics Practices</p>
+        </section><button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button></div>
+        <p>The solutions follow the textbook’s question numbering.</p>
+        <nav class="question-nav" aria-label="Jump to question"><strong>Jump to question</strong><div><a href="#q1" aria-label="Question 1">1</a><a href="#q2" aria-label="Question 2">2</a><a href="#q3" aria-label="Question 3">3</a><a href="#q4" aria-label="Question 4">4</a><a href="#q5" aria-label="Question 5">5</a><a href="#q6" aria-label="Question 6">6</a><a href="#q7" aria-label="Question 7">7</a><a href="#q8" aria-label="Question 8">8</a><a href="#q9" aria-label="Question 9">9</a><a href="#q10" aria-label="Question 10">10</a><a href="#q11" aria-label="Question 11">11</a><a href="#q12" aria-label="Question 12">12</a><a href="#q13" aria-label="Question 13">13</a><a href="#q14" aria-label="Question 14">14</a><a href="#q15" aria-label="Question 15">15</a><a href="#q16" aria-label="Question 16">16</a></div></nav>
+        <section id="q1">
+<h2>Question 1. Purpose of Matplotlib</h2>
+<p>Matplotlib turns numeric or categorical data into figures such as line plots, bar charts and scatter plots. Python code can produce the same figure again from the same data.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Parts of a plot</h2>
+<p>Common parts include the title, axes, labels with units, tick positions and labels, plotted marks, and a legend if there are multiple data series. A figure can contain several axes.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Save the figure</h2>
+<p>Call <code>savefig()</code> on the figure before showing or closing it.</p><pre><code>fig.savefig('sales.png', dpi=160, bbox_inches='tight')</code></pre>
+</section>
+
+<section id="q4">
+<h2>Question 4. Customise a plot</h2>
+<p>Set titles, axis labels and ticks for context. Change colour, marker and line style to distinguish series. Choose limits and a scale that fit the data, and use readable labels or a legend.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Read a legend</h2>
+<p>A legend maps a colour, marker or line style to a named series. For example, it can identify which line represents minimum temperatures and which represents maximum temperatures.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Visualise data from Pandas</h2>
+<p>The <code>Series.plot()</code> and <code>DataFrame.plot()</code> methods create figures from labeled Pandas objects. For example, <code>df.plot.bar(x='College', y=['Science', 'Commerce'])</code> shows grouped counts.</p>
+</section>
+
+<section id="q7">
+<h2>Question 7. Open data</h2>
+<p>Open data are made available under terms that allow reuse and sharing. Check the licence and documentation for the specific dataset.</p><p><a href="https://www.data.gov.in/">Open Government Data Platform India</a> · <a href="https://data.worldbank.org/">World Bank Open Data</a></p>
+</section>
+
+<section id="q8">
+<h2>Question 8. Choose a scatter plot</h2>
+<p>Plot each student's hours of revision against their practice-test score, with one point per student. The point pattern can reveal an association, but it cannot by itself prove that revision caused the scores.</p>
+</section>
+
+<section id="q9">
+<h2>Question 9. Identify a statistical summary plot</h2>
+<p>A boxplot shows the median, the quartiles, the whiskers and usually individual outliers. The middle half of the data lies inside the box.</p>
+</section>
+
+<section id="q10">
+<h2>Question 10. Plot daily ticket sales</h2>
+<p>Use weekday labels in chronological order. Wednesday has the highest count at 3,000 and Sunday has the lowest at 1,000.</p><pre><code>import matplotlib.pyplot as plt
+
+days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+tickets = [2000, 2800, 3000, 2500, 2300, 2500, 1000]
+fig, ax = plt.subplots()
+ax.plot(days, tickets, color='magenta', marker='o')
+ax.set(title='Tickets sold through the week', xlabel='Day', ylabel='Tickets sold')
+ax.tick_params(axis='x', labelrotation=35)
+fig.tight_layout()
+plt.show()</code></pre>
+</section>
+
+<section id="q11">
+<h2>Question 11. Plot university course counts</h2>
+<p>Use each college’s published course list and the same counting rule for each college. The CSV header is <code>College,Science,Commerce,Humanities</code>. Check cross-listed programmes before counting.</p><pre><code>import pandas as pd
+import matplotlib.pyplot as plt
+
+courses = pd.read_csv('college_courses.csv')
+ax = courses.plot.bar(x='College', y=['Science', 'Commerce', 'Humanities'])
+ax.set(title='Courses offered by college', xlabel='College', ylabel='Number of courses')
+ax.figure.tight_layout()
+plt.show()</code></pre>
+</section>
+
+<section id="q12">
+<h2>Question 12. Compare screen time by group</h2>
+<p>Record an agreed measurement, such as yesterday’s total screen time in minutes, using anonymous and voluntary responses. Use two columns named <code>Group</code> and <code>Minutes</code>.</p><pre><code>import pandas as pd
+import matplotlib.pyplot as plt
+
+times = pd.read_csv('screen_time.csv').dropna(subset=['Group', 'Minutes'])
+ax = times.boxplot(column='Minutes', by='Group', grid=False)
+ax.figure.suptitle('')
+ax.set(title='Screen time by group', xlabel='Group', ylabel='Minutes per student')
+plt.show()</code></pre>
+</section>
+
+<section id="q13">
+<h2>Question 13. Read the five-subject boxplot</h2>
+<p>The question points to Figure 4.18, which compares resorts. The five-subject plot is Figure 4.17. Read each median from the line inside its box and include any outlier when reporting the overall minimum or maximum. Values read from the graph are approximate.</p><table><thead><tr><th>Subject</th><th>Median</th><th>Highest observed</th><th>Lowest observed</th></tr></thead><tbody><tr><td>English</td><td>80</td><td>95</td><td>60</td></tr><tr><td>Maths</td><td>50</td><td>95</td><td>33</td></tr><tr><td>Hindi</td><td>55</td><td>90</td><td>39</td></tr><tr><td>Science</td><td>56</td><td>94</td><td>48</td></tr><tr><td>Social Studies</td><td>76</td><td>95</td><td>54</td></tr></tbody></table><p>Social Studies has the two outliers, near 54 and 95, and its box is the narrowest, so it has the smallest interquartile range. Its whiskers are roughly at 68 and 89.</p>
+</section>
+
+<section id="q14">
+<h2>Question 14. Plot monthly temperature frequencies</h2>
+<p>Use one row per day and columns <code>Date,Minimum,Maximum</code> in degrees Celsius. Give both histograms the same bin edges.</p><pre><code>import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+
+weather = pd.read_csv('temperatures.csv')
+edges = np.histogram_bin_edges(weather[['Minimum', 'Maximum']].stack(), bins=8)
+fig, ax = plt.subplots()
+for column in ['Minimum', 'Maximum']:
+    ax.hist(weather[column].dropna(), bins=edges, alpha=0.55, label=column)
+ax.set(title='Daily temperatures during the month', xlabel='Temperature (°C)', ylabel='Days')
+ax.legend()
+plt.show()</code></pre>
+</section>
+
+<section id="q15">
+<h2>Question 15. Summarise a class questionnaire</h2>
+<p>Five voluntary yes/no items could cover shared study space with family, walking to school, exercise after class, reading weekly and completion of a practice assignment. Collect counts without names or private health details. Divide yes responses by valid responses for each item. This example uses illustrative counts from 20 respondents.</p><pre><code>import matplotlib.pyplot as plt
+
+items = ['Shared study space', 'Walk to school', 'Exercise', 'Weekly reading', 'Practice completed']
+yes = [12, 8, 14, 10, 16]
+values = [100 * n / 20 for n in yes]
+fig, (bar_ax, scatter_ax) = plt.subplots(1, 2, figsize=(12, 5))
+bar_ax.barh(items, values)
+bar_ax.set(title='Yes responses by item', xlabel='Yes (%)', ylabel='Survey item', xlim=(0, 100))
+scatter_ax.scatter(items, values)
+scatter_ax.set(title='Yes share by survey item', xlabel='Survey item', ylabel='Yes (%)', ylim=(0, 100))
+scatter_ax.tick_params(axis='x', labelrotation=45)
+fig.tight_layout()
+plt.show()</code></pre>
+</section>
+
+<section id="q16">
+<h2>Question 16. Compare state population and literacy by region</h2>
+<p>Download comparable population and literacy data for the same year. Standardise state identifiers, merge one row per state, and record a consistent East, West, North and South mapping for the chosen states. Store <code>State,Population,Literacy,Region</code>, with literacy as 0–100. The bar chart uses an unweighted mean of state rates.</p><pre><code>import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+
+states = pd.read_csv('states.csv').dropna(subset=['Population', 'Literacy', 'Region'])
+for region, data in states.groupby('Region'):
+    fig, ax = plt.subplots()
+    ax.scatter(data['Population'], data['Literacy'],
+               marker='D', s=np.sqrt(data['Literacy']))
+    ax.set(title=f'{region}: state population and literacy',
+           xlabel='Population (people)', ylabel='Literacy (%)')
+summary = states.groupby('Region')['Literacy'].mean()
+ax = summary.plot.bar(rot=0)
+ax.set(title='Average state literacy by region', xlabel='Region', ylabel='Literacy (%)')
+plt.show()</code></pre>
+</section>
+
+        
+        <p class="back-link"><a href="../">Back to Plotting Data using Matplotlib</a></p>
+      </article>
+    </div></main>
+  <footer class="site-footer"><div class="wrap">
+    <span>CBSE Study Hub</span>
+    <a href="https://ncert.nic.in/">Official NCERT website</a>
+    <a href="https://cbseacademic.nic.in/curriculum_2027.html">CBSE curriculum</a>
+  </div></footer>
+</body>
+</html>

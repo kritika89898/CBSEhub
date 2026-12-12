@@ -1,0 +1,82 @@
+<section id="q1">
+<h2>Question 1. Relational databases and SQL clauses</h2>
+<ol type="a"><li>An RDBMS stores related data in tables and can enforce keys and constraints. MySQL and PostgreSQL are examples.</li><li><code>ORDER BY</code> sorts result rows. <code>HAVING</code> filters groups after aggregation.</li><li>A single-row function such as <code>UPPER</code> transforms each row separately. An aggregate such as <code>AVG</code> combines many rows and returns one result per group.</li><li>The Cartesian product pairs every row of one relation with every row of the other. With m and n rows, it gives m × n pairs.</li><li>Use <code>DAYNAME('1947-08-15')</code> (Friday), <code>SUBSTRING(text, start, length)</code>, <code>MONTHNAME(birth_date)</code>, and <code>UPPER(name)</code>, respectively.</li></ol>
+</section>
+
+<section id="q2">
+<h2>Question 2. Evaluate the SQL expressions</h2>
+<ol type="a"><li>8, since 2³ = 8.</li><li>123.23 and 340. A precision of −1 rounds to the tens place.</li><li>21 bytes. The two words contain 11 and 9 ASCII characters plus a space.</li><li>1979, 11, 26 and November. An ISO literal <code>'1979-11-26'</code> avoids separator warnings.</li><li><code>IND</code> and <code>ence</code>.</li><li><code>form</code> and <code>actices</code>. MySQL counts character positions from 1.</li></ol>
+</section>
+
+<section id="q3">
+<h2>Question 3. Product database</h2>
+<p>Part (a). <code>PCode</code> is the primary key. Sort by the product name first and let the price break ties. Store prices and discounts as decimal amounts.</p><pre><code>-- (i) and (ii)
+CREATE TABLE Product (
+  PCode CHAR(3) PRIMARY KEY,
+  PName VARCHAR(60) NOT NULL,
+  UPrice DECIMAL(10,2) NOT NULL CHECK (UPrice &gt;= 0),
+  Manufacturer VARCHAR(60) NOT NULL
+);
+
+-- (iii)
+SELECT PCode, PName, UPrice FROM Product
+ORDER BY PName DESC, UPrice ASC;
+
+-- (iv) to (vii)
+ALTER TABLE Product ADD Discount DECIMAL(10,2) NOT NULL DEFAULT 0;
+UPDATE Product SET Discount = CASE WHEN UPrice &gt; 100 THEN UPrice * 0.10 ELSE 0 END;
+UPDATE Product SET UPrice = UPrice * 1.12 WHERE Manufacturer = 'Dove';
+SELECT Manufacturer, COUNT(*) AS ProductCount FROM Product GROUP BY Manufacturer;</code></pre><p>Part (b). Reset to the printed prices. In MySQL, the standard aggregate is <code>AVG(UPrice)</code>. The distinct manufacturers are Surf, Colgate, Lux, Pepsodant and Dove. There are four distinct product names. Group order requires <code>ORDER BY</code> if it matters.</p><table><thead><tr><th>Product</th><th>Average</th><th>Maximum</th><th>Minimum</th></tr></thead><tbody><tr><td>Washing Powder</td><td>120</td><td>120</td><td>120</td></tr><tr><td>Tooth Paste</td><td>59.50</td><td>65</td><td>54</td></tr><tr><td>Soap</td><td>31.50</td><td>38</td><td>25</td></tr><tr><td>Shampoo</td><td>245</td><td>245</td><td>245</td></tr></tbody></table>
+</section>
+
+<section id="q4">
+<h2>Question 4. Inventory discounts and highest price</h2>
+<p>The <code>CASE</code> expression selects a discount rate and stores the monetary amount. For the textbook data, a Car1 VXI is the highest-priced petrol row. The two Car4 discounts are 0 and 61,400, giving an average of 30,700 and a total of 61,400. Two rows have zero discount.</p><pre><code>-- (a), (b)
+ALTER TABLE INVENTORY ADD Discount DECIMAL(12,2) NOT NULL DEFAULT 0;
+UPDATE INVENTORY
+SET Discount = ROUND(Price * CASE Model WHEN 'LXI' THEN 0 WHEN 'VXI' THEN 0.10 ELSE 0.12 END, 2);
+
+-- (c) Include all tied names, if any.
+SELECT DISTINCT CarName FROM INVENTORY
+WHERE FuelType = 'Petrol'
+  AND Price = (SELECT MAX(Price) FROM INVENTORY WHERE FuelType = 'Petrol');
+
+-- (d), (e)
+SELECT AVG(Discount), SUM(Discount) FROM INVENTORY WHERE CarName = 'Car4';
+SELECT COUNT(*) FROM INVENTORY WHERE Discount = 0;</code></pre>
+</section>
+
+<section id="q5">
+<h2>Question 5. Student and Stream tables</h2>
+<p>The primary keys are <code>Student.AdmNo</code> and <code>Stream.StCode</code>. The foreign key is <code>Student.StCode</code>, which points to <code>Stream.StCode</code>. Create the parent table first and let the student stream code be nullable. The example assumes the printed data have been inserted before running the queries.</p><pre><code>-- (a), (b), (c)
+CREATE DATABASE Streams_Of_Students;
+USE Streams_Of_Students;
+CREATE TABLE Stream (StCode CHAR(3) PRIMARY KEY, Stream VARCHAR(30) NOT NULL);
+CREATE TABLE Student (
+  AdmNo INT PRIMARY KEY, Name VARCHAR(60) NOT NULL,
+  StCode CHAR(3), FOREIGN KEY (StCode) REFERENCES Stream(StCode)
+);
+
+-- (d), (e)
+UPDATE Student SET StCode = 'S03' WHERE AdmNo = 211;
+SELECT Name FROM Student WHERE Name LIKE '%a' ORDER BY Name;
+
+-- (f), (g)
+SELECT s.Name FROM Student AS s JOIN Stream AS t ON s.StCode = t.StCode
+WHERE t.Stream IN ('Science', 'Humanities') ORDER BY s.Name, s.AdmNo;
+SELECT t.Stream, COUNT(*) AS Enrolment
+FROM Student AS s JOIN Stream AS t ON s.StCode = t.StCode
+GROUP BY t.Stream HAVING COUNT(*) &gt; 1;
+
+-- (h), (i)
+SELECT s.Name, t.Stream FROM Student AS s JOIN Stream AS t ON s.StCode = t.StCode
+ORDER BY s.AdmNo DESC;
+SELECT s.*, t.* FROM Student AS s CROSS JOIN Stream AS t;
+
+-- (j), (k)
+ALTER TABLE Stream ADD TeacherIncharge VARCHAR(60);
+UPDATE Stream SET TeacherIncharge = CASE StCode
+  WHEN 'S01' THEN 'Ms Sen' WHEN 'S02' THEN 'Mr Rao' WHEN 'S03' THEN 'Ms Das' END;
+SELECT t.TeacherIncharge, s.Name
+FROM Stream AS t JOIN Student AS s ON t.StCode = s.StCode;</code></pre><p>In (i), the Cartesian product has 3 + 2 = 5 columns and 6 × 3 = 18 rows. In (l), adding a teacher column raises the degree to 6 and leaves the cardinality at 18.</p>
+</section>

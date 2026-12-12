@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Class 12 CBSE chapter resources and step-by-step worked solutions.">
+  <title>Structured Query Language (SQL) · Chapter exercises | CBSE Study Hub</title>
+  <script src="../../../../assets/theme.js"></script>
+  <link rel="stylesheet" href="../../../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="wordmark" href="../../../../"><span class="book" aria-hidden="true"></span>CBSE Study Hub</a>
+      <button class="theme-control" type="button" hidden></button>
+    </div>
+  </header>
+  <nav class="subject-nav" aria-label="Class 12 subjects"><div class="wrap">
+    <a href="../../../../">Class 12</a><a href="../../../../class-12/mathematics/">Mathematics</a><a href="../../../../class-12/physics/">Physics</a><a href="../../../../class-12/chemistry/">Chemistry</a>
+  </div></nav>
+  <main id="main" class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../../../">Class 12</a><span aria-hidden="true">/</span><a href="../../">Computer Science</a><span aria-hidden="true">/</span><a href="../">Structured Query Language (SQL)</a><span aria-hidden="true">/</span><span aria-current="page">Chapter exercises</span></nav>
+    <div class="reading-layout">
+      <aside class="reading-aside"><nav aria-label="In this chapter">
+        <h2>In this chapter</h2><a href="../">Chapter overview</a>
+        <a href="../chapter-exercises/" aria-current="page">Chapter exercises</a>
+      </nav></aside>
+      <article class="worked">
+        <div class="exercise-heading"><section class="intro">
+          <p class="eyebrow">Structured Query Language (SQL)</p><h1>Chapter exercises</h1>
+          <p class="lead">8 worked solutions · Class 12 Computer Science</p>
+        </section><button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button></div>
+        <p>The solutions follow the textbook’s question numbering.</p>
+        <nav class="question-nav" aria-label="Jump to question"><strong>Jump to question</strong><div><a href="#q1" aria-label="Question 1">1</a><a href="#q2" aria-label="Question 2">2</a><a href="#q3" aria-label="Question 3">3</a><a href="#q4" aria-label="Question 4">4</a><a href="#q5" aria-label="Question 5">5</a><a href="#q6" aria-label="Question 6">6</a><a href="#q7" aria-label="Question 7">7</a><a href="#q8" aria-label="Question 8">8</a></div></nav>
+        <section id="q1">
+<h2>Question 1. Core SQL concepts</h2>
+<ol type="a"><li>An RDBMS manages related tables with constraints and operations on rows. MySQL and PostgreSQL are examples.</li><li><code>ORDER BY</code> sorts output rows. <code>GROUP BY</code> forms groups with equal key values to support summaries per group.</li><li>A single-row function acts on one row and returns a result for that row, for example <code>UPPER(Name)</code>. An aggregate acts across a group and returns one result per group, for example <code>AVG(Marks)</code>.</li><li>A Cartesian product pairs every row from the first relation with every row from the second. Two rows crossed with three rows produce six.</li><li><code>ALTER</code> changes table structure and <code>UPDATE</code> changes row values. <code>DELETE</code> removes selected rows, whereas <code>DROP TABLE</code> removes the table and its contents.</li><li>Use <code>DAYNAME('1947-08-15')</code>, which yields Friday with English date names, <code>SUBSTR(text, position, length)</code>, <code>MONTHNAME(date)</code> and <code>UPPER(name)</code>, respectively.</li></ol>
+</section>
+
+<section id="q2">
+<h2>Question 2. Predicting function results</h2>
+<ol type="a"><li><code>8</code>, since 2 × 2 × 2 = 8.</li><li><code>340</code>, rounding to the tens place.</li><li><code>21</code>, including the space.</li><li><code>1979, 11, 26, November</code> using the valid date literal <code>'1979-11-26'</code> and English date names.</li><li><code>IND, ence, form, actices</code>. MySQL string positions start at 1. With no length argument, <code>SUBSTR</code> reads to the end.</li></ol>
+</section>
+
+<section id="q3">
+<h2>Question 3. Queries on the movie table</h2>
+<pre><code>-- a
+SELECT * FROM MOVIE;
+-- b
+SELECT MovieID, MovieName, ProductionCost + BusinessCost AS Total_Earning FROM MOVIE;
+-- c
+SELECT DISTINCT Category FROM MOVIE;
+-- d
+SELECT MovieID, MovieName, BusinessCost - ProductionCost AS NetProfit FROM MOVIE;
+-- e
+SELECT MovieID, MovieName, ProductionCost AS Cost
+FROM MOVIE WHERE ProductionCost &gt; 10000 AND ProductionCost &lt; 100000;
+-- f
+SELECT * FROM MOVIE WHERE Category IN ('Comedy', 'Action');
+-- g
+SELECT * FROM MOVIE WHERE ReleaseDate IS NULL;</code></pre><p>Store the dashes as SQL <code>NULL</code> values on import. The first row gives total earning 254,500 and net profit 5,500. Queries (e), (f), and (g) select IDs 004 and 006, IDs 002, 005 and 006, and IDs 005 and 006 respectively.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Creating the match database</h2>
+<p>Use MySQL 8.0.16 or newer to enforce the <code>CHECK</code> constraints. Define the range and minimum length explicitly because declaring a type gives only the representation and capacity.</p><pre><code>-- a to d
+CREATE DATABASE Sports;
+USE Sports;
+CREATE TABLE TEAM (
+    TeamID TINYINT NOT NULL CHECK (TeamID BETWEEN 1 AND 9),
+    TeamName VARCHAR(60) NOT NULL CHECK (CHAR_LENGTH(TRIM(TeamName)) &gt;= 10),
+    PRIMARY KEY (TeamID)
+);
+DESCRIBE TEAM;
+-- e and f
+INSERT INTO TEAM (TeamID, TeamName) VALUES
+    (1, 'Team Titan'), (2, 'Team Rockers'),
+    (3, 'Team Magnet'), (4, 'Team Hurricane');
+SELECT * FROM TEAM;
+-- g
+CREATE TABLE MATCH_DETAILS (
+    MatchID CHAR(2) PRIMARY KEY,
+    MatchDate DATE NOT NULL,
+    FirstTeamID TINYINT NOT NULL,
+    SecondTeamID TINYINT NOT NULL,
+    FirstTeamScore SMALLINT UNSIGNED NOT NULL,
+    SecondTeamScore SMALLINT UNSIGNED NOT NULL,
+    FOREIGN KEY (FirstTeamID) REFERENCES TEAM(TeamID),
+    FOREIGN KEY (SecondTeamID) REFERENCES TEAM(TeamID),
+    CHECK (FirstTeamID &lt;&gt; SecondTeamID)
+);
+INSERT INTO MATCH_DETAILS VALUES
+    ('M1', '2018-07-17', 1, 2, 90, 86),
+    ('M2', '2018-07-18', 3, 4, 45, 48),
+    ('M3', '2018-07-19', 1, 3, 78, 56),
+    ('M4', '2018-07-19', 2, 4, 56, 67),
+    ('M5', '2018-07-18', 1, 4, 32, 87),
+    ('M6', '2018-07-17', 2, 3, 67, 51);</code></pre>
+</section>
+
+<section id="q5">
+<h2>Question 5. Filtering match records and renaming identifiers</h2>
+<pre><code>-- a
+SELECT MatchID FROM MATCH_DETAILS
+WHERE FirstTeamScore &gt; 70 AND SecondTeamScore &gt; 70;
+-- b
+SELECT MatchID FROM MATCH_DETAILS
+WHERE FirstTeamScore &lt; 70 AND SecondTeamScore &gt; 70;
+-- c
+SELECT MatchID, MatchDate FROM MATCH_DETAILS
+WHERE (FirstTeamID = 1 AND FirstTeamScore &gt; SecondTeamScore)
+   OR (SecondTeamID = 1 AND SecondTeamScore &gt; FirstTeamScore);
+-- d
+SELECT MatchID FROM MATCH_DETAILS
+WHERE (FirstTeamID = 2 AND FirstTeamScore &lt;= SecondTeamScore)
+   OR (SecondTeamID = 2 AND SecondTeamScore &lt;= FirstTeamScore);
+-- e
+RENAME TABLE TEAM TO T_DATA;
+ALTER TABLE T_DATA RENAME COLUMN TeamID TO T_ID;
+ALTER TABLE T_DATA RENAME COLUMN TeamName TO T_NAME;</code></pre><p>(a) gives M1. (b) gives M5. (c) gives M1 on 17 July and M3 on 19 July 2018. (d) gives M1 and M4; the inequality includes ties in the meaning of “did not win.” The column-renaming syntax is MySQL 8.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Preserving the uniform database constraints</h2>
+<p>Insert the uniform before its cost. If a matching cost row already exists from the earlier insert in part (b), repair the parent row and skip reinserting that cost. Validate any existing data before adding the constraints.</p><pre><code>-- a
+START TRANSACTION;
+INSERT INTO UNIFORM (UCode, UName, UColor) VALUES (7, 'Handkerchief', 'Red');
+INSERT INTO COST (UCode, Size, Price) VALUES (7, 'M', 100.00);
+COMMIT;
+-- b
+ALTER TABLE COST ADD CONSTRAINT fk_cost_uniform
+    FOREIGN KEY (UCode) REFERENCES UNIFORM(UCode);
+-- c
+ALTER TABLE UNIFORM MODIFY COLUMN UName VARCHAR(80) NOT NULL,
+    ADD CONSTRAINT ck_uniform_name CHECK (CHAR_LENGTH(TRIM(UName)) &gt; 0);
+-- d
+ALTER TABLE COST MODIFY COLUMN Price DECIMAL(8,2) NOT NULL,
+    ADD CONSTRAINT ck_cost_price CHECK (Price &gt; 0);</code></pre>
+</section>
+
+<section id="q7">
+<h2>Question 7. Product queries and aggregate results</h2>
+<pre><code>-- a, b
+CREATE TABLE Product (
+    PCode CHAR(3) PRIMARY KEY,
+    PName VARCHAR(80) NOT NULL,
+    UPrice DECIMAL(8,2) NOT NULL CHECK (UPrice &gt;= 0),
+    Manufacturer VARCHAR(80) NOT NULL
+);
+-- c
+SELECT PCode, PName, UPrice FROM Product ORDER BY PName DESC, UPrice ASC;
+-- d
+ALTER TABLE Product ADD COLUMN Discount DECIMAL(8,2) NOT NULL DEFAULT 0;
+-- e
+UPDATE Product SET Discount = CASE WHEN UPrice &gt; 100 THEN UPrice * 0.10 ELSE 0 END;
+-- f
+UPDATE Product SET UPrice = UPrice * 1.12 WHERE Manufacturer = 'Dove';
+-- g
+SELECT Manufacturer, COUNT(*) AS ProductCount FROM Product GROUP BY Manufacturer;</code></pre><ol type="a" start="8"><li>Using the original values, Shampoo 245; Soap 31.50; Toothpaste 59.50; Washing Powder 120.</li><li>Surf, Colgate, Lux, Pepsodent and Dove, in unspecified order.</li><li><strong>4</strong> distinct product names.</li><li>Maximum/minimum pairs are Shampoo (245, 245), Soap (38, 25), Toothpaste (65, 54), and Washing Powder (120, 120). If part (f) has already run, the Dove prices change to 42.56 and 274.40.</li></ol>
+</section>
+
+<section id="q8">
+<h2>Question 8. Discounts in the car inventory</h2>
+<pre><code>-- a
+ALTER TABLE INVENTORY ADD COLUMN Discount DECIMAL(10,2) NOT NULL DEFAULT 0;
+-- b
+UPDATE INVENTORY
+SET Discount = CASE Model
+    WHEN 'LXI' THEN 0
+    WHEN 'VXI' THEN ROUND(Price * 0.10, 2)
+    ELSE ROUND(Price * 0.12, 2)
+END;
+-- c
+SELECT CarName FROM INVENTORY
+WHERE FuelType = 'Petrol' ORDER BY Price DESC, CarID LIMIT 1;
+-- d
+SELECT AVG(Discount) AS AverageDiscount, SUM(Discount) AS TotalDiscount
+FROM INVENTORY WHERE CarName = 'Baleno';
+-- e
+SELECT COUNT(*) AS CarsWithoutDiscount FROM INVENTORY WHERE Discount = 0;</code></pre><p>The petrol query returns Dzire at ₹673,112. Baleno discounts are ₹68,043.72 and ₹77,742.96, making the average ₹72,893.34 and total ₹145,786.68. Two LXI entries receive no discount.</p>
+</section>
+
+        <p class="edition">Exercise checked against the NCERT 2026-27 reprint.</p>
+        <p class="back-link"><a href="../">Back to Structured Query Language (SQL)</a></p>
+      </article>
+    </div></main>
+  <footer class="site-footer"><div class="wrap">
+    <span>CBSE Study Hub</span>
+    <a href="https://ncert.nic.in/">Official NCERT website</a>
+    <a href="https://cbseacademic.nic.in/curriculum_2027.html">CBSE curriculum</a>
+  </div></footer>
+</body>
+</html>

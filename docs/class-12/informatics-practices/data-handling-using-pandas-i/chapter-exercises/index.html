@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Class 12 CBSE chapter resources and step-by-step worked solutions.">
+  <title>Data Handling using Pandas - I · Chapter exercises | CBSE Study Hub</title>
+  <script src="../../../../assets/theme.js"></script>
+  <link rel="stylesheet" href="../../../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="wordmark" href="../../../../"><span class="book" aria-hidden="true"></span>CBSE Study Hub</a>
+      <button class="theme-control" type="button" hidden></button>
+    </div>
+  </header>
+  <nav class="subject-nav" aria-label="Class 12 subjects"><div class="wrap">
+    <a href="../../../../">Class 12</a><a href="../../../../class-12/mathematics/">Mathematics</a><a href="../../../../class-12/physics/">Physics</a><a href="../../../../class-12/chemistry/">Chemistry</a>
+  </div></nav>
+  <main id="main" class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../../../">Class 12</a><span aria-hidden="true">/</span><a href="../../">Informatics Practices</a><span aria-hidden="true">/</span><a href="../">Data Handling using Pandas - I</a><span aria-hidden="true">/</span><span aria-current="page">Chapter exercises</span></nav>
+    <div class="reading-layout">
+      <aside class="reading-aside"><nav aria-label="In this chapter">
+        <h2>In this chapter</h2><a href="../">Chapter overview</a>
+        <a href="../chapter-exercises/" aria-current="page">Chapter exercises</a>
+      </nav></aside>
+      <article class="worked">
+        <div class="exercise-heading"><section class="intro">
+          <p class="eyebrow">Data Handling using Pandas - I</p><h1>Chapter exercises</h1>
+          <p class="lead">11 worked solutions · Class 12 Informatics Practices</p>
+        </section><button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button></div>
+        <p>The solutions follow the textbook’s question numbering.</p>
+        <nav class="question-nav" aria-label="Jump to question"><strong>Jump to question</strong><div><a href="#q1" aria-label="Question 1">1</a><a href="#q2" aria-label="Question 2">2</a><a href="#q3" aria-label="Question 3">3</a><a href="#q4" aria-label="Question 4">4</a><a href="#q5" aria-label="Question 5">5</a><a href="#q6" aria-label="Question 6">6</a><a href="#q7" aria-label="Question 7">7</a><a href="#q8" aria-label="Question 8">8</a><a href="#q9" aria-label="Question 9">9</a><a href="#q10" aria-label="Question 10">10</a><a href="#q11" aria-label="Question 11">11</a></div></nav>
+        <section id="q1">
+<h2>Question 1. Series and other one-dimensional containers</h2>
+<p>A Series holds one sequence with a label for each position. A NumPy array and a list primarily use numeric positions. A dictionary maps unique keys to values. A Series can carry duplicate labels and aligns values by their labels during arithmetic.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. DataFrame and a two-dimensional array</h2>
+<p>A DataFrame has labeled rows and columns, and each column can have its own data type. A NumPy 2-D array is indexed by position and has a single dtype.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Connection between DataFrame and Series</h2>
+<p>Selecting one column returns a Series whose index is the DataFrame’s row index. Pandas can assemble a DataFrame from a dictionary of Series, aligning their values by row labels.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Size</h2>
+<p>Series size is its number of values. DataFrame size is the total number of cells, equal to rows × columns. Missing values still occupy cells.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Create five Series</h2>
+<p>The five zero values make <code>Vowels.empty</code> false. The Series containing zero entries makes <code>MTseries.empty</code> true. The month lengths assume a non-leap year.</p><pre><code>import string
+import numpy as np
+import pandas as pd
+
+EngAlph = pd.Series(list(string.ascii_lowercase))
+Vowels = pd.Series(0, index=list('aeiou'))
+Friends = pd.Series({'Asha': 11, 'Ravi': 12, 'Meera': 13, 'Tara': 14, 'Nikhil': 15})
+MTseries = pd.Series(dtype='float64')
+MonthDays = pd.Series(np.array([31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]), 
+                      index=range(1, 13))
+print(Vowels.empty, MTseries.empty)</code></pre>
+</section>
+
+<section id="q6">
+<h2>Question 6. Operate on vowels</h2>
+<p>These steps keep the result of the division, so the first series contains fives when the arithmetic starts. Pandas pairs equal labels, and the uppercase rename comes after the operations.</p><pre><code>Vowels[:] = 10
+print(Vowels)
+Vowels = Vowels / 2
+print(Vowels)
+Vowels1 = pd.Series([2, 5, 6, 3, 8], index=list('aeiou'))
+Vowels3 = Vowels + Vowels1
+print(Vowels3)
+print(Vowels - Vowels1, Vowels * Vowels1, Vowels / Vowels1)
+Vowels1.index = Vowels1.index.str.upper()</code></pre>
+</section>
+
+<section id="q7">
+<h2>Question 7. Inspect and select</h2>
+<p>All five objects have one dimension. Their sizes are 26, 5, 5, 0 and 12. Positional slicing stops just before the endpoint.</p><pre><code>for series in (EngAlph, Vowels, Friends, MTseries, MonthDays):
+    print(series.ndim, series.size, series.values)
+
+SeriesEmpty = MTseries.rename('SeriesEmpty')
+MonthDays.index.name = 'monthno'
+Friends.index.name = 'Fname'
+print(Friends.iloc[[2, 1]])
+print(EngAlph.iloc[4:16])
+print(EngAlph.head(10))
+print(EngAlph.tail(10))
+print(MTseries)</code></pre>
+</section>
+
+<section id="q8">
+<h2>Question 8. Select months and reverse a Series</h2>
+<p>The month Series has integer labels, so map those labels to names. March, April, May, June and July are returned.</p><pre><code>from calendar import month_name
+
+selected = MonthDays.loc[3:7]
+print([month_name[number] for number in selected.index])
+print(MonthDays.iloc[::-1])</code></pre>
+</section>
+
+<section id="q9">
+<h2>Question 9. Create annual sales data</h2>
+<pre><code>Sales = pd.DataFrame({
+    'Madhu': [100.5, 12000, 20000, 50000],
+    'Kusum': [150.8, 18000, 50000, 60000],
+    'Kinshuk': [200.9, 22000, 70000, 70000],
+    'Ankit': [30000, 30000, 100000, 80000],
+    'Shruti': [40000, 45000, 125000, 90000],
+}, index=[2014, 2015, 2016, 2017]).T</code></pre>
+</section>
+
+<section id="q10">
+<h2>Question 10. Inspect annual sales and build 2018 sales</h2>
+<p><code>Sales</code> begins with five rows and four columns, for 20 cells. Inspect the actual dtypes, which depend on how the frame was constructed.</p><pre><code>print(Sales.index, Sales.columns, Sales.dtypes)
+print(Sales.ndim, Sales.shape, Sales.size, Sales.values)
+print(Sales.tail(2))
+print(Sales.iloc[:, :2])
+figures_2018 = dict(zip(Sales.index, [160000, 110000, 500000, 340000, 900000]))
+Sales2 = pd.DataFrame({2018: pd.Series(figures_2018)})
+print(Sales2.empty)  # False</code></pre>
+</section>
+
+<section id="q11">
+<h2>Question 11. Combine, transpose and update sales</h2>
+<p>Append a new year as a column by aligning names on the row index. After transposing, use years as row labels. Read the saved CSV without a header and restore both sets of labels from the finished frame.</p><pre><code>Sales = pd.concat([Sales, Sales2], axis=1).T.copy()
+
+print(Sales.loc[2017])
+print(Sales.loc[[2017, 2018], ['Madhu', 'Ankit']])
+print(Sales.loc[2016, 'Shruti'])
+
+Sales['Sumeet'] = [196.2, 37800, 52000, 78438, 38852]
+Sales = Sales.drop(index=2014).drop(columns='Kinshuk')
+Sales = Sales.rename(columns={'Ankit': 'Vivaan', 'Madhu': 'Shailesh'})
+Sales.loc[2018, 'Shailesh'] = 100000
+Sales.to_csv('SalesFigures.csv', index=False, header=False)
+SalesRetrieved = pd.read_csv('SalesFigures.csv', header=None)
+print(SalesRetrieved)
+SalesRetrieved.index = Sales.index
+SalesRetrieved.columns = Sales.columns</code></pre>
+</section>
+
+        
+        <p class="back-link"><a href="../">Back to Data Handling using Pandas - I</a></p>
+      </article>
+    </div></main>
+  <footer class="site-footer"><div class="wrap">
+    <span>CBSE Study Hub</span>
+    <a href="https://ncert.nic.in/">Official NCERT website</a>
+    <a href="https://cbseacademic.nic.in/curriculum_2027.html">CBSE curriculum</a>
+  </div></footer>
+</body>
+</html>

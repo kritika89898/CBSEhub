@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Class 12 CBSE chapter resources and step-by-step worked solutions.">
+  <title>Integration and Its Applications · Exercise 3.2 | CBSE Study Hub</title>
+  <script src="../../../../assets/theme.js"></script>
+  <link rel="stylesheet" href="../../../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="wordmark" href="../../../../"><span class="book" aria-hidden="true"></span>CBSE Study Hub</a>
+      <button class="theme-control" type="button" hidden></button>
+    </div>
+  </header>
+  <nav class="subject-nav" aria-label="Class 12 subjects"><div class="wrap">
+    <a href="../../../../">Class 12</a><a href="../../../../class-12/mathematics/">Mathematics</a><a href="../../../../class-12/physics/">Physics</a><a href="../../../../class-12/chemistry/">Chemistry</a>
+  </div></nav>
+  <main id="main" class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../../../">Class 12</a><span aria-hidden="true">/</span><a href="../../">Applied Mathematics</a><span aria-hidden="true">/</span><a href="../">Integration and Its Applications</a><span aria-hidden="true">/</span><span aria-current="page">Exercise 3.2</span></nav>
+    <div class="reading-layout">
+      <aside class="reading-aside"><nav aria-label="In this chapter">
+        <h2>In this chapter</h2><a href="../">Chapter overview</a>
+        <a href="../3-1/">Exercise 3.1</a><a href="../3-2/" aria-current="page">Exercise 3.2</a><a href="../3-3/">Exercise 3.3</a><a href="../3-4/">Exercise 3.4</a><a href="../3-5/">Exercise 3.5</a><a href="../3-6/">Exercise 3.6</a><a href="../case-study/">Case-based exercise</a><a href="../miscellaneous/">Miscellaneous Exercise</a>
+      </nav></aside>
+      <article class="worked math-worked">
+        <div class="exercise-heading"><section class="intro">
+          <p class="eyebrow">Integration and Its Applications</p><h1>Exercise 3.2</h1>
+          <p class="lead">3 worked solutions · Class 12 Applied Mathematics</p>
+        </section><button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button></div>
+        <p>The solutions follow the source material’s question numbering. <a href="https://cbseacademic.nic.in/web_material/Manuals/appliedmaths/Chapter3b_Integration_Applications.pdf">CBSE student support material (PDF)</a></p>
+        <nav class="question-nav" aria-label="Jump to question"><strong>Jump to question</strong><div><a href="#q1" aria-label="Question 1">1</a><a href="#q2" aria-label="Question 2">2</a><a href="#q3" aria-label="Question 3">3</a></div></nav>
+        <section id="q1">
+<h2>Question 1. Integrate by partial fractions</h2>
+<ol type="i"><li>Use −1/[2(x + 2)] + 3/[2(x + 4)]. Integration gives −(1/2) ln|x + 2| + (3/2) ln|x + 4| + C.</li><li>Let u = x². The remaining fraction is (1/2)[1/(u + 1) − 1/(u + 2)]. Hence the answer is (1/2) ln[(x² + 1)/(x² + 2)] + C.</li><li>Multiply numerator and denominator by e<sup>−2x</sup>. The result integrates to (1/2) ln|1 − e<sup>−2x</sup>| + C, because the inner derivative is 2e<sup>−2x</sup>.</li><li>Take u = ln x, which cancels the dx/x factor. Then 1/[(u − 1)(u − 2)] = 1/(u − 2) − 1/(u − 1). Integrate to obtain ln|ln x − 2| − ln|ln x − 1| + C.</li><li>Split into 1/[2(x − 2)] + 1/(x − 2)² − 1/[2(x + 2)]. The integral is (1/2) ln|(x − 2)/(x + 2)| − 1/(x − 2) + C.</li><li>With u = e<sup>−x</sup>, the transformed integrand is −u/(1 + u). Its integral is −u + ln(1 + u) + C, so substitute back u = e<sup>−x</sup>.</li><li>Factor the denominator as (x − 1)(x + 1)(x + 2). The coefficients are 3/2, 1/2 and −2, so the result is (3/2) ln|x − 1| + (1/2) ln|x + 1| − 2 ln|x + 2| + C.</li><li>The split is 2/[9(x − 1)] + 1/[3(x − 1)²] − 2/[9(x + 2)]. Hence the answer is (2/9) ln|(x − 1)/(x + 2)| − 1/[3(x − 1)] + C.</li><li>Write the integrand as −1/x + x³/(x⁴ − 1). Integrate the second term with u = x⁴ − 1 to obtain −ln|x| + (1/4) ln|x⁴ − 1| + C.</li><li>For nonzero n, write the integrand as 1/x − x<sup>n−1</sup>/(1 + x<sup>n</sup>). The result is ln|x| − (1/n) ln|1 + x<sup>n</sup>| + C on the domain of the expression. If n = 0, it is (1/2) ln|x| + C.</li><li>Decompose as 1/x + 1/(1 − 2x). The integral is ln|x| − (1/2) ln|1 − 2x| + C.</li></ol>
+</section>
+
+<section id="q2">
+<h2>Question 2. Verify the total-revenue expression</h2>
+<p>Write the given marginal revenue as 5 + 6/(x + 3)². An antiderivative is 5x − 6/(x + 3) + K. Revenue is zero at zero sales, which gives K = 2. Combining the rational terms yields <strong>R(x) = 5x + 2x/(x + 3)</strong>.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Find revenue and demand</h2>
+<p>Integrating gives R(x) = −ab/(x + b) − cx + K. For b ≠ 0, impose R(0) = 0 to obtain K = a. Thus <strong>R(x) = ax/(x + b) − cx</strong>. Since revenue equals unit price times quantity, the inverse demand is <strong>p(x) = a/(x + b) − c</strong> for x &gt; 0.</p>
+</section>
+
+        
+        <p class="back-link"><a href="../">Back to Integration and Its Applications</a></p>
+      </article>
+    </div></main>
+  <footer class="site-footer"><div class="wrap">
+    <span>CBSE Study Hub</span>
+    <a href="https://ncert.nic.in/">Official NCERT website</a>
+    <a href="https://cbseacademic.nic.in/curriculum_2027.html">CBSE curriculum</a>
+  </div></footer>
+</body>
+</html>

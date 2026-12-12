@@ -1,0 +1,14 @@
+<h2>Key idea</h2>
+<p>A function encapsulates a task. Parameters name a function’s inputs; arguments are the actual values supplied. <code>return</code> passes back a value. A variable assigned inside a function normally belongs to its local scope.</p>
+<h2>How it works</h2>
+<p>For Python–SQL connectivity, open a connection and use a cursor to execute statements. Fetch rows after a query. Commit successful changes and roll back a failed transaction when appropriate. Bind parameters separately from the SQL text.</p>
+<h2>Worked example</h2>
+<pre><code>def total_cost(quantity, unit_price=10):
+    return quantity * unit_price
+
+print(total_cost(3))  # 30
+# For a MySQL connector cursor in your own classroom database
+cursor.execute("SELECT Name FROM Student WHERE ID = %s", (7,))
+print(cursor.fetchone())</code></pre><p>The function returns 30. The query returns a tuple for student 7 if a matching row exists, otherwise <code>None</code>.</p>
+<h2>Check your understanding</h2>
+<p>The singleton parameter tuple needs a trailing comma. Close the cursor and connection when finished. Store credentials outside the program and use a classroom account with only the permissions the exercise requires.</p>

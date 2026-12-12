@@ -1,0 +1,13 @@
+<h2>Key idea</h2>
+<p>DDL defines or changes the schema. Data-changing statements insert, update and delete rows. A <code>SELECT</code> query retrieves data. Use constraints such as <code>PRIMARY KEY</code>, <code>UNIQUE</code> and <code>NOT NULL</code> to enforce rules.</p>
+<h2>How it works</h2>
+<p><code>WHERE</code> filters rows before grouping and <code>HAVING</code> filters groups. Join tables using explicit matching columns. Use <code>IS NULL</code> for missing values; <code>COUNT(column)</code> ignores NULLs while <code>COUNT(*)</code> counts matched rows.</p>
+<h2>Worked example</h2>
+<pre><code>SELECT club, COUNT(*) AS members
+FROM Student
+WHERE active = 1
+GROUP BY club
+HAVING COUNT(*) &gt;= 2
+ORDER BY members DESC;</code></pre><p>The query reports only clubs with at least two active registrations.</p>
+<h2>Check your understanding</h2>
+<p>Without <code>ORDER BY</code>, row order is unspecified. Write a narrow <code>WHERE</code> clause before updating or deleting rows. With Python and MySQL, bind query parameters rather than assembling SQL from user input.</p>

@@ -1,0 +1,89 @@
+{
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Querying and SQL Functions",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leip101.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 5
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Data Handling using Pandas - I",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leip102.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 11
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Data Handling using Pandas - II",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leip103.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 14
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Plotting Data using Matplotlib",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leip104.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 16
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Internet and Web",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leip105.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 17
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Societal Impacts",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leip106.pdf",
+      "exercises": [
+        {
+          "id": "chapter-exercises",
+          "title": "Chapter exercises",
+          "questionCount": 21
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Project Based Learning",
+      "textbookPdf": "https://ncert.nic.in/textbook/pdf/leip107.pdf",
+      "exercises": [
+        {
+          "id": "project-practice",
+          "title": "Worked project practice",
+          "questionCount": 4,
+          "originalPractice": true
+        }
+      ]
+    }
+  ]
+}

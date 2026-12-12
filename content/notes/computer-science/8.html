@@ -1,0 +1,8 @@
+<h2>Key idea</h2>
+<p>A DBMS stores and manages data with support for queries, access control and integrity. A relational database represents records as rows in tables. Columns are attributes; the permitted values of an attribute form its domain.</p>
+<h2>How it works</h2>
+<p>Degree is the column count, cardinality the row count. A candidate key is a minimal unique identifier; choose one as the primary key. Remaining candidate keys are alternate keys. A foreign key refers to a key in another table, or sometimes the same table.</p>
+<h2>Worked example</h2>
+<p><code>Student(StudentID, Name, ClassID)</code> uses <code>StudentID</code> as its primary key. <code>ClassID</code> can refer to <code>Class(ClassID, Room)</code>. Storing the room once helps avoid conflicting copies of its value.</p>
+<h2>Check your understanding</h2>
+<p>A relationship is meaningful only if its links are valid. A composite key consists of more than one attribute. A primary key cannot be NULL, while a foreign key can be nullable if its schema allows it.</p>

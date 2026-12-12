@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Class 12 CBSE chapter resources and step-by-step worked solutions.">
+  <title>Sorting · Chapter exercises | CBSE Study Hub</title>
+  <script src="../../../../assets/theme.js"></script>
+  <link rel="stylesheet" href="../../../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="wordmark" href="../../../../"><span class="book" aria-hidden="true"></span>CBSE Study Hub</a>
+      <button class="theme-control" type="button" hidden></button>
+    </div>
+  </header>
+  <nav class="subject-nav" aria-label="Class 12 subjects"><div class="wrap">
+    <a href="../../../../">Class 12</a><a href="../../../../class-12/mathematics/">Mathematics</a><a href="../../../../class-12/physics/">Physics</a><a href="../../../../class-12/chemistry/">Chemistry</a>
+  </div></nav>
+  <main id="main" class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../../../">Class 12</a><span aria-hidden="true">/</span><a href="../../">Computer Science</a><span aria-hidden="true">/</span><a href="../">Sorting</a><span aria-hidden="true">/</span><span aria-current="page">Chapter exercises</span></nav>
+    <div class="reading-layout">
+      <aside class="reading-aside"><nav aria-label="In this chapter">
+        <h2>In this chapter</h2><a href="../">Chapter overview</a>
+        <a href="../chapter-exercises/" aria-current="page">Chapter exercises</a>
+      </nav></aside>
+      <article class="worked">
+        <div class="exercise-heading"><section class="intro">
+          <p class="eyebrow">Sorting</p><h1>Chapter exercises</h1>
+          <p class="lead">6 worked solutions · Class 12 Computer Science</p>
+        </section><button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button></div>
+        <p>The solutions follow the textbook’s question numbering.</p>
+        <nav class="question-nav" aria-label="Jump to question"><strong>Jump to question</strong><div><a href="#q1" aria-label="Question 1">1</a><a href="#q2" aria-label="Question 2">2</a><a href="#q3" aria-label="Question 3">3</a><a href="#q4" aria-label="Question 4">4</a><a href="#q5" aria-label="Question 5">5</a><a href="#q6" aria-label="Question 6">6</a></div></nav>
+        <section id="q1">
+<h2>Question 1. Three bubble-sort passes</h2>
+<pre><code>Pass 1: 7, 3, 10, 11, 17, 1, 4, 21, 5, 23
+Pass 2: 3, 7, 10, 11, 1, 4, 17, 5, 21, 23
+Pass 3: 3, 7, 10, 1, 4, 11, 5, 17, 21, 23</code></pre><p>Each pass moves the largest item from its remaining unsorted segment to the end of that segment.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Counts for the descending list</h2>
+<p>Selection sort makes two effective swaps, first 63 with 9 and then 42 with 21. Bubble sort makes six adjacent swaps. In the standard implementations both make <code>3 + 2 + 1 = 6</code> element comparisons, so they tie on comparisons for this input.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Insertion-sort comparisons</h2>
+<pre><code>List             Comparisons in passes 1–4    Total
+2, 3, 5, 7, 11   1, 1, 1, 1                   4
+11, 7, 5, 3, 2   1, 2, 3, 4                  10</code></pre><p>The first list makes the minimum. Its next value already belongs after the sorted prefix. In the second list, the next value is smaller than every item in that prefix, so it moves to the beginning.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Finding the median after bubble sort</h2>
+<pre><code>def median(values):
+    items = list(values)
+    if not items:
+        raise ValueError('The list is empty.')
+    for end in range(len(items) - 1, 0, -1):
+        for j in range(end):
+            if items[j] &gt; items[j + 1]:
+                items[j], items[j + 1] = items[j + 1], items[j]
+    middle = len(items) // 2
+    if len(items) % 2:
+        return items[middle]
+    return (items[middle - 1] + items[middle]) / 2
+
+print(median([8, 2, 6]))     # 6
+print(median([8, 2, 6, 4]))  # 5.0</code></pre>
+</section>
+
+<section id="q5">
+<h2>Question 5. Percentile using the textbook rank</h2>
+<pre><code>def percentile(marks, x):
+    if not marks or not 0 &lt;= x &lt;= 100:
+        raise ValueError('Provide marks and a percentile from 0 to 100.')
+    values = list(marks)
+    for i in range(len(values) - 1):
+        smallest = min(range(i, len(values)), key=values.__getitem__)
+        values[i], values[smallest] = values[smallest], values[i]
+    rank = max(1, round(x / 100 * len(values)))
+    return values[rank - 1]
+
+print(percentile([40, 10, 30, 20], 75))  # 30</code></pre><p>The textbook rank is one-based. Python uses built-in <code>round()</code>, which rounds halfway ties to even, and list indices start at zero. Here the endpoints are defined to select the minimum and maximum.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Keeping names ordered as they arrive</h2>
+<p>This is insertion into a sorted prefix, the idea behind insertion sort.</p><pre><code>def insert_name(names, new_name):
+    names.append(new_name)
+    i = len(names) - 1
+    while i &gt; 0 and names[i - 1].casefold() &gt; new_name.casefold():
+        names[i] = names[i - 1]
+        i -= 1
+    names[i] = new_name
+
+names = []
+for name in ['Ravi', 'Aditi', 'Meera']:
+    insert_name(names, name)
+print(names)  # ['Aditi', 'Meera', 'Ravi']</code></pre>
+</section>
+
+        <p class="edition">Exercise checked against the NCERT 2026-27 reprint.</p>
+        <p class="back-link"><a href="../">Back to Sorting</a></p>
+      </article>
+    </div></main>
+  <footer class="site-footer"><div class="wrap">
+    <span>CBSE Study Hub</span>
+    <a href="https://ncert.nic.in/">Official NCERT website</a>
+    <a href="https://cbseacademic.nic.in/curriculum_2027.html">CBSE curriculum</a>
+  </div></footer>
+</body>
+</html>
