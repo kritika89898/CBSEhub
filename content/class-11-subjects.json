@@ -1,0 +1,23 @@
+[
+  {
+    "id": "science",
+    "name": "Mathematics and science",
+    "subjects": [
+      {
+        "slug": "mathematics",
+        "name": "Mathematics",
+        "syllabus": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf"
+      },
+      {
+        "slug": "physics",
+        "name": "Physics",
+        "syllabus": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf"
+      },
+      {
+        "slug": "chemistry",
+        "name": "Chemistry",
+        "syllabus": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf"
+      }
+    ]
+  }
+]

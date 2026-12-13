@@ -1,4 +1,4 @@
-"""Generate the static Class 12 study library in docs/."""
+"""Generate the static CBSE study library in docs/."""
 
 from html import escape
 from html.parser import HTMLParser
@@ -12,7 +12,9 @@ SITE = ROOT / "docs"
 CONTENT = ROOT / "content"
 HEADER_SUBJECTS = ("mathematics", "physics", "chemistry")
 DIRECTORY = json.loads((CONTENT / "class-12-subjects.json").read_text(encoding="utf-8"))
+CLASS11_DIRECTORY = json.loads((CONTENT / "class-11-subjects.json").read_text(encoding="utf-8"))
 SUBJECT_INDEX = {subject["slug"]: subject for group in DIRECTORY for subject in group["subjects"]}
+CLASS11_INDEX = {subject["slug"]: subject for group in CLASS11_DIRECTORY for subject in group["subjects"]}
 TEXTBOOK_LINK_SUBJECTS = {
     subject["slug"] for group in DIRECTORY if group["id"] in {"humanities", "languages"}
     for subject in group["subjects"]
@@ -44,8 +46,8 @@ class AnswerSections(HTMLParser):
             self.ids.append(question)
 
 
-def attach_solution(subject, chapter, record):
-    source = CONTENT / "solutions" / subject / str(chapter["number"]) / f'{record["id"]}.html'
+def attach_solution(content, subject, chapter, record):
+    source = content / "solutions" / subject / str(chapter["number"]) / f'{record["id"]}.html'
     if not source.is_file():
         return
     record["solution"] = read_numbered_answers(source, record.get("questionCount"))
@@ -60,22 +62,29 @@ def read_numbered_answers(source, count):
     return solution
 
 
-def write_page(route, title, body, *, subject=None):
+def class_home(grade, depth):
+    if grade != 12:
+        depth -= 1
+    return "../" * depth or "./"
+
+
+def write_page(route, title, body, *, subject=None, grade=12):
     destination = SITE / route / "index.html"
     destination.parent.mkdir(parents=True, exist_ok=True)
     base = "../" * len(Path(route).parts)
     topics = "".join(
-        f'<a href="{base}class-12/{slug}/"'
+        f'<a href="{base}class-{grade}/{slug}/"'
         + (' aria-current="true"' if slug == subject else "")
         + f">{LABELS[slug]}</a>"
         for slug in HEADER_SUBJECTS
     )
-    destination.write_text(f"""<!doctype html>
+    class_link = class_home(grade, len(Path(route).parts))
+    html = f"""<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Class 12 CBSE chapter resources and step-by-step worked solutions.">
+  <meta name="description" content="Class {grade} CBSE chapter resources and step-by-step worked solutions.">
   <title>{escape(title)} | CBSE Study Hub</title>
   <script src="{base}assets/theme.js"></script>
   <link rel="stylesheet" href="{base}assets/site.css">
@@ -88,8 +97,8 @@ def write_page(route, title, body, *, subject=None):
       <button class="theme-control" type="button" hidden></button>
     </div>
   </header>
-  <nav class="subject-nav" aria-label="Class 12 subjects"><div class="wrap">
-    <a href="{base if base else './'}">Class 12</a>{topics}
+  <nav class="subject-nav" aria-label="Class {grade} subjects"><div class="wrap">
+    <a href="{class_link}">Class {grade}</a>{topics}
   </div></nav>
   <main id="main" class="wrap">{body}</main>
   <footer class="site-footer"><div class="wrap">
@@ -99,7 +108,9 @@ def write_page(route, title, body, *, subject=None):
   </div></footer>
 </body>
 </html>
-""", encoding="utf-8")
+"""
+    if not destination.is_file() or destination.read_text(encoding="utf-8") != html:
+        destination.write_text(html, encoding="utf-8")
 
 
 def breadcrumbs(items):
@@ -108,7 +119,7 @@ def breadcrumbs(items):
     return '<nav class="breadcrumbs" aria-label="Breadcrumb">' + '<span aria-hidden="true">/</span>'.join(parts) + "</nav>"
 
 
-def subject_group(group, catalog):
+def subject_group(group, catalog, prefix="class-12/"):
     rows = []
     for subject in group["subjects"]:
         slug = subject["slug"]
@@ -117,7 +128,7 @@ def subject_group(group, catalog):
             chapters = catalog[slug]["chapters"]
             available = sum("solution" in record for chapter in chapters for record in chapter["exercises"])
             material = f'{len(chapters)} chapters · {available} worked exercise sets'
-        rows.append(f'<tr><th scope="row"><a href="class-12/{slug}/">{escape(subject["name"])}</a></th>'
+        rows.append(f'<tr><th scope="row"><a href="{prefix}{slug}/">{escape(subject["name"])}</a></th>'
                     f'<td>{material}</td></tr>')
     group_id = group["id"]
     return f"""
@@ -136,7 +147,7 @@ def home(catalog):
       <p class="eyebrow">CBSE · Class 12</p>
       <h1>Class 12 study materials</h1>
       <p class="lead">Browse Class 12 subjects for CBSE syllabi, exam papers, and available chapter notes and solutions.</p>
-      <nav class="resource-links" aria-label="Jump to subject group">{shortcuts}</nav>
+      <nav class="resource-links" aria-label="Study materials"><a href="class-11/">Class 11</a>{shortcuts}</nav>
     </section>
     <div class="directory">
       <div class="subject-groups">{groups}</div>
@@ -170,9 +181,21 @@ def subject_chapter_table(chapters, *, book=None, heading_id="chapter-title"):
     </section>"""
 
 
-def subject_page(slug, subject, papers):
+def class11_home(catalog):
+    groups = "".join(subject_group(group, catalog, prefix="") for group in CLASS11_DIRECTORY)
+    return f"""
+    <section class="intro home-intro">
+      <p class="eyebrow">CBSE · 2026–27</p>
+      <h1>Class 11 study materials</h1>
+      <p class="lead">Browse NCERT chapter notes and worked exercises.</p>
+      <div class="resource-links"><a href="../">Class 12 study materials</a></div>
+    </section>
+    <div class="subject-groups">{groups}</div>"""
+
+
+def subject_page(slug, subject, papers, grade=12):
     label = LABELS[slug]
-    resources = SUBJECT_INDEX[slug]
+    resources = (CLASS11_INDEX if grade == 11 else SUBJECT_INDEX)[slug]
     chapters = subject["chapters"]
     if any(chapter.get("book") for chapter in chapters):
         books = {}
@@ -189,42 +212,46 @@ def subject_page(slug, subject, papers):
                   else "https://www.cbse.gov.in/cbsenew/question-paper.html")
     scope = subject.get("chapterScope")
     scope_note = f'<p class="lead">{escape(scope)}</p>' if scope else ""
+    exam_links = (
+        f'\n        <a href="{escape(resources["samplePaper"], quote=True)}">Sample paper (PDF)</a>\n'
+        f'        <a href="{escape(resources["sampleScheme"], quote=True)}">Sample marking scheme (PDF)</a>\n'
+        f'        <a href="{papers_url}">Previous year papers</a>'
+        if grade == 12 else ""
+    )
     return f"""
-    {breadcrumbs([("Class 12", "../../"), (label, None)])}
-    <section class="intro"><h1>Class 12 {label}</h1>
+    {breadcrumbs([(f"Class {grade}", class_home(grade, 2)), (label, None)])}
+    <section class="intro"><h1>Class {grade} {label}</h1>
       <p class="lead">Browse chapter notes and worked exercises.</p>
       {scope_note}
-      <div class="resource-links"><a href="{escape(resources['syllabus'], quote=True)}">Official CBSE syllabus</a>
-        <a href="{escape(resources['samplePaper'], quote=True)}">Sample paper (PDF)</a>
-        <a href="{escape(resources['sampleScheme'], quote=True)}">Sample marking scheme (PDF)</a>
-        <a href="{papers_url}">Previous year papers</a></div>
+      <div class="resource-links"><a href="{escape(resources['syllabus'], quote=True)}">Official CBSE syllabus</a>{exam_links}</div>
     </section>
     {tables}"""
 
 
-def chapter_subtitle(subject, chapter):
+def chapter_subtitle(subject, chapter, grade):
     number = chapter.get("bookChapter", chapter["number"])
     book = chapter.get("book")
     chapter_label = escape(chapter.get("chapterLabel", "Chapter"))
-    return f"{chapter_label} {number} · {escape(book)}" if book else f"{chapter_label} {number} · Class 12 {LABELS[subject]}"
+    return f"{chapter_label} {number} · {escape(book)}" if book else f"{chapter_label} {number} · Class {grade} {LABELS[subject]}"
 
 
-def resource_subject_page(subject):
+def resource_subject_page(subject, grade=12):
     label = subject["name"]
-    resources = (
-        ("Syllabus", subject["syllabus"], "2026–27 curriculum (PDF)"),
-        ("Sample question paper", subject["samplePaper"], "2026–27 sample paper (PDF)"),
-        ("Sample-paper marking scheme", subject["sampleScheme"], "2026–27 marking scheme (PDF)"),
-        ("Previous year papers", "https://www.cbse.gov.in/cbsenew/question-paper.html", "CBSE question paper archive"),
-        ("Previous year marking schemes", "https://www.cbse.gov.in/cbsenew/marking-scheme.html", "CBSE marking scheme archive"),
-    )
+    resources = [("Syllabus", subject["syllabus"], "2026–27 curriculum (PDF)")]
+    if grade == 12:
+        resources += [
+            ("Sample question paper", subject["samplePaper"], "2026–27 sample paper (PDF)"),
+            ("Sample-paper marking scheme", subject["sampleScheme"], "2026–27 marking scheme (PDF)"),
+            ("Previous year papers", "https://www.cbse.gov.in/cbsenew/question-paper.html", "CBSE question paper archive"),
+            ("Previous year marking schemes", "https://www.cbse.gov.in/cbsenew/marking-scheme.html", "CBSE marking scheme archive"),
+        ]
     rows = "".join(
         f'<tr><th scope="row">{name}</th><td><a href="{escape(url, quote=True)}">{link}</a></td></tr>'
         for name, url, link in resources
     )
     return f"""
-    {breadcrumbs([("Class 12", "../../"), (label, None)])}
-    <section class="intro"><h1>Class 12 {escape(label)}</h1></section>
+    {breadcrumbs([(f"Class {grade}", class_home(grade, 2)), (label, None)])}
+    <section class="intro"><h1>Class {grade} {escape(label)}</h1></section>
     <section aria-labelledby="resources-title">
       <h2 id="resources-title">CBSE resources</h2>
       <table><thead><tr><th scope="col">Resource</th><th scope="col">Open</th></tr></thead>
@@ -232,7 +259,7 @@ def resource_subject_page(subject):
     </section>"""
 
 
-def chapter_page(subject, chapter):
+def chapter_page(subject, chapter, grade):
     rows = []
     for record in chapter["exercises"]:
         status = '<span class="muted">In preparation</span>'
@@ -259,13 +286,13 @@ def chapter_page(subject, chapter):
       <tbody>{"".join(rows)}</tbody></table>
     </section>""" if rows else ""
     return f"""
-    {breadcrumbs([("Class 12", "../../../"), (label, "../"), (title, None)])}
-    <section class="intro"><h1>{escape(title)}</h1><p class="lead">{chapter_subtitle(subject, chapter)}</p>{chapter_links}</section>{exercise_table}{edition_note}"""
+    {breadcrumbs([(f"Class {grade}", class_home(grade, 3)), (label, "../"), (title, None)])}
+    <section class="intro"><h1>{escape(title)}</h1><p class="lead">{chapter_subtitle(subject, chapter, grade)}</p>{chapter_links}</section>{exercise_table}{edition_note}"""
 
 
-def notes_page(subject, chapter):
+def notes_page(subject, chapter, grade):
     label, title = LABELS[subject], chapter["title"]
-    path = breadcrumbs([("Class 12", "../../../../"), (label, "../../"), (title, "../"), ("Revision notes", None)])
+    path = breadcrumbs([(f"Class {grade}", class_home(grade, 4)), (label, "../../"), (title, "../"), ("Revision notes", None)])
     notes = reading_material(subject, chapter["notes"])
     return f"""
     {path}
@@ -273,7 +300,7 @@ def notes_page(subject, chapter):
       <div class="exercise-heading">
         <section class="intro">
           <h1>{escape(title)} revision notes</h1>
-          <p class="lead">{chapter_subtitle(subject, chapter)}</p>
+          <p class="lead">{chapter_subtitle(subject, chapter, grade)}</p>
         </section>
         <button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button>
       </div>
@@ -377,9 +404,9 @@ def reading_material(subject, fragment):
     return f'<div lang="hi">{fragment}</div>' if subject == "hindi-core" else fragment
 
 
-def exercise_page(subject, chapter, record):
+def exercise_page(subject, chapter, record, grade):
     label, chapter_title, title = LABELS[subject], chapter["title"], record["title"]
-    path = breadcrumbs([("Class 12", "../../../../"), (label, "../../"),
+    path = breadcrumbs([(f"Class {grade}", class_home(grade, 4)), (label, "../../"),
                         (chapter_title, "../"), (title, None)])
     count = record["questionCount"]
     question_ids = record.get("questionIds") or [str(number) for number in range(1, count + 1)]
@@ -399,7 +426,7 @@ def exercise_page(subject, chapter, record):
         else f"The solutions follow the {question_source} question numbering."
     )
     source_link = ""
-    if chapter.get("textbookPdf") and (chapter.get("resourceLabel") or subject in TEXTBOOK_LINK_SUBJECTS):
+    if chapter.get("textbookPdf") and (grade == 11 or chapter.get("resourceLabel") or subject in TEXTBOOK_LINK_SUBJECTS):
         source_url = escape(chapter["textbookPdf"], quote=True)
         source_label = escape(chapter.get("resourceLabel", "Official NCERT chapter PDF"))
         source_link = f' <a href="{source_url}">{source_label}</a>'
@@ -413,7 +440,7 @@ def exercise_page(subject, chapter, record):
       <article class="{reading_class}">
         <div class="exercise-heading"><section class="intro">
           <p class="eyebrow">{escape(chapter_title)}</p><h1>{escape(title)}</h1>
-          <p class="lead">{count} worked solutions · Class 12 {label}</p>
+          <p class="lead">{count} worked solutions · Class {grade} {label}</p>
         </section><button type="button" class="print-control" onclick="window.print()">Print / Save as PDF</button></div>
         <p>{reference_note}{source_link}</p>
         {question_navigation(question_ids)}
@@ -424,24 +451,57 @@ def exercise_page(subject, chapter, record):
     </div>"""
 
 
-catalog = {}
-for slug in SUBJECT_INDEX:
-    subject_file = CONTENT / f"class-12-{slug}.json"
-    if subject_file.is_file():
-        catalog[slug] = json.loads(subject_file.read_text(encoding="utf-8"))
-for slug, subject in catalog.items():
-    chapter_slugs = set()
-    for chapter in subject["chapters"]:
-        route_slug = chapter.get("slug") or slugify(chapter["title"])
-        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", route_slug) or route_slug in chapter_slugs:
-            raise ValueError(f"Invalid or duplicate chapter route in {slug}: {route_slug!r}")
-        chapter_slugs.add(route_slug)
-        chapter["slug"] = route_slug
-        notes_file = CONTENT / "notes" / slug / f'{chapter["number"]}.html'
-        if notes_file.is_file():
-            chapter["notes"] = notes_file.read_text(encoding="utf-8-sig")
-        for record in chapter["exercises"]:
-            attach_solution(slug, chapter, record)
+def load_catalog(subject_index, grade):
+    content = CONTENT if grade == 12 else CONTENT / f"class-{grade}"
+    catalog = {}
+    for slug in subject_index:
+        subject_file = CONTENT / f"class-{grade}-{slug}.json"
+        if not subject_file.is_file():
+            continue
+        subject = json.loads(subject_file.read_text(encoding="utf-8"))
+        catalog[slug] = subject
+        chapter_slugs = set()
+        for chapter in subject["chapters"]:
+            route_slug = chapter.get("slug") or slugify(chapter["title"])
+            if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", route_slug) or route_slug in chapter_slugs:
+                raise ValueError(f"Invalid or duplicate chapter route in Class {grade} {slug}: {route_slug!r}")
+            chapter_slugs.add(route_slug)
+            chapter["slug"] = route_slug
+            notes_file = content / "notes" / slug / f'{chapter["number"]}.html'
+            if notes_file.is_file():
+                chapter["notes"] = notes_file.read_text(encoding="utf-8-sig")
+            for record in chapter["exercises"]:
+                attach_solution(content, slug, chapter, record)
+    return catalog
+
+
+def write_subjects(catalog, subject_index, papers, grade):
+    for slug, subject in subject_index.items():
+        route = f"class-{grade}/{slug}/"
+        if slug not in catalog:
+            write_page(route, f"Class {grade} {subject['name']}", resource_subject_page(subject, grade),
+                       subject=slug, grade=grade)
+            continue
+        chapters = catalog[slug]
+        write_page(route, f"Class {grade} {LABELS[slug]}", subject_page(slug, chapters, papers, grade),
+                   subject=slug, grade=grade)
+        for chapter in chapters["chapters"]:
+            chapter_route = f'{route}{chapter["slug"]}/'
+            write_page(chapter_route, chapter["title"], chapter_page(slug, chapter, grade),
+                       subject=slug, grade=grade)
+            if "notes" in chapter:
+                write_page(chapter_route + "notes/", f'{chapter["title"]} revision notes',
+                           notes_page(slug, chapter, grade), subject=slug, grade=grade)
+            for record in chapter["exercises"]:
+                if "solution" in record:
+                    exercise_route = chapter_route + exercise_slug(record["id"]) + "/"
+                    title = f'{chapter["title"]} · {record["title"]}'
+                    write_page(exercise_route, title, exercise_page(slug, chapter, record, grade),
+                               subject=slug, grade=grade)
+
+
+catalog = load_catalog(SUBJECT_INDEX, 12)
+class11_catalog = load_catalog(CLASS11_INDEX, 11)
 
 write_page("", "Class 12 study materials", home(catalog))
 papers = json.loads((CONTENT / "class-12-past-papers.json").read_text(encoding="utf-8"))
@@ -457,19 +517,6 @@ for slug, records in papers.items():
             title = f'{LABELS[slug]} · {record["year"]} · {worked["code"]}'
             write_page(f"{PAPERS_ROUTE}{slug}/{paper_slug}/", title, paper_solution_page(slug, record), subject=slug)
 write_page(PAPERS_ROUTE, "Class 12 previous year papers", past_papers_page(papers))
-for slug, subject in SUBJECT_INDEX.items():
-    if slug not in catalog:
-        write_page(f"class-12/{slug}/", f"Class 12 {subject['name']}", resource_subject_page(subject), subject=slug)
-for slug, subject in catalog.items():
-    route = f"class-12/{slug}/"
-    write_page(route, f"Class 12 {LABELS[slug]}", subject_page(slug, subject, papers), subject=slug)
-    for chapter in subject["chapters"]:
-        chapter_route = f'{route}{chapter["slug"]}/'
-        write_page(chapter_route, chapter["title"], chapter_page(slug, chapter), subject=slug)
-        if "notes" in chapter:
-            write_page(chapter_route + "notes/", f'{chapter["title"]} revision notes', notes_page(slug, chapter), subject=slug)
-        for record in chapter["exercises"]:
-            if "solution" in record:
-                exercise_route = chapter_route + exercise_slug(record["id"]) + "/"
-                title = f'{chapter["title"]} · {record["title"]}'
-                write_page(exercise_route, title, exercise_page(slug, chapter, record), subject=slug)
+write_subjects(catalog, SUBJECT_INDEX, papers, 12)
+write_page("class-11/", "Class 11 study materials", class11_home(class11_catalog), grade=11)
+write_subjects(class11_catalog, CLASS11_INDEX, {}, 11)

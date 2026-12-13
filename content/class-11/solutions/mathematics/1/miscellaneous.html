@@ -1,0 +1,49 @@
+<section id="q1">
+<h2>Question 1. Order four sets by inclusion</h2>
+<p>Factor x² − 8x + 12 = (x − 2)(x − 6), hence A = {2, 6}. Thus D ⊆ A ⊆ B ⊆ C, all proper inclusions. Transitivity gives the other pairwise inclusions. No reversed inclusion holds.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Prove or disprove six implications</h2>
+<ol type="i"><li>True by the definition of A ⊆ B.</li><li>True. A member of A lies in B and therefore in C.</li><li>False. Take A = B = C = {1}. Both inclusions hold but A ∉ C.</li><li>False. Take A = C = {1}, B = {2}. Neither antecedent inclusion holds, while A ⊆ C.</li><li>False. Take A = {1, 2}, B = {1}, x = 1. A ⊈ B and x ∈ A, but also x ∈ B.</li><li>True. If x belonged to A, A ⊆ B would imply x ∈ B, contradicting the hypothesis.</li></ol>
+</section>
+
+<section id="q3">
+<h2>Question 3. Recover equal sets from both operations</h2>
+<p>Let x ∈ B. If x ∈ A, then x ∈ A ∩ B = A ∩ C and therefore x ∈ C. If x ∉ A, then x ∈ A ∪ B = A ∪ C and therefore x ∈ C. Hence B ⊆ C. Interchanging B and C gives C ⊆ B.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Four equivalent subset tests</h2>
+<p>A ⊆ B says that no element of A lies outside B, exactly A − B = ∅. The same condition says that adding A to B leaves B unchanged, so A ∪ B = B. It also says that every element of A is common to both sets, so A ∩ B = A. Each equality conversely gives A ⊆ B.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Reverse containment of differences</h2>
+<p>Take x ∈ C − B. Then x is in C but outside B. If A ⊆ B, being outside B forces x outside A. Hence x ∈ C − A.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Split and reassemble sets</h2>
+<ol type="i"><li>Every x in A is either in B or outside it, so belongs to one of A ∩ B or A − B. Both parts are contained in A.</li><li>An element in A ∪ B is either already in A or belongs to B outside A. Thus it is in A ∪ (B − A). The reverse inclusion follows because B − A ⊆ B.</li></ol>
+</section>
+
+<section id="q7">
+<h2>Question 7. Both absorption laws</h2>
+<ol type="i"><li>A ∩ B ⊆ A, so adding that subset to A changes nothing.</li><li>A ⊆ A ∪ B, so intersecting A with A ∪ B keeps exactly A.</li></ol>
+</section>
+
+<section id="q8">
+<h2>Question 8. Disprove cancellation of intersections</h2>
+<p>Take A = {1}, B = {1, 2} and C = {1, 3}. Both intersections with A equal {1}, while B ≠ C.</p>
+</section>
+
+<section id="q9">
+<h2>Question 9. Cancel a common disjoint union</h2>
+<p>Remove X from the equality A ∪ X = B ∪ X. Because A and B are each disjoint from X, the resulting sets are exactly A and B, so they are equal.</p>
+</section>
+
+<section id="q10">
+<h2>Question 10. Build pairwise overlap with no triple overlap</h2>
+<p>Take A = {1, 2}, B = {2, 3} and C = {1, 3}. Their pairwise intersections are {2}, {3} and {1}. No element appears in all three.</p>
+</section>
