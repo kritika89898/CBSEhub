@@ -1,0 +1,54 @@
+<section id="q1">
+<h2>Question 1. Choose three distinct nonzero digits</h2>
+<p>Each subsequent position loses one choice. Therefore 9 × 8 × 7 = 504.</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Exclude a zero in the first position</h2>
+<p>There are 9 choices first. There are then 9, 8 and 7 choices for the remaining positions because zero is now available if not used. Total: 4536.</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Choose the final even digit first</h2>
+<p>There are 3 final-digit choices, then 5 and 4 choices for the other positions. The product is 60.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Compare all and even arrangements</h2>
+<p>Any four digits can be arranged in 5 × 4 × 3 × 2 = 120 ways. For even numbers, choose the last digit from 2 and 4, then fill the remaining positions in 4 × 3 × 2 ways. This gives 48 even numbers.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Assign two different committee roles</h2>
+<p>There are 8 candidates for chair and 7 remaining for vice-chair, giving 56 ordered selections.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Simplify the permutation ratio</h2>
+<p>The denominator nP₄ is n times (n−1)P₃. The ratio is therefore 1/n, so n = 9.</p>
+</section>
+
+<section id="q7">
+<h2>Question 7. Solve for the permutation length</h2>
+<p>The quotient of 5Pᵣ by 6Pᵣ₋₁ simplifies to (7−r)(6−r)/6. Require 1 ≤ r ≤ 5.</p><div class="math-steps"><div>(i) Ratio 2 gives (7−r)(6−r) = 12, so r = 3 in the permitted interval.</div><div>(ii) Ratio 1 gives (7−r)(6−r) = 6, so r = 4.</div></div>
+</section>
+
+<section id="q8">
+<h2>Question 8. Permute eight distinct letters</h2>
+<p>All eight letters are used once, so the number is 8! = 40320.</p>
+</section>
+
+<section id="q9">
+<h2>Question 9. Count three versions of the word arrangement</h2>
+<p>(i) Select and order 4 of 6 distinct letters, giving 6 × 5 × 4 × 3 = 360. (ii) Order all six, giving 6! = 720. (iii) There are two choices for the initial vowel, then 5! arrangements, giving 240.</p>
+</section>
+
+<section id="q10">
+<h2>Question 10. Exclude permutations in which the I letters form a block</h2>
+<p>The total is 11!/(4!4!2!) = 34650, accounting for the repeated I, S and P. With all four I adjacent, use one block to count 8!/(4!2!) = 840. The desired difference is 33810.</p>
+</section>
+
+<section id="q11">
+<h2>Question 11. Handle three letter-placement constraints</h2>
+<p>(i) Fixing P and S at the two specified ends gives 10!/2! = 1814400, since T repeats. (ii) Treat the five distinct vowels as a block. Then 8! × 5!/2! = 2419200. (iii) A gap of four letters gives seven starting positions for the pair. Either order is permitted, and the rest can be arranged in 10!/2! ways. The total is 7 × 2 × 10!/2! = 25401600.</p>
+</section>

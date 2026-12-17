@@ -1,0 +1,49 @@
+<section id="q1">
+<h2>Question 1. Count five-marble combinations</h2>
+<p>There are C(60,5) equally likely draws. All blue gives C(20,5)/C(60,5). At least one green is the complement of selecting all five among the 30 non-green marbles, giving 1 − C(30,5)/C(60,5).</p>
+</section>
+
+<section id="q2">
+<h2>Question 2. Count a specified four-card suit pattern</h2>
+<p>Choose three of 13 diamonds and one of 13 spades. Divide by all four-card hands to obtain C(13,3)×13/C(52,4).</p>
+</section>
+
+<section id="q3">
+<h2>Question 3. Count faces of a relabelled die</h2>
+<p>The counts for labels 1, 2 and 3 are two, three and one. The requested probabilities are 3/6 = 1/2, (2 + 1)/6 = 1/2, and (2 + 3)/6 = 5/6.</p>
+</section>
+
+<section id="q4">
+<h2>Question 4. Use only nonwinning tickets</h2>
+<p>Of the 10,000 tickets, 9990 have no prize. For k distinct tickets, the chance that all are nonwinning is C(9990,k)/C(10000,k). Substitute k = 1, 2 and 10 for the three parts. The first probability is 999/1000.</p>
+</section>
+
+<section id="q5">
+<h2>Question 5. Compare section membership</h2>
+<p>The pair of students is one of C(100,2) equally likely pairs of section positions. Same section gives [C(40,2) + C(60,2)]/C(100,2) = 17/33. Different sections gives 40×60/C(100,2) = 16/33.</p>
+</section>
+
+<section id="q6">
+<h2>Question 6. Count envelope placements</h2>
+<p>There are 3! = 6 permutations. Exactly two put every letter in the wrong envelope, namely the two cyclic shifts. Hence the probability of at least one match is 1 − 2/6 = 2/3.</p>
+</section>
+
+<section id="q7">
+<h2>Question 7. Compute four regions for two events</h2>
+<p>The union is 0.54 + 0.69 − 0.35 = 0.88. Neither is 0.12. A only is 0.54 − 0.35 = 0.19. B only is 0.69 − 0.35 = 0.34.</p>
+</section>
+
+<section id="q8">
+<h2>Question 8. Count people qualifying by either condition</h2>
+<p>Three are male and two are over 35. One satisfies both. Thus 3 + 2 − 1 = 4 of the five people qualify, giving 4/5.</p>
+</section>
+
+<section id="q9">
+<h2>Question 9. Count four-digit multiples of five</h2>
+<ol type="i"><li>With repetition, the first digit is 5 or 7. There are 2×5³ possibilities before excluding 5000, so 249 are eligible. Choosing last digit 0 or 5 gives 2×5²×2 = 100 before excluding 5000, leaving 99. The probability is 99/249 = 33/83.</li><li>With no repetition there are 2×4×3×2 = 48 eligible numbers. Starting with 5 forces last digit 0 for divisibility, yielding 3×2 = 6. Starting with 7 allows last digit 0 or 5, yielding 2×3×2 = 12. The probability is 18/48 = 3/8.</li></ol>
+</section>
+
+<section id="q10">
+<h2>Question 10. Count ordered codes with no repetition</h2>
+<p>The four wheels have 10, 9, 8 and 7 available choices in order. With 5040 possible sequences and one correct sequence, the probability for a random eligible guess is 1/5040.</p>
+</section>
