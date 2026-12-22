@@ -11,21 +11,32 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="wrap masthead">
-      <a class="wordmark" href="../../../../"><span class="book" aria-hidden="true"></span>CBSE Study Hub</a>
-      <button class="theme-control" type="button" hidden></button>
-    </div>
+    <a class="wordmark" href="../../../../">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 2 2 4v15q6-2 10 1 4-3 10-1V4Q16 2 12 6v14"/></svg>CBSE<span>hub</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="../../../../" aria-current="true">Study material</a>
+      <a href="../../../../class-12/past-papers/">Past papers</a>
+    </nav>
+    <button class="theme-control" type="button" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></svg>
+    </button>
   </header>
-  <nav class="subject-nav" aria-label="Class 12 subjects"><div class="wrap">
-    <a href="../../../../">Class 12</a><a href="../../../../class-12/mathematics/">Mathematics</a><a href="../../../../class-12/physics/">Physics</a><a href="../../../../class-12/chemistry/">Chemistry</a>
-  </div></nav>
-  <main id="main" class="wrap">
+  <div class="layout">
+    <nav class="sidebar" aria-label="Classes and subjects">
+      <div class="classes"><a href="../../../../class-11/">Class 11</a><a href="../../../../" aria-current="true">Class 12</a></div>
+      <details class="menu" open>
+        <summary>Subjects</summary>
+        <details open><summary>Science &amp; Maths</summary><a href="../../../../class-12/mathematics/">Mathematics</a><a href="../../../../class-12/physics/">Physics</a><a href="../../../../class-12/chemistry/">Chemistry</a><a href="../../../../class-12/biology/" aria-current="true">Biology</a><a href="../../../../class-12/computer-science/">Computer Science</a><a href="../../../../class-12/informatics-practices/">Informatics Practices</a><a href="../../../../class-12/applied-mathematics/">Applied Mathematics</a></details><details><summary>Commerce</summary><a href="../../../../class-12/accountancy/">Accountancy</a><a href="../../../../class-12/business-studies/">Business Studies</a><a href="../../../../class-12/economics/">Economics</a></details><details><summary>Humanities</summary><a href="../../../../class-12/history/">History</a><a href="../../../../class-12/political-science/">Political Science</a><a href="../../../../class-12/geography/">Geography</a><a href="../../../../class-12/psychology/">Psychology</a><a href="../../../../class-12/sociology/">Sociology</a></details><details><summary>Languages</summary><a href="../../../../class-12/english-core/">English Core</a><a href="../../../../class-12/hindi-core/">Hindi Core</a></details>
+      </details>
+    </nav>
+    <main id="main">
     <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../../../">Class 12</a><span aria-hidden="true">/</span><a href="../../">Biology</a><span aria-hidden="true">/</span><a href="../">Human Reproduction</a><span aria-hidden="true">/</span><span aria-current="page">Chapter exercises</span></nav>
     <div class="reading-layout">
-      <aside class="reading-aside"><nav aria-label="In this chapter">
-        <h2>In this chapter</h2><a href="../">Chapter overview</a>
+      <details class="reading-aside"><summary>In this chapter</summary><nav aria-label="In this chapter"><a href="../">Chapter overview</a>
         <a href="../chapter-exercises/" aria-current="page">Chapter exercises</a>
-      </nav></aside>
+      </nav></details>
       <article class="worked">
         <div class="exercise-heading"><section class="intro">
           <p class="eyebrow">Human Reproduction</p><h1>Chapter exercises</h1>
@@ -122,8 +133,10 @@
         <p class="back-link"><a href="../">Back to Human Reproduction</a></p>
       </article>
     </div></main>
+  </div>
   <footer class="site-footer"><div class="wrap">
     <span>CBSE Study Hub</span>
+    <a href="https://cbseacademic.nic.in/SQP_CLASSXII_2026-27.html">CBSE sample papers</a>
     <a href="https://ncert.nic.in/">Official NCERT website</a>
     <a href="https://cbseacademic.nic.in/curriculum_2027.html">CBSE curriculum</a>
   </div></footer>

@@ -10,7 +10,6 @@ import re
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / "docs"
 CONTENT = ROOT / "content"
-HEADER_SUBJECTS = ("mathematics", "physics", "chemistry")
 DIRECTORY = json.loads((CONTENT / "class-12-subjects.json").read_text(encoding="utf-8"))
 CLASS11_DIRECTORY = json.loads((CONTENT / "class-11-subjects.json").read_text(encoding="utf-8"))
 SUBJECT_INDEX = {subject["slug"]: subject for group in DIRECTORY for subject in group["subjects"]}
@@ -20,8 +19,6 @@ TEXTBOOK_LINK_SUBJECTS = {
     for subject in group["subjects"]
 }
 LABELS = {slug: subject["name"] for slug, subject in SUBJECT_INDEX.items()}
-MATH_CHAPTER = "class-12/mathematics/relations-and-functions/"
-PILOT = MATH_CHAPTER + "exercise-1-1/"
 PAPERS_ROUTE = "class-12/past-papers/"
 
 
@@ -68,17 +65,39 @@ def class_home(grade, depth):
     return "../" * depth or "./"
 
 
+def group_name(group):
+    return "Science &amp; Maths" if group["id"] == "science" else escape(group["name"])
+
+
+def class_switch(base, grade):
+    links = ""
+    for number, path in [(11, "class-11/"), (12, "")]:
+        current = ' aria-current="true"' if grade == number else ""
+        links += f'<a href="{base + path or "./"}"{current}>Class {number}</a>'
+    return f'<div class="classes">{links}</div>'
+
+
+def subject_menu(base, grade, selected):
+    groups = []
+    for group in CLASS11_DIRECTORY if grade == 11 else DIRECTORY:
+        links = []
+        expanded = not selected and not groups
+        for item in group["subjects"]:
+            slug = item["slug"]
+            current = ' aria-current="true"' if selected == slug else ""
+            expanded |= selected == slug
+            links.append(f'<a href="{base}class-{grade}/{slug}/"{current}>{escape(item["name"])}</a>')
+        groups.append(f'<details{" open" if expanded else ""}><summary>{group_name(group)}</summary>{"".join(links)}</details>')
+    return "".join(groups)
+
+
 def write_page(route, title, body, *, subject=None, grade=12):
     destination = SITE / route / "index.html"
     destination.parent.mkdir(parents=True, exist_ok=True)
     base = "../" * len(Path(route).parts)
-    topics = "".join(
-        f'<a href="{base}class-{grade}/{slug}/"'
-        + (' aria-current="true"' if slug == subject else "")
-        + f">{LABELS[slug]}</a>"
-        for slug in HEADER_SUBJECTS
-    )
-    class_link = class_home(grade, len(Path(route).parts))
+    archive = route.startswith(PAPERS_ROUTE)
+    current = ' aria-current="true"'
+    switch = class_switch(base, grade)
     html = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -92,17 +111,31 @@ def write_page(route, title, body, *, subject=None, grade=12):
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="wrap masthead">
-      <a class="wordmark" href="{base if base else './'}"><span class="book" aria-hidden="true"></span>CBSE Study Hub</a>
-      <button class="theme-control" type="button" hidden></button>
-    </div>
+    <a class="wordmark" href="{base or './'}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 2 2 4v15q6-2 10 1 4-3 10-1V4Q16 2 12 6v14"/></svg>CBSE<span>hub</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="{class_home(grade, len(Path(route).parts))}"{"" if archive else current}>Study material</a>
+      <a href="{base}{PAPERS_ROUTE}"{current if archive else ""}>Past papers</a>
+    </nav>
+    <button class="theme-control" type="button" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></svg>
+    </button>
   </header>
-  <nav class="subject-nav" aria-label="Class {grade} subjects"><div class="wrap">
-    <a href="{class_link}">Class {grade}</a>{topics}
-  </div></nav>
-  <main id="main" class="wrap">{body}</main>
+  <div class="layout">
+    <nav class="sidebar" aria-label="Classes and subjects">
+      {switch}
+      <details class="menu" open>
+        <summary>Subjects</summary>
+        {subject_menu(base, grade, subject)}
+      </details>
+    </nav>
+    <main id="main">{body}</main>
+  </div>
   <footer class="site-footer"><div class="wrap">
     <span>CBSE Study Hub</span>
+    <a href="https://cbseacademic.nic.in/SQP_CLASSXII_2026-27.html">CBSE sample papers</a>
     <a href="https://ncert.nic.in/">Official NCERT website</a>
     <a href="https://cbseacademic.nic.in/curriculum_2027.html">CBSE curriculum</a>
   </div></footer>
@@ -119,113 +152,87 @@ def breadcrumbs(items):
     return '<nav class="breadcrumbs" aria-label="Breadcrumb">' + '<span aria-hidden="true">/</span>'.join(parts) + "</nav>"
 
 
-def subject_group(group, catalog, prefix="class-12/"):
-    rows = []
-    for subject in group["subjects"]:
-        slug = subject["slug"]
-        material = "Syllabus and exam resources"
-        if slug in catalog:
-            chapters = catalog[slug]["chapters"]
-            available = sum("solution" in record for chapter in chapters for record in chapter["exercises"])
-            material = f'{len(chapters)} chapters · {available} worked exercise sets'
-        rows.append(f'<tr><th scope="row"><a href="{prefix}{slug}/">{escape(subject["name"])}</a></th>'
-                    f'<td>{material}</td></tr>')
-    group_id = group["id"]
+def search_box(kind):
     return f"""
-      <section id="{group_id}" aria-labelledby="{group_id}-heading">
-        <h2 id="{group_id}-heading">{escape(group["name"])}</h2>
-        <table><thead><tr><th scope="col">Subject</th><th scope="col">Available materials</th></tr></thead>
-        <tbody>{"".join(rows)}</tbody></table>
-      </section>"""
+    <label class="search" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <input type="search" placeholder="Search {kind}" aria-label="Search {kind}" aria-keyshortcuts="/">
+      <kbd>/</kbd>
+    </label>
+    <p class="empty" role="status" hidden>No matching {kind}. Try another search.</p>"""
 
 
-def home(catalog):
-    groups = "".join(subject_group(group, catalog) for group in DIRECTORY)
-    shortcuts = "".join(f'<a href="#{group["id"]}">{escape(group["name"])}</a>' for group in DIRECTORY)
+def home(catalog, grade=12):
+    groups = []
+    prefix = "class-12/" if grade == 12 else ""
+    for group in CLASS11_DIRECTORY if grade == 11 else DIRECTORY:
+        rows = []
+        for item in group["subjects"]:
+            slug = item["slug"]
+            info = f'{len(catalog[slug]["chapters"])} chapters' if slug in catalog else "Resources"
+            rows.append(f'<a class="row" href="{prefix}{slug}/"><strong>{escape(item["name"])}</strong>'
+                        f'<span class="muted">{info}</span></a>')
+        groups.append(f'<section class="results" id="{group["id"]}"><h2>{group_name(group)}</h2>{"".join(rows)}</section>')
     return f"""
-    <section class="intro home-intro">
-      <p class="eyebrow">CBSE · Class 12</p>
-      <h1>Class 12 study materials</h1>
-      <p class="lead">Browse Class 12 subjects for CBSE syllabi, exam papers, and available chapter notes and solutions.</p>
-      <nav class="resource-links" aria-label="Study materials"><a href="class-11/">Class 11</a>{shortcuts}</nav>
-    </section>
-    <div class="directory">
-      <div class="subject-groups">{groups}</div>
-      <aside class="related" aria-labelledby="quick-title">
-        <h2 id="quick-title">Quick links</h2>
-        <ul><li><a href="{MATH_CHAPTER}">Relations and Functions</a></li>
-          <li><a href="{PILOT}">Read Exercise 1.1 solutions</a></li>
-          <li><a href="{PAPERS_ROUTE}">Worked board papers</a></li>
-          <li><a href="https://cbseacademic.nic.in/SQP_CLASSXII_2026-27.html">Official CBSE sample papers</a></li></ul>
-      </aside>
-    </div>"""
+    <p class="eyebrow">Study material</p>
+    <h1>Class {grade} subjects</h1>
+    {search_box("subjects")}
+    {"".join(groups)}"""
 
 
-def subject_chapter_table(chapters, *, book=None, heading_id="chapter-title"):
+def chapter_list(chapters, book, slug):
     rows = []
     for chapter in chapters:
-        number = chapter.get("bookChapter", chapter["number"])
-        chapter_title = f'<a href="{chapter["slug"]}/">{escape(chapter["title"])}</a>'
-        exercises = chapter["exercises"]
-        available = sum("solution" in record for record in exercises)
-        progress = f'{available} of {len(exercises)} available' if available else "In preparation"
-        if not exercises:
-            progress = "—"
-        notes = f'<a href="{chapter["slug"]}/notes/" aria-label="{escape(chapter["title"], quote=True)} revision notes">Notes</a>' if "notes" in chapter else "—"
-        rows.append(f'<tr><td class="number">{number}</td><th scope="row">{chapter_title}</th>'
-                    f'<td>{notes}</td><td>{progress}</td></tr>')
-    return f"""
-    <section aria-labelledby="{heading_id}"><h2 id="{heading_id}">{escape(book or "Chapter resources")}</h2>
-      <table><thead><tr><th scope="col">No.</th><th scope="col">Chapter</th><th scope="col">Revision</th><th scope="col">Worked solutions</th></tr></thead>
-      <tbody>{"".join(rows)}</tbody></table>
-    </section>"""
-
-
-def class11_home(catalog):
-    groups = "".join(subject_group(group, catalog, prefix="") for group in CLASS11_DIRECTORY)
-    return f"""
-    <section class="intro home-intro">
-      <p class="eyebrow">CBSE · 2026–27</p>
-      <h1>Class 11 study materials</h1>
-      <p class="lead">Browse NCERT chapter notes and worked exercises.</p>
-      <div class="resource-links"><a href="../">Class 12 study materials</a></div>
-    </section>
-    <div class="subject-groups">{groups}</div>"""
+        number = str(chapter.get("bookChapter", chapter["number"])).zfill(2)
+        path = chapter["slug"] + "/"
+        links = []
+        if "notes" in chapter:
+            links.append(f'<a href="{path}notes/">Chapter notes</a>')
+        available = any("solution" in ex for ex in chapter["exercises"])
+        label = "Chapter overview"
+        if available:
+            label = "NCERT solutions" if slug in ("mathematics", "physics", "chemistry") else "Worked solutions"
+        links.append(f'<a href="{path}">{label}</a>')
+        rows.append(f'<details class="chapter"><summary class="row"><span class="number">{escape(number)}</span>'
+                    f'<strong>{escape(chapter["title"])}</strong></summary>'
+                    f'<div class="resource-links">{"".join(links)}</div></details>')
+    heading = f'<h2>{escape(book)}</h2>' if book else ""
+    return f'<section class="results">{heading}{"".join(rows)}</section>'
 
 
 def subject_page(slug, subject, papers, grade=12):
-    label = LABELS[slug]
     resources = (CLASS11_INDEX if grade == 11 else SUBJECT_INDEX)[slug]
+    directory = CLASS11_DIRECTORY if grade == 11 else DIRECTORY
+    group = next(g for g in directory if resources in g["subjects"])
     chapters = subject["chapters"]
-    if any(chapter.get("book") for chapter in chapters):
-        books = {}
-        for chapter in chapters:
-            books.setdefault(chapter.get("book"), []).append(chapter)
-        tables = "".join(
-            subject_chapter_table(items, book=book, heading_id=f"book-{index}")
-            for index, (book, items) in enumerate(books.items(), 1)
-        )
-        tables = f'<div class="subject-groups">{tables}</div>'
-    else:
-        tables = subject_chapter_table(chapters)
-    papers_url = (f"../past-papers/#{slug}" if slug in papers
-                  else "https://www.cbse.gov.in/cbsenew/question-paper.html")
+    books = {}
+    for chapter in chapters:
+        books.setdefault(chapter.get("book"), []).append(chapter)
+    lists = "".join(chapter_list(items, book, slug) for book, items in books.items())
     scope = subject.get("chapterScope")
     scope_note = f'<p class="lead">{escape(scope)}</p>' if scope else ""
-    exam_links = (
-        f'\n        <a href="{escape(resources["samplePaper"], quote=True)}">Sample paper (PDF)</a>\n'
-        f'        <a href="{escape(resources["sampleScheme"], quote=True)}">Sample marking scheme (PDF)</a>\n'
-        f'        <a href="{papers_url}">Previous year papers</a>'
-        if grade == 12 else ""
-    )
+    sample_tab = sample = ""
+    if grade == 12:
+        papers_url = f"../past-papers/#{slug}" if slug in papers else "https://www.cbse.gov.in/cbsenew/question-paper.html"
+        sample_tab = '<a href="#sample">Sample papers</a>'
+        sample = f"""
+        <section id="sample">
+          <h2>Sample papers</h2>
+          <a class="row" href="{escape(resources['samplePaper'])}">Sample question paper (PDF)</a>
+          <a class="row" href="{escape(resources['sampleScheme'])}">Marking scheme (PDF)</a>
+          <a class="row" href="{papers_url}">Previous year papers</a>
+        </section>"""
     return f"""
-    {breadcrumbs([(f"Class {grade}", class_home(grade, 2)), (label, None)])}
-    <section class="intro"><h1>Class {grade} {label}</h1>
-      <p class="lead">Browse chapter notes and worked exercises.</p>
-      {scope_note}
-      <div class="resource-links"><a href="{escape(resources['syllabus'], quote=True)}">Official CBSE syllabus</a>{exam_links}</div>
-    </section>
-    {tables}"""
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{class_home(grade, 2)}">Class {grade}</a>
+      <span>/</span><a href="{class_home(grade, 2)}#{group['id']}">{group_name(group)}</a></nav>
+    <div class="title"><h1>{escape(resources["name"])}</h1>
+      <a class="syllabus" href="{escape(resources['syllabus'])}">Syllabus ↗</a></div>
+    {scope_note}
+    <nav class="tabs" aria-label="Subject resources">
+      <a href="#chapters">Chapters ({len(chapters)})</a>{sample_tab}
+    </nav>
+    <div id="chapters">{search_box("chapters")}{lists}</div>
+    {sample}"""
 
 
 def chapter_subtitle(subject, chapter, grade):
@@ -433,10 +440,9 @@ def exercise_page(subject, chapter, record, grade):
     return f"""
     {path}
     <div class="reading-layout">
-      <aside class="reading-aside"><nav aria-label="In this chapter">
-        <h2>In this chapter</h2><a href="../">Chapter overview</a>
+      <details class="reading-aside"><summary>In this chapter</summary><nav aria-label="In this chapter"><a href="../">Chapter overview</a>
         {related}
-      </nav></aside>
+      </nav></details>
       <article class="{reading_class}">
         <div class="exercise-heading"><section class="intro">
           <p class="eyebrow">{escape(chapter_title)}</p><h1>{escape(title)}</h1>
@@ -518,5 +524,5 @@ for slug, records in papers.items():
             write_page(f"{PAPERS_ROUTE}{slug}/{paper_slug}/", title, paper_solution_page(slug, record), subject=slug)
 write_page(PAPERS_ROUTE, "Class 12 previous year papers", past_papers_page(papers))
 write_subjects(catalog, SUBJECT_INDEX, papers, 12)
-write_page("class-11/", "Class 11 study materials", class11_home(class11_catalog), grade=11)
+write_page("class-11/", "Class 11 study materials", home(class11_catalog, 11), grade=11)
 write_subjects(class11_catalog, CLASS11_INDEX, {}, 11)
